@@ -186,10 +186,11 @@ python3 pipeline/make_pdf.py --vol 1 --out 反三国志-第一卷-龙起荆襄.p
 
 ```bash
 pip install opencc-python-reimplemented fonttools
-# 先生成扉页 / 卷首封面 / 卷首目录（需要已渲染好的无字页/成品页 PNG）
+# 先生成扉页 / 卷首封面 / 卷首目录（纯字体排版，不依赖生图）
 python3 pipeline/make_cover.py --vol 1
 python3 pipeline/make_front.py --vol 1
 python3 pipeline/make_titles.py --chapters 1-15
+# 注意：build_hant_fx3.py 需要本地已有渲染好的 页-00-扉页/扉页.png 与 页-0N/无字页.png
 # 繁體版素材
 python3 pipeline/build_hant_fx3.py            # 全量四卷 60 回
 python3 pipeline/build_hant_fx3.py --only vol1
