@@ -17,5 +17,6 @@ volumes/**/*.report.json
 volumes/**/*.meta.json
 volumes/**/旧版-*/
 
-# 成品与大文件
+# 成品与大文件（finished/ 下的成品 PDF 需入库）
 *.pdf
+!finished/**/*.pdf

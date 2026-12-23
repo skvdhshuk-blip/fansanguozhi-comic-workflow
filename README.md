@@ -43,7 +43,8 @@
 | 自动校验 | `validate_story.py`：60/60 回 **0 error**；4 条 warning（3 回共 4 个气泡未填 `face` 框，保留）；`build_pages.py --all` 540 页 `sim=ok` |
 | 目检 / 复核 | 四卷目检完成；2026-12 重点重审 58 页：**56 PASS / 2 保留问题**（根因记录在案，3 次上限不重画） |
 | 繁體版 / CxC | 全量重建 60 話 / 600 頁（`issues=0 geometry_diffs=0`）；已上架 CxC《反三國志》book 66159，35 话有更新的页面全部 `patched`；公开页 + 6 话阅读器验收 `ERRORS: []` |
-| 四卷 PDF | 繁體版各卷约 55MB（不入库；可由 `make_pdf.py` / `build_hant_fx3.py` 复现） |
+| 成品归档 | `finished/繁體版/`：600 页成品 JPG + 60 张章封 + 卷封/目录 + 四卷 PDF（约 448MB） |
+| 四卷 PDF | 繁體版各卷约 55MB（已入库 `finished/繁體版/extras/`；简体版可由 `make_pdf.py` 复现） |
 
 ## 工作流
 
@@ -100,6 +101,11 @@
 │   │       ├── 分镜脚本.md
 │   │       └── 页-01..09/{prompt.txt, 气泡表.json}
 │   ├── 第二卷-长安风云/ … 第四卷-一统山河/
+├── finished/繁體版/           # 完整上线成品（见 finished/README.md）
+│   ├── chapters/第一卷…第四卷/  # 60 话 × 10 页 = 600 页成品 JPG（1088×1582）
+│   ├── 章節封面/              # 60 张 1:1 章节封面（1088×1088）
+│   ├── extras/               # 四卷封面、目录 JPG + 四卷繁體版 PDF
+│   └── 作品封面.jpg、上架文案.md、上架資訊.json
 ├── cxc/
 │   ├── 上架文案.md            # CxC 上架用作品简介/标签/章节清单（繁體）
 │   └── 上架資訊.json          # 60 话 600 页上架元数据
@@ -137,7 +143,7 @@ python3 pipeline/make_pdf.py --vol 1 --out 反三国志-第一卷-龙起荆襄.p
 python3 pipeline/build_hant_fx3.py --only vol1
 ```
 
-`strata_image.py` 配置示例见 `pipeline/README.md`；图片产物（无字页/成品页/扉页/PDF）不入库，`volumes/` 只保留文本工程文件；想在本地复现整卷，按上述步骤 + `run_batch.py --chapters 1-15` 批量跑即可。
+`strata_image.py` 配置示例见 `pipeline/README.md`；运行时生成的页面 PNG/PDF 默认写到 `volumes/` 与 `build/`（不入库），线上发布的完整成品已归档在 `finished/繁體版/`（600 页 JPG + 60 张章封 + 四卷 PDF）；想在本地复现整卷，按上述步骤 + `run_batch.py --chapters 1-15` 批量跑即可。
 
 ## 核心方法
 
@@ -160,8 +166,8 @@ python3 pipeline/build_hant_fx3.py --only vol1
 
 ## 收录与不收录
 
-**收录**：全部流水线脚本、画风/锚定/分镜写作规范、60 回 story JSON、60 份分镜脚本、540 页 prompt 与气泡表、`catalog.json`、第一卷目检与质检汇总、58 页复核记录、CxC 上架文案与元数据、完整 yemo-comic-generator skill、9 张压缩预览 JPG。
-**不收录**：原著《反三国演义》全文、600 页成品 PNG / 无字页 / 扉页、四卷 PDF、封面原件、API Key / CxC 凭据、系统字体、运行日志与备份（体积、隐私原因）。
+**收录**：全部流水线脚本、画风/锚定/分镜写作规范、60 回 story JSON、60 份分镜脚本、540 页 prompt 与气泡表、`catalog.json`、第一卷目检与质检汇总、58 页复核记录、**完整繁體版上线成品（600 页 JPG + 60 张章封 + 卷封/目录 + 四卷 PDF，`finished/繁體版/`）**、CxC 上架文案与元数据、完整 yemo-comic-generator skill、9 张压缩预览 JPG。
+**不收录**：原著《反三国演义》全文、简体无损 PNG 成品页（540 页约 1.35GB）与无字页/扉页工作 PNG（约 2.0GB）、封面原件、API Key / CxC 凭据、系统字体、运行日志与备份（体积、隐私原因）。
 
 ## 许可与致谢
 
@@ -172,4 +178,4 @@ python3 pipeline/build_hant_fx3.py --only vol1
 
 ---
 
-<sub>**English (short)** — A complete, reproducible production pipeline for *Fan Sanguo Zhi* (*The Reverse Romance of the Three Kingdoms*): a 4-volume / 60-chapter / 600-page Chinese historical manhua adapted from Zhou Dahuang's public-domain novel, built on the `yemo-comic-generator` skill with a **text-free image + code-driven lettering** workflow. This repo bundles the pipeline scripts (`pipeline/`), 60 story JSONs / prompts / bubble specs / storyboard docs (`volumes/`), style & character-anchor docs (`docs/`), Traditional-Chinese CxC publishing metadata (`cxc/`), the bundled skill (`skills/yemo-comic-generator/`) and 9 preview images. MIT licensed (bundled skill under its own MIT license).</sub>
+<sub>**English (short)** — A complete, reproducible production pipeline for *Fan Sanguo Zhi* (*The Reverse Romance of the Three Kingdoms*): a 4-volume / 60-chapter / 600-page Chinese historical manhua adapted from Zhou Dahuang's public-domain novel, built on the `yemo-comic-generator` skill with a **text-free image + code-driven lettering** workflow. This repo bundles the pipeline scripts (`pipeline/`), 60 story JSONs / prompts / bubble specs / storyboard docs (`volumes/`), style & character-anchor docs (`docs/`), Traditional-Chinese CxC publishing metadata (`cxc/`), the bundled skill (`skills/yemo-comic-generator/`), 9 preview images **and the complete published Traditional-Chinese release (600 finished pages + 4 volume PDFs) under `finished/`**. MIT licensed (bundled skill under its own MIT license).</sub>

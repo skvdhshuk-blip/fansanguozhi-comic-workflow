@@ -1,0 +1,572 @@
+{
+  "platform": "CxC 創利市集 (cxc.today)",
+  "work_title": "反三國志",
+  "category": "漫畫",
+  "format": "多回連載",
+  "language": "中文",
+  "rating": "全年齡向",
+  "audience": "少年向",
+  "reading_direction": "頁漫 / 左翻",
+  "creation_type": "原創（改編自周大荒《反三國演義》，公有領域）",
+  "cxc_book_types": [
+    "長篇劇情",
+    "古風/仙俠",
+    "冒險/勵志"
+  ],
+  "tags": [
+    "原創",
+    "古風",
+    "古風武俠",
+    "古代題材",
+    "劇情",
+    "冒險",
+    "長篇",
+    "宮廷權謀"
+  ],
+  "summary": "東漢末年，天下大亂。周大荒翻案三國：徐庶不落曹營，伏后密授傳國璽，劉備早得荊襄；馬超間道入蜀，諸葛亮坐鎮籌謀；關羽、張飛、趙雲並肩征戰，終由荊襄而長安、而洛陽，一統山河。\n\n改編自周大荒《反三國演義》，全書四卷六十回，新國風墨線畫風，傳統頁漫左翻，全年齡向。",
+  "cover": "作品封面.jpg",
+  "chapters": [
+    {
+      "order": 1,
+      "chapter_name": "第一卷 第一回 省詐書水鏡留元直",
+      "folder": "chapters/第一卷/01-省詐書水鏡留元直",
+      "cover": "章節封面/01-省詐書水鏡留元直.jpg",
+      "pages": 10,
+      "description": "徐庶識破偽造家書，水鏡一笑點破；趙雲護母赴許都，關羽斷追兵。",
+      "en": "THE FORGED LETTER"
+    },
+    {
+      "order": 2,
+      "chapter_name": "第一卷 第二回 戰江夏孫氏雪前仇",
+      "folder": "chapters/第一卷/02-戰江夏孫氏雪前仇",
+      "cover": "章節封面/02-戰江夏孫氏雪前仇.jpg",
+      "pages": 10,
+      "description": "孫權誓雪父仇取江夏，甘寧先登斬呂公；劉表臨終讓荊州與劉備。",
+      "en": "VENGEANCE AT JIANGXIA"
+    },
+    {
+      "order": 3,
+      "chapter_name": "第一卷 第三回 借刀殺人周郎設計",
+      "folder": "chapters/第一卷/03-借刀殺人周郎設計",
+      "cover": "章節封面/03-借刀殺人周郎設計.jpg",
+      "pages": 10,
+      "description": "周瑜獻借刀殺人之計誘曹操襲襄樊，曹操反用聲東擊西，明攻襄陽暗出合肥。",
+      "en": "ZHOU YU'S STRATAGEM"
+    },
+    {
+      "order": 4,
+      "chapter_name": "第一卷 第四回 洩舊忿張繡投孫權",
+      "folder": "chapters/第一卷/04-洩舊忿張繡投孫權",
+      "cover": "章節封面/04-洩舊忿張繡投孫權.jpg",
+      "pages": 10,
+      "description": "張繡舊忿投江夏泄曹軍之謀；太史慈設伏小峴山，甘寧一箭射落樂進。",
+      "en": "GAN NING'S ARROW"
+    },
+    {
+      "order": 5,
+      "chapter_name": "第一卷 第五回 小周瑜水陸破曹兵",
+      "folder": "chapters/第一卷/05-小周瑜水陸破曹兵",
+      "cover": "章節封面/05-小周瑜水陸破曹兵.jpg",
+      "pages": 10,
+      "description": "周瑜水陸並進火燒大峴，陣前斥曹；張繡鐵騎破敵，張松暗攜西川地圖出城。",
+      "en": "THE MAP OF SHU"
+    },
+    {
+      "order": 6,
+      "chapter_name": "第一卷 第六回 巡江上趙子龍得圖",
+      "folder": "chapters/第一卷/06-巡江上趙子龍得圖",
+      "cover": "章節封面/06-巡江上趙子龍得圖.jpg",
+      "pages": 10,
+      "description": "張魯門徒夜殺張松奪圖；趙雲巡江截船得西川詳圖，夏侯淵取漢中耀武。",
+      "en": "ZHAO YUN'S PATROL"
+    },
+    {
+      "order": 7,
+      "chapter_name": "第一卷 第七回 數抗命矯詔召馬騰",
+      "folder": "chapters/第一卷/07-數抗命矯詔召馬騰",
+      "cover": "章節封面/07-數抗命矯詔召馬騰.jpg",
+      "pages": 10,
+      "description": "曹操矯詔召馬騰，馬騰入許遇害；周瑜獻聯姻之策，劉備江東迎親。",
+      "en": "THE SUMMONS TO MA TENG"
+    },
+    {
+      "order": 8,
+      "chapter_name": "第一卷 第八回 戰合肥太史慈中箭",
+      "folder": "chapters/第一卷/08-戰合肥太史慈中箭",
+      "cover": "章節封面/08-戰合肥太史慈中箭.jpg",
+      "pages": 10,
+      "description": "太史慈合肥中箭殉國；馬超盡起白甲之師，破長安、奪潼關，曹洪退守漢中。",
+      "en": "MA CHAO'S VENGEANCE"
+    },
+    {
+      "order": 9,
+      "chapter_name": "第一卷 第九回 曹孟德計阻臨潼縣",
+      "folder": "chapters/第一卷/09-曹孟德計阻臨潼縣",
+      "cover": "章節封面/09-曹孟德計阻臨潼縣.jpg",
+      "pages": 10,
+      "description": "曹操親征潼關，倉舒殞命、龐德中箭；馬超退天水，諸葛亮乘勢伐蜀。",
+      "en": "THE PASS OF LINTONG"
+    },
+    {
+      "order": 10,
+      "chapter_name": "第一卷 第十回 馬孟起間道入四川",
+      "folder": "chapters/第一卷/10-馬孟起間道入四川",
+      "cover": "章節封面/10-馬孟起間道入四川.jpg",
+      "pages": 10,
+      "description": "馬超間道入蜀，會趙雲納成都；曹操帶劍逼宮，管寧憤而蹈海。",
+      "en": "INTO SHU BY HIDDEN ROADS"
+    },
+    {
+      "order": 11,
+      "chapter_name": "第一卷 第十一回 伏皇后策授傳國璽",
+      "folder": "chapters/第一卷/11-伏皇后策授傳國璽",
+      "cover": "章節封面/11-伏皇后策授傳國璽.jpg",
+      "pages": 10,
+      "description": "曹操逼宮，伏后密授傳國璽，穆順間道送荊州；周瑜病逝，喬國老痛哭。",
+      "en": "THE IMPERIAL SEAL"
+    },
+    {
+      "order": 12,
+      "chapter_name": "第一卷 第十二回 賦歸寧孫夫人不歸",
+      "folder": "chapters/第一卷/12-賦歸寧孫夫人不歸",
+      "cover": "章節封面/12-賦歸寧孫夫人不歸.jpg",
+      "pages": 10,
+      "description": "孫夫人歸寧不返，留書託子；華歆入宮索璽，穆順、伏完殉節。",
+      "en": "THE LADY SUN RETURNS"
+    },
+    {
+      "order": 13,
+      "chapter_name": "第一卷 第十三回 銅雀臺大宴論當途",
+      "folder": "chapters/第一卷/13-銅雀臺大宴論當途",
+      "cover": "章節封面/13-銅雀臺大宴論當途.jpg",
+      "pages": 10,
+      "description": "曹操大宴銅雀臺，欲代漢稱帝；曹植直諫、曹丕逢迎，大笑「孤自帝自王」。",
+      "en": "THE BRONZE SPARROW TERRACE"
+    },
+    {
+      "order": 14,
+      "chapter_name": "第一卷 第十四回 孫夫人雨泣葬江流",
+      "folder": "chapters/第一卷/14-孫夫人雨泣葬江流",
+      "cover": "章節封面/14-孫夫人雨泣葬江流.jpg",
+      "pages": 10,
+      "description": "孫夫人求歸不得，投江殉節；關羽發喪絕交，劉備縞素遙祭。",
+      "en": "TEARS ON THE RIVER"
+    },
+    {
+      "order": 15,
+      "chapter_name": "第一卷 第十五回 吳蜀仇讎阿瞞稱帝",
+      "folder": "chapters/第一卷/15-吳蜀仇讎阿瞞稱帝",
+      "cover": "章節封面/15-吳蜀仇讎阿瞞稱帝.jpg",
+      "pages": 10,
+      "description": "吳蜀仇讎，曹操稱帝；漢魏禪讓，曹植出亡。",
+      "en": "THE USURPER'S CROWN"
+    },
+    {
+      "order": 16,
+      "chapter_name": "第二卷 第十六回 大復仇劉玄德興師",
+      "folder": "chapters/第二卷/16-大復仇劉玄德興師",
+      "cover": "章節封面/16-大復仇劉玄德興師.jpg",
+      "pages": 10,
+      "description": "曹操代漢稱帝、弒山陽公，劉備縞素興師；孔明升帳點將，馬超、黃忠取漢中，斬夏侯淵。",
+      "en": "THE GREAT REVENGE"
+    },
+    {
+      "order": 17,
+      "chapter_name": "第二卷 第十七回 魏文長偷渡子午谷",
+      "folder": "chapters/第二卷/17-魏文長偷渡子午谷",
+      "cover": "章節封面/17-魏文長偷渡子午谷.jpg",
+      "pages": 10,
+      "description": "魏延偷渡子午谷直取長安，馬超、姜維會師夾擊；夏侯懋敗死涇陽，徐晃棄潼關而走。",
+      "en": "THE ZIWU VALLEY"
+    },
+    {
+      "order": 18,
+      "chapter_name": "第二卷 第十八回 侈親征魏武帝逞兵",
+      "folder": "chapters/第二卷/18-侈親征魏武帝逞兵",
+      "cover": "章節封面/18-侈親征魏武帝逞兵.jpg",
+      "pages": 10,
+      "description": "曹操親征潼關，馬超雪恥奮戰奪其車蓋；龐統遣張飛、關興、張苞分路出宛洛，牽制曹軍。",
+      "en": "THE EMPEROR IN ARMS"
+    },
+    {
+      "order": 19,
+      "chapter_name": "第二卷 第十九回 徵舊部馬岱旋武威",
+      "folder": "chapters/第二卷/19-徵舊部馬岱旋武威",
+      "cover": "章節封面/19-徵舊部馬岱旋武威.jpg",
+      "pages": 10,
+      "description": "孔明遣馬岱回武威徵四郡西涼兵；馬超襲取上黨，魏延、王平渡河蕩定并州。",
+      "en": "THE RETURN TO WUWEI"
+    },
+    {
+      "order": 20,
+      "chapter_name": "第二卷 第二十回 急援兵賈詡明聯吳",
+      "folder": "chapters/第二卷/20-急援兵賈詡明聯吳",
+      "cover": "章節封面/20-急援兵賈詡明聯吳.jpg",
+      "pages": 10,
+      "description": "賈詡赴江東說孫權出兵援曹；呂蒙令軍士白衣扮商船，溯江西上暗襲巴陵。",
+      "en": "THE BOAT MERCHANT'S TRAP"
+    },
+    {
+      "order": 21,
+      "chapter_name": "第二卷 第二十一回 趙子龍截江敗呂蒙",
+      "folder": "chapters/第二卷/21-趙子龍截江敗呂蒙",
+      "cover": "章節封面/21-趙子龍截江敗呂蒙.jpg",
+      "pages": 10,
+      "description": "呂蒙白衣船偷渡，趙雲截江火攻大破吳軍；龐統巡城識向寵之才。",
+      "en": "ZHAO YUN ON THE RIVER"
+    },
+    {
+      "order": 22,
+      "chapter_name": "第二卷 第二十二回 張翼德血戰奪方城",
+      "folder": "chapters/第二卷/22-張翼德血戰奪方城",
+      "cover": "章節封面/22-張翼德血戰奪方城.jpg",
+      "pages": 10,
+      "description": "法正勸進，劉備授關羽出兵；張飛血戰奪下方城，關羽兵威震懾河北，曹仁曹洪退守葉縣。",
+      "en": "THE BLOODBATH OF FANGCHENG"
+    },
+    {
+      "order": 23,
+      "chapter_name": "第二卷 第二十三回 議遷都曹操還許下",
+      "folder": "chapters/第二卷/23-議遷都曹操還許下",
+      "cover": "章節封面/23-議遷都曹操還許下.jpg",
+      "pages": 10,
+      "description": "曹操議遷都幽州，司馬懿諫止，遂還許下；馬岱徵得西涼新軍出關，馬超夜渡白河大破張郃。",
+      "en": "THE CAPITAL QUESTION"
+    },
+    {
+      "order": 24,
+      "chapter_name": "第二卷 第二十四回 孫仲謀兩路攻荊州",
+      "folder": "chapters/第二卷/24-孫仲謀兩路攻荊州",
+      "cover": "章節封面/24-孫仲謀兩路攻荊州.jpg",
+      "pages": 10,
+      "description": "孫權兩路攻荊州，馬超、張飛分頭迎擊；趙雲大破呂蒙水軍，向寵血戰奪還江夏。",
+      "en": "SUN QUAN'S TWO PRONGS"
+    },
+    {
+      "order": 25,
+      "chapter_name": "第二卷 第二十五回 劉玄德正位漢中王",
+      "folder": "chapters/第二卷/25-劉玄德正位漢中王",
+      "cover": "章節封面/25-劉玄德正位漢中王.jpg",
+      "pages": 10,
+      "description": "法正聯銜勸進，劉玄德正位漢中王；諸葛亮誓師長安，六路伐魏，關羽北出宛洛。",
+      "en": "KING OF HANZHONG"
+    },
+    {
+      "order": 26,
+      "chapter_name": "第二卷 第二十六回 老黃忠奮威敗徐晃",
+      "folder": "chapters/第二卷/26-老黃忠奮威敗徐晃",
+      "cover": "章節封面/26-老黃忠奮威敗徐晃.jpg",
+      "pages": 10,
+      "description": "孔明三路伐魏：黃忠大破徐晃取閿鄉，姜維設計賺曹真；魏延、馬超並進，兵臨洛陽。",
+      "en": "HUANG ZHONG'S STAND"
+    },
+    {
+      "order": 27,
+      "chapter_name": "第二卷 第二十七回 諸葛瞻越險奪龍門",
+      "folder": "chapters/第二卷/27-諸葛瞻越險奪龍門",
+      "cover": "章節封面/27-諸葛瞻越險奪龍門.jpg",
+      "pages": 10,
+      "description": "諸葛瞻、關索越險奪取龍門；司馬師、司馬昭劫營少室，馬超回救宜陽，斬纜斷浮橋。",
+      "en": "THE DRAGON GATE"
+    },
+    {
+      "order": 28,
+      "chapter_name": "第二卷 第二十八回 張文遠反攻圍方城",
+      "folder": "chapters/第二卷/28-張文遠反攻圍方城",
+      "cover": "章節封面/28-張文遠反攻圍方城.jpg",
+      "pages": 10,
+      "description": "張遼反攻圍困方城，龐士元將計就計，馬超輕騎襲郟鄏；關羽救至，張遼連夜退兵。",
+      "en": "PANG TONG'S RUSE"
+    },
+    {
+      "order": 29,
+      "chapter_name": "第二卷 第二十九回 劉玄德駐蹕荊州城",
+      "folder": "chapters/第二卷/29-劉玄德駐蹕荊州城",
+      "cover": "章節封面/29-劉玄德駐蹕荊州城.jpg",
+      "pages": 10,
+      "description": "劉備移駕荊州坐鎮；蔡瑁、張允暗通東吳，趙雲斬之；徐盛襲沔陽，趙雲、馬雲騄還救大破之。",
+      "en": "THE MIANYANG BLUNDER"
+    },
+    {
+      "order": 30,
+      "chapter_name": "第二卷 第三十回 仙桃鎮徐趙大鏖兵",
+      "folder": "chapters/第二卷/30-仙桃鎮徐趙大鏖兵",
+      "cover": "章節封面/30-仙桃鎮徐趙大鏖兵.jpg",
+      "pages": 10,
+      "description": "趙雲、徐盛、甘寧大戰仙桃鎮，馬雲騄刺死胡車兒；徐庶遣關平、周倉皂角市縱火，奪夏口。",
+      "en": "FIRE AT ZAOJIAO"
+    },
+    {
+      "order": 31,
+      "chapter_name": "第三卷 第三十一回 鬥三將許褚喪澠池",
+      "folder": "chapters/第三卷/31-鬥三將許褚喪澠池",
+      "cover": "章節封面/31-鬥三將許褚喪澠池.jpg",
+      "pages": 10,
+      "description": "鬥三將許褚喪澠池　陷重圍徐晃棄函谷",
+      "en": "XU CHU FALLS AT MIANCHI"
+    },
+    {
+      "order": 32,
+      "chapter_name": "第三卷 第三十二回 偃師縣曹彰戰馬超",
+      "folder": "chapters/第三卷/32-偃師縣曹彰戰馬超",
+      "cover": "章節封面/32-偃師縣曹彰戰馬超.jpg",
+      "pages": 10,
+      "description": "偃師縣曹彰戰馬超　黑石關黃忠敗張郃",
+      "en": "THE DUEL AT YANSHI"
+    },
+    {
+      "order": 33,
+      "chapter_name": "第三卷 第三十三回 除虎倀射殺滿伯寧",
+      "folder": "chapters/第三卷/33-除虎倀射殺滿伯寧",
+      "cover": "章節封面/33-除虎倀射殺滿伯寧.jpg",
+      "pages": 10,
+      "description": "除虎倀射殺滿伯寧　藉雉媒招降諸葛誕",
+      "en": "THE QUAIL DECOY"
+    },
+    {
+      "order": 34,
+      "chapter_name": "第三卷 第三十四回 曹孟德許昌大會議",
+      "folder": "chapters/第三卷/34-曹孟德許昌大會議",
+      "cover": "章節封面/34-曹孟德許昌大會議.jpg",
+      "pages": 10,
+      "description": "曹孟德許昌大會議　孫仲謀鄱陽小閱兵",
+      "en": "COUNCILS OF WAR"
+    },
+    {
+      "order": 35,
+      "chapter_name": "第三卷 第三十五回 犯桂陽虞翻夜撤師",
+      "folder": "chapters/第三卷/35-犯桂陽虞翻夜撤師",
+      "cover": "章節封面/35-犯桂陽虞翻夜撤師.jpg",
+      "pages": 10,
+      "description": "犯桂陽虞翻夜撤師　收零陵蔣琬宵臨敵",
+      "en": "NIGHT AT LINGLING"
+    },
+    {
+      "order": 36,
+      "chapter_name": "第三卷 第三十六回 大涼山孟獲懾疑兵",
+      "folder": "chapters/第三卷/36-大涼山孟獲懾疑兵",
+      "cover": "章節封面/36-大涼山孟獲懾疑兵.jpg",
+      "pages": 10,
+      "description": "大涼山孟獲懾疑兵　三連海呂凱擒蠻帥",
+      "en": "THE DREADED PHANTOM ARMY"
+    },
+    {
+      "order": 37,
+      "chapter_name": "第三卷 第三十七回 趙子龍麾兵九里關",
+      "folder": "chapters/第三卷/37-趙子龍麾兵九里關",
+      "cover": "章節封面/37-趙子龍麾兵九里關.jpg",
+      "pages": 10,
+      "description": "趙子龍麾兵九里關　馬孟起燒糧孟津驛",
+      "en": "THE BURNING OF MENGJIN"
+    },
+    {
+      "order": 38,
+      "chapter_name": "第三卷 第三十八回 炸新安諸葛試地雷",
+      "folder": "chapters/第三卷/38-炸新安諸葛試地雷",
+      "cover": "章節封面/38-炸新安諸葛試地雷.jpg",
+      "pages": 10,
+      "description": "炸新安諸葛試地雷　拒洛水司馬掘天塹",
+      "en": "MINES AT XIN'AN"
+    },
+    {
+      "order": 39,
+      "chapter_name": "第三卷 第三十九回 洛陽城漢魏大交鋒",
+      "folder": "chapters/第三卷/39-洛陽城漢魏大交鋒",
+      "cover": "章節封面/39-洛陽城漢魏大交鋒.jpg",
+      "pages": 10,
+      "description": "洛陽城漢魏大交鋒　孟津縣許典雙敗陣",
+      "en": "CLASH AT LUOYANG"
+    },
+    {
+      "order": 40,
+      "chapter_name": "第三卷 第四十回 遊洛水諸葛亮賦詩",
+      "folder": "chapters/第三卷/40-遊洛水諸葛亮賦詩",
+      "cover": "章節封面/40-遊洛水諸葛亮賦詩.jpg",
+      "pages": 10,
+      "description": "遊洛水諸葛亮賦詩　收合肥孫仲謀傳檄",
+      "en": "THE PROCLAMATION"
+    },
+    {
+      "order": 41,
+      "chapter_name": "第三卷 第四十一回 徐文響盡節死新蔡",
+      "folder": "chapters/第三卷/41-徐文響盡節死新蔡",
+      "cover": "章節封面/41-徐文響盡節死新蔡.jpg",
+      "pages": 10,
+      "description": "徐文響盡節死新蔡　曹孟德臨命涸漳河",
+      "en": "DEATH OF CAO CAO"
+    },
+    {
+      "order": 42,
+      "chapter_name": "第三卷 第四十二回 劉玄德略地駐南陽",
+      "folder": "chapters/第三卷/42-劉玄德略地駐南陽",
+      "cover": "章節封面/42-劉玄德略地駐南陽.jpg",
+      "pages": 10,
+      "description": "劉玄德略地駐南陽　趙子龍決水灌臨穎",
+      "en": "THE FLOODED CITY"
+    },
+    {
+      "order": 43,
+      "chapter_name": "第三卷 第四十三回 敗李典趙雲入許都",
+      "folder": "chapters/第三卷/43-敗李典趙雲入許都",
+      "cover": "章節封面/43-敗李典趙雲入許都.jpg",
+      "pages": 10,
+      "description": "敗李典趙雲入許都　灸華歆馬超掘疑冢",
+      "en": "INTO THE CAPITAL"
+    },
+    {
+      "order": 44,
+      "chapter_name": "第三卷 第四十四回 張文遠憑城殉葉縣",
+      "folder": "chapters/第三卷/44-張文遠憑城殉葉縣",
+      "cover": "章節封面/44-張文遠憑城殉葉縣.jpg",
+      "pages": 10,
+      "description": "張文遠憑城殉葉縣　司馬懿拔隊退延津",
+      "en": "ZHANG LIAO'S LAST STAND"
+    },
+    {
+      "order": 45,
+      "chapter_name": "第三卷 第四十五回 出上黨馬超襲安陽",
+      "folder": "chapters/第三卷/45-出上黨馬超襲安陽",
+      "cover": "章節封面/45-出上黨馬超襲安陽.jpg",
+      "pages": 10,
+      "description": "出上黨馬超襲安陽　渡滎澤張飛戰原武",
+      "en": "THE BATTLE OF YUANWU"
+    },
+    {
+      "order": 46,
+      "chapter_name": "第四卷 第四十六回 邢臺縣孟起走曹彰",
+      "folder": "chapters/第四卷/46-邢臺縣孟起走曹彰",
+      "cover": "章節封面/46-邢臺縣孟起走曹彰.jpg",
+      "pages": 10,
+      "description": "邢臺縣孟起走曹彰　幽州城文長捉程昱",
+      "en": "THE CAPTURE OF CHENG YU"
+    },
+    {
+      "order": 47,
+      "chapter_name": "第四卷 第四十七回 公孫淵獻俘幽州城",
+      "folder": "chapters/第四卷/47-公孫淵獻俘幽州城",
+      "cover": "章節封面/47-公孫淵獻俘幽州城.jpg",
+      "pages": 10,
+      "description": "公孫淵獻俘幽州城　司馬懿坐困延津縣",
+      "en": "BESIEGED AT YANJIN"
+    },
+    {
+      "order": 48,
+      "chapter_name": "第四卷 第四十八回 劉阿斗遇刺江陵驛",
+      "folder": "chapters/第四卷/48-劉阿斗遇刺江陵驛",
+      "cover": "章節封面/48-劉阿斗遇刺江陵驛.jpg",
+      "pages": 10,
+      "description": "劉阿斗遇刺江陵驛　呂子明分襲封邱城",
+      "en": "THE ASSASSIN'S BLADE"
+    },
+    {
+      "order": 49,
+      "chapter_name": "第四卷 第四十九回 濮陽城三國大交兵",
+      "folder": "chapters/第四卷/49-濮陽城三國大交兵",
+      "cover": "章節封面/49-濮陽城三國大交兵.jpg",
+      "pages": 10,
+      "description": "濮陽城三國大交兵　章邱邑二將深入敵",
+      "en": "THREE KINGDOMS AT PUYANG"
+    },
+    {
+      "order": 50,
+      "chapter_name": "第四卷 第五十回 呂子明戰死濮陽城",
+      "folder": "chapters/第四卷/50-呂子明戰死濮陽城",
+      "cover": "章節封面/50-呂子明戰死濮陽城.jpg",
+      "pages": 10,
+      "description": "呂子明戰死濮陽城　司馬懿退屯東阿縣",
+      "en": "THE DEATH OF LU MENG"
+    },
+    {
+      "order": 51,
+      "chapter_name": "第四卷 第五十一回 救東阿曹仁雙中伏",
+      "folder": "chapters/第四卷/51-救東阿曹仁雙中伏",
+      "cover": "章節封面/51-救東阿曹仁雙中伏.jpg",
+      "pages": 10,
+      "description": "救東阿曹仁雙中伏　破館陶于禁再被擒",
+      "en": "TWIN AMBUSHES"
+    },
+    {
+      "order": 52,
+      "chapter_name": "第四卷 第五十二回 定山東諸葛亮歸天",
+      "folder": "chapters/第四卷/52-定山東諸葛亮歸天",
+      "cover": "章節封面/52-定山東諸葛亮歸天.jpg",
+      "pages": 10,
+      "description": "定山東諸葛亮歸天　失江北孫仲謀殞命",
+      "en": "THE FALL OF TWO STARS"
+    },
+    {
+      "order": 53,
+      "chapter_name": "第四卷 第五十三回 黃公覆殉節九江口",
+      "folder": "chapters/第四卷/53-黃公覆殉節九江口",
+      "cover": "章節封面/53-黃公覆殉節九江口.jpg",
+      "pages": 10,
+      "description": "黃公覆殉節九江口　張翼德驅兵採石磯",
+      "en": "THE PASS OF JIUJIANG"
+    },
+    {
+      "order": 54,
+      "chapter_name": "第四卷 第五十四回 白門鼓角將帥成功",
+      "folder": "chapters/第四卷/54-白門鼓角將帥成功",
+      "cover": "章節封面/54-白門鼓角將帥成功.jpg",
+      "pages": 10,
+      "description": "白門鼓角將帥成功　黃海風濤君臣共命",
+      "en": "THE YELLOW SEA"
+    },
+    {
+      "order": 55,
+      "chapter_name": "第四卷 第五十五回 趙子龍按甲定閩甌",
+      "folder": "chapters/第四卷/55-趙子龍按甲定閩甌",
+      "cover": "章節封面/55-趙子龍按甲定閩甌.jpg",
+      "pages": 10,
+      "description": "趙子龍按甲定閩甌　蔣公琰督兵收交廣",
+      "en": "THE SOUTHERN MARCHES"
+    },
+    {
+      "order": 56,
+      "chapter_name": "第四卷 第五十六回 樓桑村樹萎殞真王",
+      "folder": "chapters/第四卷/56-樓桑村樹萎殞真王",
+      "cover": "章節封面/56-樓桑村樹萎殞真王.jpg",
+      "pages": 10,
+      "description": "樓桑村樹萎殞真王　柳城塞秋高來敵騎",
+      "en": "THE WITHERING TREE"
+    },
+    {
+      "order": 57,
+      "chapter_name": "第四卷 第五十七回 劉王孫正位繼中興",
+      "folder": "chapters/第四卷/57-劉王孫正位繼中興",
+      "cover": "章節封面/57-劉王孫正位繼中興.jpg",
+      "pages": 10,
+      "description": "劉王孫正位繼中興　龐丞相序官復舊制",
+      "en": "THE RESTORATION"
+    },
+    {
+      "order": 58,
+      "chapter_name": "第四卷 第五十八回 封功臣六王膺上賞",
+      "folder": "chapters/第四卷/58-封功臣六王膺上賞",
+      "cover": "章節封面/58-封功臣六王膺上賞.jpg",
+      "pages": 10,
+      "description": "封功臣六王膺上賞　畫軍區四督鎮雄邊",
+      "en": "SIX PRINCES, FOUR COMMANDS"
+    },
+    {
+      "order": 59,
+      "chapter_name": "第四卷 第五十九回 馬孟起衣錦返西涼",
+      "folder": "chapters/第四卷/59-馬孟起衣錦返西涼",
+      "cover": "章節封面/59-馬孟起衣錦返西涼.jpg",
+      "pages": 10,
+      "description": "馬孟起衣錦返西涼　曹子建悲歌行絕塞",
+      "en": "THE HERO'S HOMECOMING"
+    },
+    {
+      "order": 60,
+      "chapter_name": "第四卷 第六十回 深杯浮白鐵案掀翻",
+      "folder": "chapters/第四卷/60-深杯浮白鐵案掀翻",
+      "cover": "章節封面/60-深杯浮白鐵案掀翻.jpg",
+      "pages": 10,
+      "description": "深杯浮白鐵案掀翻　古墓冬青石人惆悵",
+      "en": "THE FINAL VERDICT"
+    }
+  ],
+  "total_chapters": 60,
+  "total_pages": 600
+}

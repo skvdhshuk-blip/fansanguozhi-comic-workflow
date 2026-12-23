@@ -41,6 +41,6 @@
 
 ## 说明
 
-- 生成物（无字页/成品页/扉页/封面/目录 PNG、PDF）不入库，运行后写到 `volumes/` 对应目录（已被 `.gitignore` 忽略）。
-- `build_hant_fx3.py` 需要本地已有渲染成品（`页-00-扉页/扉页.png`、`页-0N/无字页.png`）；仓库只含文本工程文件，因此初次克隆后需先按 README 的快速开始渲染一遍。
+- 运行时生成的 PNG/PDF/日志默认写到 `volumes/` 与 `build/`，已被 `.gitignore` 忽略；完整繁體版上线成品归档在 `finished/繁體版/`（文本工程仍在 `volumes/`）。
+- `build_hant_fx3.py` 需要本地已有渲染成品（`页-00-扉页/扉页.png`、`页-0N/无字页.png`）；仓库只含文本工程文件与最终成品，初次克隆后需先按 README 的快速开始渲染一遍。
 - 全套脚本按 4 卷 60 回设计（每回 9 页正文 + 1 扉页）；若改回数/页数，改 `common.STORY_PAGES` 与 `volumes/catalog.json` 即可。

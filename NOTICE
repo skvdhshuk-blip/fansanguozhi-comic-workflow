@@ -16,7 +16,12 @@ Source novel:
   《反三国演义》 by 周大荒 (1930) is in the public domain. This repository does not
   include the source novel text; 《反三国志》 is its comic adaptation.
 
+Included finished release:
+  finished/繁體版/ — the complete Traditional-Chinese edition published on CxC:
+  600 lettered pages (JPG), 60 chapter covers, 4 volume covers/tables of contents,
+  and the 4 assembled volume PDFs.
+
 Not included in this repository:
   - the full text of the source novel 《反三国演义》;
-  - rendered page images (无字页/成品页/扉页 PNG) and the assembled PDFs;
-  - cover source artwork, API keys, CxC credentials/session data and system fonts.
+  - full-resolution Simplified-Chinese working PNGs (无字页/成品页/扉页) and raw cover artwork;
+  - API keys, CxC credentials/session data and system fonts.

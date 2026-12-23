@@ -34,7 +34,7 @@ volumes/
 ```
 
 - 仓库只跟踪文本工程文件（story JSON、prompt.txt、气泡表.json、分镜脚本.md、catalog.json、文档）；
-  PNG/PDF/运行日志不入库（见 `.gitignore`）。本地跑完整流水线后生成物落在同样的卷目录下。
+  运行时生成的 PNG/PDF/日志由 `.gitignore` 忽略；完整繁體版上线成品（600 页 JPG + 60 张章封 + 卷封/目录 + 四卷 PDF）已归档在 `finished/繁體版/`；简体无损 PNG 成品页/无字页不入库。本地跑完整流水线后生成物落在同样的卷目录下。
 - 运行态（`queue_state.json`、`queue.log`）与中间产物默认写到 `build/`（已被忽略）。
 - `pipeline/common.py` 默认把仓库根当 `ROOT`、`<repo>/volumes` 当 `VOL`、`<repo>/volumes/story` 当 `STORY`，
   可用环境变量覆盖（见 §10）。
@@ -180,7 +180,7 @@ python3 pipeline/scan_bubbles.py --vol 1                # 扫描大块纯白区�
 python3 pipeline/make_pdf.py --vol 1 --out 反三国志-第一卷-龙起荆襄.pdf --quality 84
 ```
 
-按卷收集 `00-卷首/封面.png`、`目录-*.png`，每回 `页-00-扉页/扉页.png` + `页-01..09/成品页.png`，JPEG 重编码后手写 PDF 1.5 合成 A4 竖版。四卷繁體版 PDF 已随 CxC 上架素材产出（不入库）。
+按卷收集 `00-卷首/封面.png`、`目录-*.png`，每回 `页-00-扉页/扉页.png` + `页-01..09/成品页.png`，JPEG 重编码后手写 PDF 1.5 合成 A4 竖版。四卷繁體版 PDF 已随 CxC 上架素材产出，并归档在 `finished/繁體版/extras/`（约 218MB）；简体版 PDF 可由本脚本复现。
 
 ## 9. 繁體版与 CxC 上架素材 build_hant_fx3.py
 
@@ -207,7 +207,7 @@ python3 pipeline/build_hant_fx3.py --only vol1
 - 中间产物写 `build/_build_trad/`（可用 `CXC_HANT_WORK` 覆盖）；不修改任何原始简体文件。
 
 本次交付的繁體版结果：60 話 / 600 頁，`issues=0 geometry_diffs=0`；四卷各约 55MB PDF。
-仓库 `cxc/` 收录了本次实际使用的 `上架文案.md` 与 `上架資訊.json`（不含图片与 PDF）。
+仓库 `cxc/` 收录了本次实际使用的 `上架文案.md` 与 `上架資訊.json`；完整成品（600 頁 JPG、60 張章節封面、卷封/目錄、四卷 PDF）归档在 `finished/繁體版/`。
 
 ### CxC 上架结果
 
