@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "数日大雨初晴，\n元直辞别；\n备送至城外，\n痛哭失声。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "备岂敢以\n私情，误了\n军师孝道。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "老母病重\n在许都，庶\n不得不归。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "那乡人\n神色有异，\n须得留意。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

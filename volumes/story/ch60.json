@@ -1,0 +1,866 @@
+{
+  "no": 60,
+  "folder": "第六十回-深杯浮白铁案掀翻",
+  "title": "深杯浮白铁案掀翻",
+  "summary": "全书编竣，书生自白著书心迹，阻风吟诗，误入怪梦：古庙群王聚议，铁案掀翻，翁仲石人入殿，梦醒旧稿犹在，青山长存。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "河州 · 灯下起稿",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "河州衙斋 · 夜至晨",
+      "setting_en": "A quiet government-office study in Hezhou in the northwest on a clear night: white paper windows, a brick bed, a wooden desk with an oil lamp, inkstone and stacked sheets of paper, pale loess hills and willows outside, a mood of solitary devotion.",
+      "leave": "open pale wall at the top-left and upper-right of panel 1, open pale wall at the lower-left of panel 2, and open pale dawn sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide lamp-lit study shot",
+          "desc": "Top wide panel, wide shot inside a quiet government-office study in Hezhou at night: at the right-center-lower area, a middle-aged Chinese scholar in a long grey cotton gown with short cropped hair and a thin mustache sits at a simple wooden desk, bent over a sheet of paper with a brush in his hand, an oil lamp throwing warm golden light across his earnest face; on the desk lie an inkstone, a brush rest, a tea cup and a neat stack of written sheets; at the left a brick bed with a folded dark quilt and a row of thread-bound books on a low shelf; paper lattice windows show pale loess hills and bare willows under a cold moon; the upper-left corner and the upper-right area of this panel are open pale wall away from the faces. A book begins in a frontier study."
+        },
+        {
+          "pos": "bottom left, medium writing shot",
+          "desc": "Bottom-left panel, medium shot at the wooden desk: at the left-center, the middle-aged scholar in the long grey cotton gown bends over the paper with his brush tip lifted, his brow gently knit in thought, the oil flame reflected in his eyes; beside the inkstone a small pile of written sheets is held down by a bronze paperweight, and a tea cup sends up a thin thread of steam; a pale plaster wall and a paper window borders him at the left. The lower-left corner of this panel is an open pale wall away from his face. Quiet joy in making a world."
+        },
+        {
+          "pos": "bottom right, medium dawn window shot",
+          "desc": "Bottom-right panel, medium shot at the paper window at dawn: at the right-lower area, the middle-aged scholar in the long grey gown pushes open a paper window and rests one hand on the sill, looking out at the pale pink dawn over rolling loess hills, bare willows and a winding dry riverbed; a cool morning breeze lifts the edge of his sleeve, the desk with its stack of paper sits behind him and the oil lamp has burned out; a wide pale dawn sky fills the view. The lower-right corner of this panel is open pale dawn sky away from his face. A long task just begun."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "书生少承家学，性却疏宕；\n游宦河州，衙斋清净，\n每日读书遣闷，遂动笔\n草创《反三国志》数回。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "此地清净，\n正好草创\n此书！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.4931066,
+            0.2060547,
+            0.0905331,
+            0.0719401
+          ],
+          "tail_to": [
+            0.5381434,
+            0.241862
+          ],
+          "xy": [
+            0.5698529,
+            0.078125
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "夜阑人静，\n一笔一画，\n皆是心血。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "山高水长，\n且写且看！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "京华 · 听戏编书",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "京师戏园与报馆 · 夏",
+      "setting_en": "A crowded Peking opera house in the capital with red lanterns and flowing stage sleeves, a newspaper office with stacks of paper and ink, and a sweltering summer desk under a glaring window, a mood of idle pleasure turning to feverish writing.",
+      "leave": "open pale wall at the top-left and lower-left of panel 1, open pale wall at the upper-right of panel 2, and open pale wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall opera-house shot",
+          "desc": "Left tall panel, medium-wide shot inside a crowded Peking opera house in the capital: at the left-center, the middle-aged scholar in a long grey gown sits at a small table with tea, melon seeds and a rattan fan, clapping his palm in rhythm with a delighted face; at the right, a painted stage rises with red lacquer pillars and swaying paper lanterns, where a performer in a flowing embroidered costume sweeps long white sleeves across the boards; rows of seated listeners in long gowns fill the shadows, and warm lantern light mixes with drifting pipe smoke; the top-left corner and the lower-left area of this panel are open pale wall away from the faces. Lost for hours in music and song."
+        },
+        {
+          "pos": "right top, medium editor invitation shot",
+          "desc": "Right-top panel, medium shot in a newspaper office: at the right-upper area, a bold middle-aged editor with thick brows, a short mustache and a dark long gown slaps the scholar on the shoulder with a hearty grin, holding a folded newspaper in his other hand; the scholar in the grey gown looks up from a writing desk with an inkstone, a brush rack and a tall pile of paper; a paper window and shelves stacked with bound newspapers stand behind them. The upper-right corner of this panel is an open pale wall away from the faces. An old friend offers a column."
+        },
+        {
+          "pos": "right bottom, medium summer writing shot",
+          "desc": "Right-bottom panel, medium shot at a writing desk in high summer: at the right-lower area, the middle-aged scholar in a thin white cotton shirt with the sleeves rolled to his elbows bends over a sheet, writing fast while sweat beads on his forehead; beside him a tall stack of finished sheets, a bowl of tea, a rattan fan and a small dish of ink rest on the desk; the open lattice window behind shows glaring white summer sunlight and green branches, and the paper edges flutter in the hot draft. The lower-right corner of this panel is an open pale wall away from his face. Three thousand words a day, page after page."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "书生北游京师，终日听戏；\n长沙从军兵败，落魄北归。\n张尧卿办报，请主小说，\n伏案两三月，全书编竣。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张尧卿",
+          "style": "round",
+          "text": "小说一栏，\n就借重老兄\n大笔！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "终日听戏，\n乐不思蜀，\n真似阿斗！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "大热天，\n日写三千，\n好难编！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "书斋 · 深杯浮白",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "书斋 · 夜",
+      "setting_en": "A scholar study at night in the capital: a desk spread with manuscript sheets, a wine pot and cups, an oil lamp and rows of books, two skeptical guests in gowns, moonlight through the lattice, a mood of frank self-defense and freed laughter.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale wall at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium table-slap shot",
+          "desc": "Top-left panel, medium shot in a book-lined scholar study at night: at the left-center, the middle-aged scholar in the long grey gown sits behind a wooden desk and brings his palm down on the tabletop with a frank, impatient face; across the desk at the right sit two guests, one a thin gentleman in a long gown with round spectacles and a goatee, the other a younger man in a dark student jacket, both leaning back with raised brows; on the desk lie a wine pot, small cups, a stack of manuscript sheets and an oil lamp; bookshelves and a pale wall behind. The top-left corner and the upper-left side of this panel are open pale wall away from the faces. An honest man answers gossip."
+        },
+        {
+          "pos": "top right, medium skeptical guests shot",
+          "desc": "Top-right panel, medium shot on the two guests: the thin gentleman in the long gown with round spectacles strokes his goatee with a doubtful frown, while the younger man in the dark student jacket leans close to whisper behind his hand, glancing toward the desk; on the desk at the left edge stand a wine pot, two cups and a neat stack of manuscript sheets held down by a stone weight; the oil lamp glows warm and the pale wall behind them is bare. The top-right corner of this panel is an open pale wall away from the faces. Doubt hangs in the lamplight."
+        },
+        {
+          "pos": "bottom left, medium manuscript-pointing shot",
+          "desc": "Bottom-left panel, medium shot across the desk: at the left-center-lower area, the middle-aged scholar in the long grey gown leans forward and points firmly at the stack of manuscript sheets with one hand, his eyes bright and his face lit with conviction; the oil lamp flame stands between him and the two guests, whose sleeves and hands rest at the right edge; bookshelves and a hanging scroll of pale ink landscape fill the background. The lower-left corner of this panel is an open pale wall away from his face. A writer defends his own book."
+        },
+        {
+          "pos": "bottom right, medium raised-cup shot",
+          "desc": "Bottom-right panel, medium shot at the desk: at the right-lower area, the middle-aged scholar in the long grey gown lifts a wine cup high and drains it with a broad laugh, his face relaxed and bright; the empty cup tilts in his hand, the wine pot and manuscript stack sit beside the guttering oil lamp, and moonlight from the lattice window falls across his grey sleeve and a slender spray of plum blossom in a vase. The lower-right corner of this panel is an open pale wall away from his face. A deep cup, and a mind at ease."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "人疑卖弄才情，暗射当世；\n书生答：此书只为替孔明\n填愁补恨，吐气扬眉。\n深杯浮白，一吐为快！",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "有吃有喝，\n何苦犯贱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0923713,
+            0.1787109,
+            0.0657169,
+            0.0595703
+          ],
+          "tail_to": [
+            0.1245404,
+            0.2080078
+          ],
+          "xy": [
+            0.2665441,
+            0.1145833
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "此书只为\n孔明补恨，\n吐气扬眉！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1282169,
+            0.648112,
+            0.089614,
+            0.0725911
+          ],
+          "tail_to": [
+            0.1723346,
+            0.6839193
+          ],
+          "xy": [
+            0.2573529,
+            0.546875
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "深杯浮白，\n一吐为快！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "土星港 · 阻风吟诗",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "土星港江面 · 风雨将至",
+      "setting_en": "A lonely river harbor at Tuxing Port under gathering storm clouds: a small boat tied to a willow, grey water wrinkled by wind, a flickering cabin candle, then towering waves lifting the little boat, a mood of melancholy turning to sudden peril.",
+      "leave": "open pale storm sky at the top-left and top-right of panel 1, open pale cabin wall at the lower-left of panel 2, and open pale wave crest at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide harbor-boat shot",
+          "desc": "Top panel, wide shot at a lonely river harbor under gathering storm clouds: a small wooden boat is tied to an old willow on the bank, grey water wrinkled by a rising wind, reeds bending along the shore; at the right-upper area, the middle-aged scholar in a long grey gown stands at the bow with his hands clasped behind his back, his face lifted toward the dark clouds as he murmurs lines of verse; a boatman in a straw rain cape crouches by the tiller, and a pale storm sky presses low over distant hills. The top-left corner and the top-right corner of this panel are open pale storm sky away from the faces. A traveler held by contrary winds."
+        },
+        {
+          "pos": "middle, medium cabin-candle shot",
+          "desc": "Middle panel, medium shot inside the small cabin: at the left-center, the middle-aged scholar in the long grey gown sits at a low table with a wine cup and a sheet of paper, his brow knotted in melancholy as he stares at the flickering candle; the cabin has curved timber ribs, a rolled straw mat and a bundle of books in the corner; through the small round window the dark water heaves and reeds bend in the wind, and pale light from outside falls across his face. The lower-left corner of this panel is an open pale cabin wall away from his face. Seven days of wind, a heart full of worries."
+        },
+        {
+          "pos": "bottom, wide storm-boat shot",
+          "desc": "Bottom wide panel, dramatic wide shot on the river as the storm breaks: towering grey-green waves rise like mountains and toss the small boat high into the air, its mast tilted and its oars swinging; at the left-lower area, the boatman in a straw rain cape clings to a long pole with his mouth wide open in a shout; at the center-right, the middle-aged scholar in the long grey gown grips the cabin doorway with both hands, his wide sleeves whipping in the wind and his face pale with shock; spray and torn clouds fill the pale storm sky, and a fishing skiff is half swallowed by the waves in the distance. The bottom-left corner of this panel is an open pale wave crest away from the faces. A little boat on the back of the river."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "避难长沙，舟阻土星港，\n书生吟诗遣闷；诗罢风起，\n浪如山涌，小舟骤起骤落，\n几覆波底。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "未肯怨石尤\n神州有陆沉",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6695772,
+            0.069987,
+            0.042739,
+            0.0458984
+          ],
+          "tail_to": [
+            0.6907169,
+            0.0927734
+          ],
+          "xy": [
+            0.7352941,
+            0.0117188
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "临湘怕听\n云和瑟，\n惊起潜龙！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.3497243,
+            0.4169922,
+            0.073989,
+            0.0719401
+          ],
+          "tail_to": [
+            0.386489,
+            0.4527995
+          ],
+          "xy": [
+            0.5147059,
+            0.3548177
+          ]
+        },
+        {
+          "speaker": "艄公",
+          "style": "shout",
+          "text": "风浪太大，\n快伏舱底！",
+          "size": 28,
+          "max_w": 195,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "荒原 · 梦入古庙",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "河岸、荒山、黄昏荒庙 · 暮",
+      "setting_en": "A strange riverbank piled with stones, a forest edge where a cloud-wrapped mountain blocks the way, a river covered with floating bodies, and a deserted temple with an ancient tomb in its rear courtyard at dusk, a mood of eerie dread.",
+      "leave": "open pale river sky at the top-left of panel 1, open pale misty sky at the upper-right of panel 2, open pale river water at the lower-left of panel 3, and open pale dusk sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide stone-bank shot",
+          "desc": "Top-left panel, wide shot on a strange riverbank after the storm: the sky has cleared and the light is pale; at the center-right, the middle-aged scholar in the long grey gown stands on the muddy bank looking down in wonder at piles of river stones heaped in winding rows at his feet; beyond him the forest edge rises dark and a thin trail of cooking smoke drifts over the far trees, and the water is calm as glass. The top-left corner of this panel is an open pale river sky away from his face. A quiet shore full of riddles."
+        },
+        {
+          "pos": "top right, medium mountain-blocked shot",
+          "desc": "Top-right panel, medium shot at the edge of the forest: at the right-upper area, the middle-aged scholar in the long grey gown pushes through the last dark trunks and stops short, looking up with a startled face at a towering cloud-wrapped mountain that rises straight before him; the woods behind him are dense and dim, pale mist coils around the lower slopes, and a narrow deer track ends at the rock face. The upper-right corner of this panel is an open pale misty sky away from his face. No road onward, no smoke after all."
+        },
+        {
+          "pos": "bottom left, medium river-of-bodies shot",
+          "desc": "Bottom-left panel, medium shot back at the river's edge at twilight: at the left-center-lower area, the middle-aged scholar in the long grey gown stands frozen with one hand raised, staring at the empty mooring post where his boat should be; across the grey water drift many pale bodies in torn military coats and ragged clothes, clustered toward the near bank; willows bend over the empty post and a cold pale light lies on the water. The lower-left corner of this panel is an open pale river water away from his face. A boat gone, a river of the dead."
+        },
+        {
+          "pos": "bottom right, wide temple-tomb shot",
+          "desc": "Bottom-right panel, wide shot at a deserted mountain temple at dusk: at the right-lower area, the middle-aged scholar in the long grey gown hurries toward the dark gateway of a shabby temple, one sleeve raised against the gloom; beyond the gate, past a weedy courtyard and ancient pines, a dark ancient tomb mound stands in the rear garden wrapped in shadow, winter-green shrubs and twisted roots around it, squirrels darting across the stones and a nightjar perched on a dead branch; the last pale dusk sky glows over the roof. The lower-right corner of this panel is an open pale dusk sky away from his face. A haunted place to spend the night."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "风定登岸，乱石堆堆似阵；\n林尽山挡，回看坐舟已失，\n满河浮尸；黄昏奔入荒庙，\n后院古墓黑影，夜鹰怪叫。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "林尽山挡，\n无路可上！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7706801,
+            0.2809245,
+            0.0317096,
+            0.0315755
+          ],
+          "tail_to": [
+            0.7863051,
+            0.2965495
+          ],
+          "xy": [
+            0.7720588,
+            0.1302083
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "船不见了！\n满河浮尸，\n如之奈何！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "古墓黑影，\n且宿一宵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "古庙 · 群王聚议",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荒庙大殿 · 夜半",
+      "setting_en": "The ruined main hall of a mountain temple at midnight: pale moonlight through broken lattice windows, dust and cobwebs, shadows of weapons and robed figures, a mood of ghostly solemn assembly.",
+      "leave": "open pale moonlit wall at the top-left and upper-right of panel 1, open pale moonlit floor at the lower-left of panel 2, and open pale moonlit wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide ghost-hall assembly shot",
+          "desc": "Top wide panel, wide shot inside the ruined main hall of a mountain temple at midnight: pale moonlight slants through broken lattice windows across the dusty floor; at the center and left, a crowd of shadowy figures in ancient robes and armor sit on the ground in a great circle around a majestic king in ceremonial robes seated on a raised stone dais, and behind that king stands a tall calm figure in a feathered headdress holding a white feather fan; at the right-center-lower area, the middle-aged scholar in the long grey gown crouches behind a broken window, peering in with wide eyes, his face half lit by the moon; weapons of every shape lean and glint among the shades. The upper-left corner and the upper-right area of this panel are open pale moonlit wall away from the faces. A midnight court of ghosts."
+        },
+        {
+          "pos": "bottom left, medium blade-king shot",
+          "desc": "Bottom-left panel, medium shot on the temple floor: at the left-center-lower area, the dark shoulder and half face of the middle-aged scholar peek from behind a cracked pillar; in the center, a king with a strange purple-tinged beard and a golden crown rises as if to welcome another; at the right, a tall king strides in with a three-foot sword in his hand and all the seated shades rise and bow, and he takes the highest seat; the pale moonlit hall, a cracked pillar and drifting dust surround the silent ceremony. The lower-left corner of this panel is an open pale moonlit floor away from the faces. The highest seat is taken by the sword."
+        },
+        {
+          "pos": "bottom right, medium odd-crowned kings shot",
+          "desc": "Bottom-right panel, medium shot near the stone dais: at the right-lower area, the middle-aged scholar peeks past a carved pillar with a puzzled frown; before him at the left, a king with a short mustache and a crooked crown shuffles in carrying a pair of embroidered shoes in one hand, and a king wearing a tall Jin-style cap steps forward to sit beside him, the two leaning their heads together and whispering; other shades sit around them with expressionless faces under the moonlight. The lower-right corner of this panel is an open pale moonlit wall away from the faces. Strange guests at a stranger council."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜宿廊下，梦入古庙大殿：\n诸王陆续而至，席地聚议；\n兵器乱晃，纱帽头巾者穿梭\n往来，书生隔窗窥看。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "殿中无火，\n哪来这许多\n王者？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8074449,
+            0.1839193,
+            0.0409007,
+            0.0380859
+          ],
+          "tail_to": [
+            0.8276654,
+            0.2027995
+          ],
+          "xy": [
+            0.5698529,
+            0.0729167
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "提剑王者，\n竟据上座！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0519301,
+            0.6513672,
+            0.0335478,
+            0.0654297
+          ],
+          "tail_to": [
+            0.0693934,
+            0.6852214
+          ],
+          "xy": [
+            0.0220588,
+            0.5208333
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "歪冠提鞋，\n晋冠并坐，\n交头接耳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8469669,
+            0.6722005,
+            0.0868566,
+            0.0758464
+          ],
+          "tail_to": [
+            0.8901654,
+            0.7099609
+          ],
+          "xy": [
+            0.8023897,
+            0.8398438
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "大殿 · 铁案掀翻",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荒庙大殿 · 夜半",
+      "setting_en": "The moonlit haunted hall in uproar: a fierce warrior storms in, a king is thrown down, the highest king draws his sword to rebuke, wind sweeps the hall and ghostly shades weep, a mood of old grudges and bitter judgment.",
+      "leave": "open pale moonlit wall at the top-left and upper-left of panel 1, open pale moonlit wall at the top-right of panel 2, open pale moonlit floor at the lower-left of panel 3, and open pale moonlit wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium brawl shot",
+          "desc": "Top-left panel, medium action shot inside the moonlit hall: at the center, a burly warrior with a leopard-like ferocious face, round glaring eyes and a bristling black beard charges in and drags a purple-bearded king down from his seat, pressing him to the floor and pounding him with his fist; the king's crown rolls aside and the seated shades lean away in alarm; at the left-center, the middle-aged scholar peeks from behind a broken lattice with a startled face, his eyes wide. The top-left corner and the upper-left side of this panel are open pale moonlit wall away from the faces. An old grudge settles its own account."
+        },
+        {
+          "pos": "top right, medium silent-rebuke shot",
+          "desc": "Top-right panel, medium shot on the raised dais: the highest king, a commanding figure in dark ceremonial robes with a three-foot sword laid across his knees, leans forward with one hand raised as if to stop the beating, his face full of weary sorrow; around him the other shades shrink back, some covering their faces with their sleeves; pale moonlight falls through the broken roof onto the dais, and dust drifts in the cold beam. The top-right corner of this panel is an open pale moonlit wall away from the faces. A ruler shamed by his own example."
+        },
+        {
+          "pos": "bottom left, medium sword-rebuke shot",
+          "desc": "Bottom-left panel, medium shot before the dais: at the left-center-lower area, the highest king rises with his three-foot sword half drawn and speaks with a grieved face, his dark robe blown sideways by a sudden wind; behind him the shades sit in a ring with bowed heads and raised sleeves, tears glistening on their faces, while the windswept dust whirls across the temple floor and a broken window shutter rattles. The lower-left corner of this panel is an open pale moonlit floor away from his face. A confession old as history."
+        },
+        {
+          "pos": "bottom right, medium long-sigh shot",
+          "desc": "Bottom-right panel, medium shot at the dais steps: at the right-lower area, the highest king lifts his head in a long sigh, his sword lowered at his side and his face turned toward the broken roof; wind sweeps the hall, lifting the corners of his robe and scattering dust and dry twigs across the floor, while the shades bow their heads and weep around him; pale moonlight breaks through the ragged clouds overhead. The lower-right corner of this panel is an open pale moonlit wall away from his face. Wind answers an ancient sigh."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "最上王者按剑叱止，\n仰天长叹；大风四起，\n满殿诸王一齐垂泪。\n旧恨难消，铁案掀翻！",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "豹头环眼人\n揪王按地\n痛打！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0170037,
+            0.1708984,
+            0.035386,
+            0.0472005
+          ],
+          "tail_to": [
+            0.0344669,
+            0.1930339
+          ],
+          "xy": [
+            0.0220588,
+            0.2929688
+          ]
+        },
+        {
+          "speaker": "最上王者",
+          "style": "round",
+          "text": "是我做坏\n榜样，抢夺\n天下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "最上王者",
+          "style": "round",
+          "text": "还念旧恨，\n不怕外人\n听去笑话？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7550551,
+            0.601237,
+            0.0363051,
+            0.0289714
+          ],
+          "tail_to": [
+            0.7725184,
+            0.6155599
+          ],
+          "xy": [
+            0.8363971,
+            0.6803385
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "古庙 · 石人入梦",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荒庙大殿与江舟 · 夜半至黄昏",
+      "setting_en": "The haunted hall bursting into chaos as giant stone-statue warriors stride in, ghostly kings fly apart, stone giants bump heads and weep, then a sudden waking in the dusk-lit boat cabin, a mood of wild dream- terror dissolving into relief.",
+      "leave": "open pale moonlit wall at the top-left and mid-left of panel 1, open pale moonlit wall at the upper-right of panel 2, and open pale dusk light at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, wide stone-giants-entering shot",
+          "desc": "Top-left panel, wide chaotic shot inside the haunted hall: the great temple doors have fallen inward and a double file of colossal warrior statues, armoured stone giants with stern square faces and pillar-like limbs, stride into the hall in a whirling dance; the shades scramble in terror and scatter, while several kings rise and fly upward through the broken roof into the night; at the left-center-lower area, the middle-aged scholar in the grey gown clings to the window ledge, staring in horror. The top-left corner and the left side of this panel are open pale moonlit wall away from the faces. Stone sentinels come alive."
+        },
+        {
+          "pos": "top right, medium stone-giants-weeping shot",
+          "desc": "Top-right panel, medium shot on the temple floor: a cluster of the colossal stone warriors gather in the moonlight and knock their stone heads gently together one after another, a low trembling sound seeming to rise from their chests, as if they were sobbing; dust sifts from their shoulders and pale moonbeams cut through the gloom; at the right-center, the middle-aged scholar in the grey gown watches in wonder from behind a pillar. The upper-right corner of this panel is an open pale moonlit wall away from the faces. Even stone giants weep."
+        },
+        {
+          "pos": "bottom, wide waking-in-boat shot",
+          "desc": "Bottom wide panel, wide shot inside the small boat cabin at dusk: the cabin is much smaller than the hall, with curved timber ribs and a rolled straw mat; at the center, the middle-aged scholar in the grey gown sits up abruptly from a luggage chest, drenched in cold sweat, one hand clutching his chest and his eyes wide; at the center-right, a boatman in a straw hat kneels beside him and pats his shoulder; the cabin door stands open to a calm pale golden river and green hills at dusk, the wind has died, and the little book of manuscript rests beside the scholar's knee. The lower-right corner of this panel is an open pale dusk light away from the faces. It was all a dream on the river."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "殿门轰倒，翁仲巨人涌入；\n诸王飞散，巨人碰头啜泣，\n又起旋舞扑窗，书生大叫\n一声，醒来犹在舟中。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "巨人对碰，\n竟像在哭！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8855699,
+            0.3011068,
+            0.0445772,
+            0.0628255
+          ],
+          "tail_to": [
+            0.9076287,
+            0.3323568
+          ],
+          "xy": [
+            0.6801471,
+            0.1888021
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "石人活了！\n诸王飞去了",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0409007,
+            0.3395182,
+            0.0317096,
+            0.038737
+          ],
+          "tail_to": [
+            0.0565257,
+            0.3583984
+          ],
+          "xy": [
+            0.1654412,
+            0.2604167
+          ]
+        },
+        {
+          "speaker": "艄公",
+          "style": "round",
+          "text": "客官梦魇，\n快些醒来！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5795037,
+            0.6526693,
+            0.0537684,
+            0.0576172
+          ],
+          "tail_to": [
+            0.6061581,
+            0.6813151
+          ],
+          "xy": [
+            0.7536765,
+            0.5859375
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "江干 · 青山长存",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江干 · 黄昏",
+      "setting_en": "A calm riverbank at dusk after the storm: green hills and a clear river, a thin thread of cooking smoke from a distant village, a small boat moored in the reeds, an old hand-bound book in the scholar's hands, and a vast pale evening sky, a mood of quiet wonder and farewell.",
+      "leave": "open pale evening sky at the top-left and lower-left of panel 1, open pale evening sky at the upper-right of panel 2, and open pale evening sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall riverbank finale shot",
+          "desc": "Left tall panel, medium-wide shot on the riverbank at dusk: the storm has passed and the light is golden and calm; at the left-center, the middle-aged scholar in the long grey gown stands facing the river holding an old hand-bound book with a faded indigo cover in both hands, his face quiet and wondering; behind him the small boat rests in the reeds, and beyond the wide calm water green hills, a thread of cooking smoke and a few tiled roofs gather in the clear evening air; the top-left corner and the lower-left area of this panel are open pale evening sky away from his face. Old pages in hand, green hills before him."
+        },
+        {
+          "pos": "right top, medium old-manuscript shot",
+          "desc": "Right-top panel, medium shot beside the moored boat: at the right-upper area, the middle-aged scholar in the long grey gown looks down at the old hand-bound book in his hands with a gentle, rueful smile, his thumb resting on the faded indigo cover; behind him the boatman sleeps sprawled on the deck in the golden light and a small bundle of books lies beside a bamboo hat; the calm river and a pale evening sky stretch behind. The upper-right corner of this panel is an open pale evening sky away from his face. A dream caught between two pages."
+        },
+        {
+          "pos": "right bottom, wide final twilight shot",
+          "desc": "Right-bottom panel, wide shot of the riverbank and the wide world at dusk: at the right-lower area, the middle-aged scholar in the long grey gown stands at the water's edge with his hands clasped behind his back and the old book tucked under one arm, gazing across the vast calm river toward layered green hills and a pale afterglow; the water mirrors the sky, a single small boat floats tiny in the distance, and the long grasses bend gently along the bank. The lower-right corner of this panel is an open pale evening sky away from his face. Heaven and earth are long; the book is closed."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "梦醒日暮，旧稿落于身畔，\n正是前三回底本；出舱远眺\n风定天晴，青山永在，\n绿水长存，全书收束。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "旧稿尚在，\n青山长存！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "前不见古人\n后不见来者",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.136489,
+            0.3473307,
+            0.0556066,
+            0.0530599
+          ],
+          "tail_to": [
+            0.1640625,
+            0.3733724
+          ],
+          "xy": [
+            0.0220588,
+            0.2148438
+          ]
+        },
+        {
+          "speaker": "书生",
+          "style": "round",
+          "text": "念天地悠悠\n独怆然涕下",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    }
+  ]
+}

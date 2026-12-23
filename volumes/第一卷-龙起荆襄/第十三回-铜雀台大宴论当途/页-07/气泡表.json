@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操正待开口，\n曹丕出席反驳：\n『四弟之言甚谬！』\n群臣屏息。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹丕",
+      "text": "四弟之言\n甚谬！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "曹丕",
+      "text": "周武起西歧\n终诛殷纣\n汉高王关辅\n终殪项羽",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "曹丕",
+      "text": "天与不取，\n必受其咎！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

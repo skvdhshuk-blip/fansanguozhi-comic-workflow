@@ -1,0 +1,900 @@
+{
+  "no": 52,
+  "folder": "第五十二回-定山东诸葛亮归天",
+  "title": "定山东诸葛亮归天",
+  "summary": "孔明力疾遗书、星落历城，遗命徐庶总领南征；马超用姜维奇计席卷江北，甘宁丁奉败亡，孙权闻讯而卒。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "历城 · 病榻遗书",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "历城帅府内室 · 深夜",
+      "setting_en": "The inner bedchamber of the Shu command mansion in Licheng on a late night: a low bed, a small writing table cluttered with bamboo dispatches and a medicine bowl, warm bronze lamp glow against cold blue window paper, a heavy solemn mood of a dying strategist last labor.",
+      "leave": "open pale bed-curtain at the top-left of panel 1, open dark timber wall at the upper-right of panel 1, open pale wall at the lower-left of panel 2, and open dark floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top wide, medium-wide bedside shot",
+          "desc": "Top wide panel, medium-wide shot inside the bedchamber of the Shu command mansion in Licheng on a late night: at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan half-rises on a low bed and leans over a small writing table, one hand gripping a brush as he writes on a long strip of silk, his pale refined face thin and feverish yet calm, his eyes clear and steady; at the left of the bed, his eldest son, a fair-faced young man of about twenty with black hair in a neat topknot, wearing a white robe and a black cap, holds a bronze lamp high with a worried face, while a younger boy in a pale grey robe waits with a medicine bowl; stacks of bamboo dispatches, a bronze lamp, a porcelain medicine bowl and a folded campaign map crowd the table; cold blue night shows through the paper window; the top-left corner of this panel is an open pale bed-curtain away from the faces, and the upper-right area of this panel is an open dark timber wall away from his face. A dying statesman last labor."
+        },
+        {
+          "pos": "bottom left, medium dictation shot",
+          "desc": "Bottom-left panel, medium shot in the same bedchamber: at the left-center of this panel, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan sits propped against a bolster with a thick quilt over his knees, one trembling hand lifted as he dictates word by word, his brow beaded with sweat; at the right-center, his eldest son kneels at a low table and writes quickly on a strip of silk with a brush, tears on his cheeks; a bronze lamp, a jade inkstone and a cup of dark medicine sit between them; a pale folding screen stands behind the bed; the lower-left corner of this panel is an open pale wall away from the faces. A father last decree."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Bottom-right panel, medium close-up in the bedchamber: at the center-right of this panel, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan turns his face toward his eldest son with a last urgent light in his eyes, two thin fingers raised as he gives his final charge, his white feather fan lying beside his pillow; at the left, the young man in the white robe kneels with hands clasped and head bowed, a younger boy weeping behind him; warm lamplight touches the old strategist cheek, the window shows deep blue night, and a rolled silk scroll rests on the quilt; the bottom-right corner of this panel is an open dark floor away from the faces. A last charge to his son."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超黄忠姜维底定山东，\n孔明病势日重，力疾\n作书，部署镇抚与\n南征诸将。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "山东既定，\n当乘胜势，\n荡定淮南！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5537684,
+            0.1162109,
+            0.0997243,
+            0.0628255
+          ],
+          "tail_to": [
+            0.6034007,
+            0.1474609
+          ],
+          "xy": [
+            0.7794118,
+            0.046875
+          ]
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "臣死之后，\n可委元直\n继任元帅。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1861213,
+            0.4378255,
+            0.0923713,
+            0.0654297
+          ],
+          "tail_to": [
+            0.2320772,
+            0.4703776
+          ],
+          "xy": [
+            0.3161765,
+            0.3984375
+          ]
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "三路合兵，\n江南可定！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5445772,
+            0.7333984,
+            0.1034007,
+            0.0758464
+          ],
+          "tail_to": [
+            0.5960478,
+            0.7711589
+          ],
+          "xy": [
+            0.3713235,
+            0.6822917
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "历城 · 将星陨落",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "历城帅府病榻 · 黎明",
+      "setting_en": "The same bedchamber at grey dawn: pale light through paper windows, white candles burning low, a dying strategist propped on his bed and his two sons kneeling beside him, a mood of hushed grief and solemn farewell.",
+      "leave": "open pale bed-curtain at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale floor at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium deathbed shot",
+          "desc": "Top-left panel, medium shot inside the bedchamber at grey dawn: at the center-right, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan lies propped on a low bed, his face ashen and his breathing faint, a white quilt drawn to his chest, his tall black scholar cap resting on a low table beside a cold bronze lamp; at the left-center, his eldest son, a fair-faced clean-shaven young man of about seventeen with clear bright eyes and black hair in a neat topknot, wearing a white mourning robe and a black cap, kneels by the bed holding his thin hand, and a younger boy in a pale grey robe kneels behind him with reddened eyes; two white candles burn low on the table, and pale dawn light seeps through the paper window; the top-left corner of this panel is an open pale bed-curtain away from the faces. A life burning to its end."
+        },
+        {
+          "pos": "top right, tight close-up",
+          "desc": "Top-right panel, tight close-up at the bedside: at the center-top of this panel, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan opens his eyes wide for the last time, his gaunt face lit by a shaft of pale dawn, his lips moving with a final charge, his white feather fan resting on the quilt beside his hand; a young man face in a black cap is seen from behind at the lower-left, bowed close to the bed; the edge of the white quilt and a bronze lamp form the lower background; the upper-right corner of this panel is an open pale wall away from his face. The last words of a great minister."
+        },
+        {
+          "pos": "bottom left, medium kneeling shot",
+          "desc": "Bottom-left panel, medium shot beside the bed: at the left-center of this panel, the eldest son, a fair-faced clean-shaven young man of about seventeen with clear bright eyes and black hair in a neat topknot, wearing a white mourning robe and a black cap, kneels on the timber floor, his forehead pressed to the floorboards, tears dripping from his eyes as he accepts the last charge; behind him his younger brother kneels with his sleeves raised to his face; a white candle and the corner of the bed appear at the right edge; the lower-left corner of this panel is an open pale floor away from the faces. A son solemn vow."
+        },
+        {
+          "pos": "bottom right, medium mourning shot",
+          "desc": "Bottom-right panel, medium shot in the bedchamber at dawn: at the center-right of this panel, the eldest son, a fair-faced clean-shaven youth of about seventeen with a smooth beardless face, a bare chin, no mustache and no beard, his black hair in a neat topknot under a small plain black cap, wearing a white mourning robe, kneels beside the bed and throws himself toward it, crying out with his young face twisted in grief, one hand gripping the white quilt; on the bed lies the dead great minister, a slender man in his late twenties with a thin mustache and a short chin beard and a tall black scholar's cap, wearing a white robe, his eyes closed and his face calm and still; at the left, the younger brother kneels with his face buried in his sleeves, while two armored officers kneel at the doorway with heads bowed; white candles flicker in the pale dawn light; the bottom-right corner of this panel is an open pale hall floor away from their faces. The pillar of Shu has fallen."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孔明张目，嘱诸葛瞻\n「年少贵宠，勿以骄\n满亡身」，言讫气绝，\n瞻兄弟抚床痛哭。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "年少贵宠，\n勿以骄满\n亡身！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7467831,
+            0.1044922,
+            0.0923713,
+            0.0914714
+          ],
+          "tail_to": [
+            0.792739,
+            0.1500651
+          ],
+          "xy": [
+            0.5670956,
+            0.0416667
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "父亲遗训，\n瞻不敢忘！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "shout",
+          "text": "父亲——！",
+          "size": 28,
+          "max_w": 195,
+          "face": [
+            0.761489,
+            0.6630859,
+            0.0960478,
+            0.070638
+          ],
+          "tail_to": [
+            0.8092831,
+            0.6982422
+          ],
+          "xy": [
+            0.515625,
+            0.7057292
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "历城 · 三将回灵",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "历城帅府灵堂 · 清晨",
+      "setting_en": "The mourning hall of the command mansion in Licheng at early morning: white mourning curtains, a lacquer coffin on a low bier, smoking incense, white candles and rows of kneeling officers, a cold blue-grey light with warm candle flames, a mood of stunned grief.",
+      "leave": "open pale mourning curtain at the top-left and mid-left of panel 1, open pale wall at the upper-right of panel 2, and open pale courtyard ground at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium arrival shot",
+          "desc": "Top-left panel, medium shot inside the mourning hall at early morning: at the left-center of this panel, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear in travel-stained silver-white armor and white lion cloak kneels before a lacquer coffin on a low bier and presses his forehead against its edge, his shoulders shaking with sobs; behind him at the left edge, a white-haired veteran general in dark iron armor over an old red coat with a red-plumed helmet and a young officer in light silver armor kneel with bowed heads; the hall is hung with white mourning curtains and white candles, incense smoke curls upward, and rows of soldiers in white headbands kneel along the walls; the top-left corner and the mid-left area of this panel are an open pale mourning curtain away from the faces. A general deepest grief."
+        },
+        {
+          "pos": "top right, close-up on the coffin",
+          "desc": "Top-right panel, medium close-up around the open coffin: at the left, the dead strategist lies in the lacquer coffin with a calm face and a faint smile on his lips, his white crane-feather robe and tall black cap arranged neatly, a white feather fan beside his folded hands; at the right-center of this panel, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear leans forward with wide astonished eyes, one hand gripping the coffin edge; a white candle and a bronze incense burner stand close by; the upper-right corner of this panel is an open pale wall away from the faces. An inexplicable smile on a dead face."
+        },
+        {
+          "pos": "bottom wide, medium-wide mourning shot",
+          "desc": "Bottom wide panel, medium-wide shot in the courtyard before the mourning hall at morning: at the center-right of this panel, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre raises one hand as he gives orders, his strong tanned face grave; at the left, a young general in silver-white armor and a white lion cloak and a young officer in light silver armor over a blue robe stand with cupped fists, while a long line of soldiers in white mourning headbands kneel before the hall; white mourning curtains hang from the eaves, a stone incense burner smokes in the courtyard, and a mounted messenger gallops out through the gate toward the road; the lower-right corner of this panel is an open pale courtyard ground away from the faces. A funeral ordered with a general discipline."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超黄忠姜维回兵历城，\n孔明已逝一日；三将\n抚棺大哭，黄忠主持\n丧事，挂孝发丧。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "元帅面容，\n竟带笑意！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8074449,
+            0.1162109,
+            0.1015625,
+            0.0719401
+          ],
+          "tail_to": [
+            0.8579963,
+            0.1520182
+          ],
+          "xy": [
+            0.6332721,
+            0.015625
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "元帅深恩，\n超肝脑涂地\n难报万一！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.2504596,
+            0.2099609,
+            0.0629596,
+            0.0472005
+          ],
+          "tail_to": [
+            0.2817096,
+            0.2333984
+          ],
+          "xy": [
+            0.2352941,
+            0.3619792
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "挂孝十日，\n即日发丧！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5261949,
+            0.6149089,
+            0.0813419,
+            0.0628255
+          ],
+          "tail_to": [
+            0.566636,
+            0.6461589
+          ],
+          "xy": [
+            0.4264706,
+            0.7727865
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "历城 · 王旨祭奠",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "历城帅府灵堂 · 日",
+      "setting_en": "The mourning hall in Licheng in cold daylight: an imperial prince envoy party in formal court dress, a lacquer coffin behind white curtains, ceremonial feather canopies and drums awaiting the funeral, a mood of high state honor and quiet sorrow.",
+      "leave": "open pale mourning curtain at the top-left and upper-left of panel 1, open pale wall at the top-right of panel 3, and open pale hall floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium decree-reading shot",
+          "desc": "Top-left panel, medium shot inside the mourning hall in cold daylight: at the left-center of this panel, the eldest son of the late marshal, a fair-faced young man of about twenty with black hair in a neat topknot, in a white mourning robe and black cap, kneels with both hands raised and tears on his cheeks as he receives an imperial decree; at the right, a young prince in a dark teal court robe with a tall black cap stands holding a roll of yellow silk, reading it aloud with a solemn face; behind them white mourning curtains hang behind the lacquer coffin, and two rows of officers in white headbands stand with bowed heads; the top-left corner and the upper-left area of this panel are an open pale mourning curtain away from the faces. A decree read beside a coffin."
+        },
+        {
+          "pos": "bottom left, medium ceremonial shot",
+          "desc": "Bottom-left panel, medium shot in the courtyard before the mourning hall in daylight: at the center, a row of honor guards in dark red coats hold tall feather canopies and long drums on poles, standing in two still lines beside a great lacquer coffin carriage draped in white; an old master of ceremonies in a dark blue robe reads from a long slip of bamboo; white mourning curtains hang from the eaves, and a pale winter sun shines over grey tiles; a low table bears bronze incense burners and white candles; the lower-left corner of this panel is an open pale courtyard ground away from the figures. Honor for the dead."
+        },
+        {
+          "pos": "right tall, two-tier audience shot",
+          "desc": "Right tall panel, tall shot inside the mourning hall in daylight: in the upper half of this panel, at the right-center, a young prince in a dark teal court robe and tall black cap holds a yellow silk decree high and reads it aloud, while at the left a white-haired veteran general in dark iron armor over an old red coat kneels to receive a seal box and a general tally; in the lower half, at the right-center of this panel, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands in gleaming silver-white armor and white lion cloak holding an opened short letter in both hands, his fierce bright eyes wet but resolute, a white feather fan and a folded silk scroll on a small table beside him; white mourning curtains, tall white candles and bronze incense burners fill the hall; the top-right corner and the lower-right area of this panel are open pale hall walls away from the faces. Honors for the dead, orders for the living."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "六七日间，汉中王令旨至，\n次子刘理赍旨祭奠；\n追赠大司马，晋封琅琊\n王，谥忠武，黄忠治丧。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘理",
+          "style": "round",
+          "text": "赠大司马，\n封琅琊王，\n谥号忠武！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8276654,
+            0.1201172,
+            0.0795037,
+            0.0667318
+          ],
+          "tail_to": [
+            0.8671875,
+            0.1533203
+          ],
+          "xy": [
+            0.6488971,
+            0.0520833
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "臣代亡父，\n叩谢王恩！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1254596,
+            0.2294922,
+            0.073989,
+            0.0615234
+          ],
+          "tail_to": [
+            0.1622243,
+            0.2600911
+          ],
+          "xy": [
+            0.1397059,
+            0.109375
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "末将即日\n进兵，以成\n元帅之志！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7504596,
+            0.5445964,
+            0.073989,
+            0.0563151
+          ],
+          "tail_to": [
+            0.7872243,
+            0.5725911
+          ],
+          "xy": [
+            0.5680147,
+            0.5364583
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "历城 · 遗命南征",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "历城汉军大帐与校场 · 日",
+      "setting_en": "The Han command tent and the parade ground in Licheng in clear daylight: a tall war drum, a great map on a stand, armored officers in two rows, dust and pale sky beyond the tent flap, a mood of solemn purpose after a funeral.",
+      "leave": "open pale tent wall at the top-left and upper-left of panel 1, open pale camp sky in panel 2, open pale ground at the lower-left of panel 3, and open pale ground at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium command shot",
+          "desc": "Top-left panel, medium shot inside the Han command tent in clear daylight: at the center-left of this panel, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist stands behind a low table holding a bamboo scroll in one hand and a bronze command tally in the other, his clear earnest face solemn; at the right, a fierce burly general in dark iron armor and a young general in silver-white armor stand with cupped fists; a wide campaign map spread on the table, bronze lamps and a tall war drum at the tent wall; the top-left corner and the upper-left area of this panel are an open pale tent wall away from the faces. A new commander takes up the seal."
+        },
+        {
+          "pos": "top right, medium oath shot",
+          "desc": "Top-right panel, medium two-shot inside the command tent: at the left-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands in dark iron armor over black robes with his long serpent halberd in hand, one fist cupped and his round glaring eyes bright with resolve; at the right-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands in bright silver-white lamellar armor and a white cloak with a long silver-tipped spear, his sharp eyes steady as he cups his fist; between them a low table with a campaign map and a bronze tally; pale daylight pours in through the open tent flap behind them; the upper-right corner of this panel is an open pale camp sky away from the faces. Two generals answer with one voice."
+        },
+        {
+          "pos": "bottom left, medium order shot",
+          "desc": "Bottom-left panel, medium shot at the tent entrance in daylight: at the center-left of this panel, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear holds a bronze command tally in his left hand and a long silver-tipped spear in his right, his face calm and resolute as he bows slightly in acceptance; behind him four officers in dark red and silver armor wait with spears, and Ma Yunlu, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing silver-white riding armor with a red sash, wielding a long silver spear, a short red cloak on her shoulders, stands half a step behind him; beyond the tent flap, lines of Shu soldiers and tall supply carts stretch across the parade ground; the lower-left corner of this panel is an open pale ground away from the faces. The vanguard takes its orders."
+        },
+        {
+          "pos": "bottom right, medium order shot",
+          "desc": "Bottom-right panel, medium shot before the tent in daylight: at the center-right of this panel, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd grips his long serpent halberd and leans forward with an eager glare, one fist cupped; at the left, a lean scholar-strategist in a slate-blue robe holds up a campaign map and points along a river line; behind them soldiers carry war drums and bundles of spears across the parade ground under a pale sky; the bottom-right corner of this panel is an open pale ground away from the faces. The vanguard of the southern army."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "元直升帐宣令：子龙出\n舒六会水师取九江，\n张飞攻小岘，马超\n进兵淮阴。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "庶虽不才，\n愿与诸君\n同定江南！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0923713,
+            0.1370443,
+            0.0684743,
+            0.070638
+          ],
+          "tail_to": [
+            0.1263787,
+            0.1722005
+          ],
+          "xy": [
+            0.2720588,
+            0.0520833
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "云愿领本部\n直取九江！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1842831,
+            0.633138,
+            0.0776654,
+            0.0602214
+          ],
+          "tail_to": [
+            0.222886,
+            0.6630859
+          ],
+          "xy": [
+            0.1691176,
+            0.5104167
+          ]
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "末将与元直\n先取小岘！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7045037,
+            0.6461589,
+            0.0886949,
+            0.0680339
+          ],
+          "tail_to": [
+            0.7486213,
+            0.680013
+          ],
+          "xy": [
+            0.5928309,
+            0.7291667
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "宿迁 · 姜维献策",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "宿迁城下汉营与淮阴吴营 · 夜",
+      "setting_en": "The Han camp before Suqian and a dim Wu command room in Huaiyin at night: torchlight, a great map on a table, armored scouts, cold river mist, a mood of patient strategy against a cautious enemy.",
+      "leave": "open pale tent wall at the top-left and lower-left of panel 1, open pale wall at the upper-right of panel 2, and open pale ground at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, medium council shot",
+          "desc": "Left tall panel, medium shot inside the Han command tent before Suqian at night: at the left-center of this panel, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands leaning over a wide map on a table, one finger tracing a route around a lake toward a walled town, his bright handsome face lit by torchlight; at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits in silver-white armor with a white lion cloak, one hand on his knee as he listens with narrowed fierce eyes; bronze lamps, bamboo slips and a bronze wine cup lie on the table; the tent walls are dark with torch shadows, and through the entrance the distant watchfires of Suqian glow under a cold night sky; the top-left corner and the lower-left area of this panel are open pale tent walls away from the faces. A bold plan offered at midnight."
+        },
+        {
+          "pos": "top right, medium Wu council shot",
+          "desc": "Top-right panel, medium shot inside a dim Wu command room in Huaiyin at night: at the center-top of this panel, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, holds a slender baton over a map and speaks with steady confidence; beside him at the right, a wild bearded naval warrior in sleeveless dark leather-and-iron armor with a red sash and a bandanna leans on a long sabre, his fierce eyes bright; a bronze lamp flickers between them, and a cold river mist drifts past the open window; the upper-right corner of this panel is an open pale wall away from the faces. A cautious enemy chooses to wait."
+        },
+        {
+          "pos": "bottom right, medium order shot",
+          "desc": "Bottom-right panel, medium shot outside the tent on a torchlit slope before Suqian: at the center-right of this panel, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits astride a tall horse in gleaming silver-white armor and white lion cloak, one hand extending a bronze command tally toward an officer on foot; at the left, the young officer in light silver armor over a blue robe takes the tally with a bow, while two young generals in dark red armor stand behind him and cavalry with torches wait on the road; the dark walls of Suqian rise far in the background under a smoky night sky; the bottom-right corner of this panel is an open pale ground away from the faces. Three thousand riders for a hidden road."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超兵至宿迁，丁奉\n固守不出；姜维献计\n绕洪泽湖袭盱眙，\n进窥扬州。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "陆逊",
+          "style": "round",
+          "text": "马超兵锐，\n固守疲之，\n方可决战！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5923713,
+            0.1305339,
+            0.0776654,
+            0.0563151
+          ],
+          "tail_to": [
+            0.6309743,
+            0.1585286
+          ],
+          "xy": [
+            0.5340074,
+            0.0208333
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "绕洪泽湖，\n袭取盱眙，\n进窥扬州！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "分兵三万，\n伯约领之，\n径取盱眙！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7651654,
+            0.6057943,
+            0.0629596,
+            0.055013
+          ],
+          "tail_to": [
+            0.7964154,
+            0.633138
+          ],
+          "xy": [
+            0.7068015,
+            0.764974
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "盱眙 · 奇兵大掠",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "盱眙城墙、瓜洲渡口与建业吴宫 · 晨至午",
+      "setting_en": "The walls of Xuyi at dawn, a reedy ferry crossing at noon and the Wu palace hall in Jianye: scaling ladders, broken gates, smoke, reeds by the river, clerks and guards in a court suddenly alarmed, a mood of swift surprise.",
+      "leave": "open pale dawn sky at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale ground at the lower-left of panel 3, and open pale courtyard floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium assault shot",
+          "desc": "Top-left panel, medium-wide shot at the walls of Xuyi at dawn: a young officer in light silver armor over a blue robe swings his spear at the head of Shu soldiers who swarm up bamboo scaling ladders against a low grey city wall; smoke rises from a broken gate tower, arrows stick in the battlements, and a defender on the wall drops his shield; behind the attackers, torch flames and dawn mist mix in pale grey-blue light; the top-left corner of this panel is an open pale dawn sky away from the faces. A sudden dawn assault."
+        },
+        {
+          "pos": "top right, medium command on the wall",
+          "desc": "Top-right panel, medium shot on the captured wall of Xuyi in early morning: at the center-top of this panel, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands with one foot on a broken battlement, his long spear planted beside him, one arm stretched toward the south with a sharp order, his bright face confident; behind him at the right, a stocky, vigorous young Shu general in his twenties with a bold handsome face, thick dark brows and bright eyes, in dark red armor, grips his sabre and grins; a broken shield and fallen spears lie on the wall walk, and pale morning light spreads over grey roofs and distant canals; the upper-right corner of this panel is an open pale wall away from their faces. The road south lies open."
+        },
+        {
+          "pos": "bottom left, medium ambush shot",
+          "desc": "Bottom-left panel, medium action shot at a ferry crossing by tall reeds at noon: at the left-center of this panel, the young officer in light silver armor over a blue robe rises from the reeds with his spear raised and mouth open in a shout; at the right, a middle-aged Wu general in dark red armor topples backward from his saddle, an arrow in his shoulder, while Wu soldiers scatter along the muddy bank; a few flat ferry boats sit by the water, reeds bend in the wind, and the grey-green river stretches behind; the lower-left corner of this panel is an open pale ground away from the faces. An ambush at the crossing."
+        },
+        {
+          "pos": "bottom right, medium Wu court shock shot",
+          "desc": "Bottom-right panel, medium shot inside the Wu palace hall in Jianye at noon: at the center-right of this panel, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword rises halfway from his seat behind a low table, one hand pressed to the table edge and his square face pale with alarm, his eyes wide as he stares at messengers; on the table lie several opened bamboo dispatches and a tall stack of sealed tubes, one having rolled to the floor; at the left, two anxious officials in dark robes bend over the dispatches, and armed guards wait at the door; tall timber pillars and bronze lamps line the hall; the bottom-right corner of this panel is an open pale courtyard floor away from the faces. Alarm in the Wu court."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "姜维倍道袭破盱眙，\n留关兴守城，自与张\n苞大掠高邮六合；\n孙权急调水师。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "关兴守城，\n张苞随我\n直取扬州！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7063419,
+            0.1279297,
+            0.0629596,
+            0.0537109
+          ],
+          "tail_to": [
+            0.7375919,
+            0.1546224
+          ],
+          "xy": [
+            0.7582721,
+            0.0234375
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "shout",
+          "text": "孙静休走！",
+          "size": 28,
+          "max_w": 195,
+          "face": [
+            0.0960478,
+            0.6305339,
+            0.0629596,
+            0.0511068
+          ],
+          "tail_to": [
+            0.1272978,
+            0.6559245
+          ],
+          "xy": [
+            0.1654412,
+            0.5078125
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "急调水师，\n沿江严防！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7688419,
+            0.5953776,
+            0.0647978,
+            0.0511068
+          ],
+          "tail_to": [
+            0.801011,
+            0.6207682
+          ],
+          "xy": [
+            0.7693015,
+            0.6901042
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "泗阳 · 马超穷追",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "泗阳原野、高邮道与扬州城下 · 晨至午",
+      "setting_en": "The open grassland near Siyang at dawn and the road to Yangzhou at noon: wet grass, riderless horses, dust and torch smoke, two armies of cavalry and foot soldiers clashing before a city gate, a mood of relentless pursuit.",
+      "leave": "open pale morning sky at the top-left and mid-left of panel 1, open pale sky at the upper-right of panel 2, and open pale dust at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium charge shot",
+          "desc": "Top-left panel, medium action shot on the open grassland near Siyang at dawn: at the center-left of this panel, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides a white horse at the head of a column of armored cavalry, his long silver spear leveled and his white lion cloak streaming behind him as he points his whip toward the enemy; ahead at the right, foot soldiers of Wu scatter across the wet grass, dropping spears and shields, while a single mounted Wu warrior in sleeveless dark armor gallops away at the far edge; grey morning mist hangs over low reeds and a muddy river bend; the top-left corner and the mid-left area of this panel are an open pale morning sky away from the faces. A cavalry charge breaks the line."
+        },
+        {
+          "pos": "top right, medium blocking shot",
+          "desc": "Top-right panel, medium shot on a narrow road between low reeds at dawn: at the center-right of this panel, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow sits on a dark horse that rears half around, his long sabre raised across his chest and his fierce eyes glaring toward the left, his red sash and bandanna flaring in the wind; behind him a handful of Wu soldiers stumble back along the muddy road; wet reeds line the road, and pale mist parts over distant hills; the upper-right corner of this panel is an open pale sky away from his face. A lone warrior turns at bay."
+        },
+        {
+          "pos": "bottom wide, wide crossroads ambush shot",
+          "desc": "Bottom wide panel, wide shot on the road before the walls of Yangzhou at noon: at the center-right of this panel, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear on a grey horse wheels out from a grove with his spear leveled, while a stocky, vigorous young Shu general in his twenties with a bold handsome face, thick dark brows and bright eyes, in dark red armor on a brown horse bursts from the other side to cut off the road; between them Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, reins his horse back in alarm, his guards thrown into confusion; at the far right, a city gate opens and a bold young Wu officer in dark red armor charges out with a body of horsemen to cover the retreat; dust rises across the road, spears clash, and the grey wall of Yangzhou fills the background; the lower-right corner of this panel is an open pale dust cloud away from the faces. The trap closes before the city gate."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超破甘宁于泗阳，\n穷追陆逊至高邮；\n姜维张苞左右杀出，\n凌统开城救走陆逊。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "马超休走，\n甘宁在此！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7412684,
+            0.1292318,
+            0.0684743,
+            0.0563151
+          ],
+          "tail_to": [
+            0.7752757,
+            0.1572266
+          ],
+          "xy": [
+            0.8235294,
+            0.0208333
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "全军直冲，\n休教走了\n甘宁！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1732537,
+            0.1227214,
+            0.0629596,
+            0.0589193
+          ],
+          "tail_to": [
+            0.2045037,
+            0.1520182
+          ],
+          "xy": [
+            0.2683824,
+            0.015625
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "陆逊休走，\n姜维在此！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.2247243,
+            0.6110026,
+            0.0611213,
+            0.055013
+          ],
+          "tail_to": [
+            0.2550551,
+            0.6383464
+          ],
+          "xy": [
+            0.3492647,
+            0.5566406
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "射阳河 · 孙权殒命",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "射阳河口与建业吴王府 · 黄昏至夜",
+      "setting_en": "The surging river mouth at Sheyang at dusk and the candlelit bedchamber of the Wu palace at night: muddy waves, scattered arrows, a dying lord on his sickbed and a young heir beside a kneeling marshal, a mood of final ruin.",
+      "leave": "open pale river mist at the top-left of panel 1, open pale bank at the upper-right of panel 2, open pale wall at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide river shot",
+          "desc": "Top-left panel, wide shot at the mouth of the Sheyang River at dusk: in the center, a rider in dark leather-and-iron armor spurs a dark horse into the wide rushing current, the horse plunging chest-deep while white waves break around its neck; on the bank at the left, three mounted pursuers in silver and dark armor rein up at the water edge, spears lowered; reeds whip in the wind, dark clouds press low over the horizon, and the swollen river glows cold grey-blue under the last pale light; the top-left corner of this panel is an open pale river mist away from the faces. The river takes its due."
+        },
+        {
+          "pos": "top right, medium report shot",
+          "desc": "Top-right panel, medium shot inside a torchlit camp at dusk: at the center-top of this panel, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, cups his fist and reports with a grave face; behind him at the right, a fallen Wu officer in dark armor lies on a wooden stretcher with several arrows in his chest, covered half by a dark cloak, while Shu soldiers stand around with bows and empty quivers; a cooking fire and stacked spears mark the camp edge; the upper-right corner of this panel is an open pale bank away from the faces. Two enemies are no more."
+        },
+        {
+          "pos": "bottom left, medium deathbed shot",
+          "desc": "Bottom-left panel, medium shot inside the Wu palace bedchamber at night: at the left-center of this panel, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword half-rises from his sickbed with a huge effort, one thin hand clutching the quilt and the other stretched toward a kneeling marshal, his square face ashen and his eyes dim with despair; at the right, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, kneels beside the bed with his head bowed, and a pale young boy in a dark red robe stands at the foot of the bed clutching a sleeve; bronze lamps burn low, medicine bowls sit on a low table, and heavy curtains hang in deep shadow; the lower-left corner of this panel is an open pale wall away from the faces. The last words of a ruler."
+        },
+        {
+          "pos": "bottom right, medium succession shot",
+          "desc": "Bottom-right panel, medium shot inside the Wu palace hall at night: at the center-right of this panel, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, stands with one hand raised in a calm command, his narrow face grave; beside him at the left, the pale young boy in a dark red lord robe with a small crown stands straight with reddened eyes; behind them a mourner in white kneels by an incense table, and a tall scroll map of the Yangtze hangs on the timber wall beside a bronze lamp; the bottom-right corner of this panel is an open pale hall floor away from the faces. A boy lord and a heavy charge."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "甘宁溺死射阳河，\n丁奉乱箭阵亡；孙权\n闻败气阻而卒，陆逊\n扶孙亮严守长江。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "丁奉突围，\n乱箭射死！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5997243,
+            0.1083984,
+            0.0611213,
+            0.0511068
+          ],
+          "tail_to": [
+            0.6300551,
+            0.1337891
+          ],
+          "xy": [
+            0.6240809,
+            0.0182292
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "兴霸一亡，\n江南无人\n可守矣！\n后事累卿！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1401654,
+            0.586263,
+            0.0684743,
+            0.0667318
+          ],
+          "tail_to": [
+            0.1741728,
+            0.6194661
+          ],
+          "xy": [
+            0.3180147,
+            0.6263021
+          ]
+        },
+        {
+          "speaker": "陆逊",
+          "style": "round",
+          "text": "秘不发丧，\n扶立幼主，\n严守长江！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7100184,
+            0.5758464,
+            0.0574449,
+            0.0615234
+          ],
+          "tail_to": [
+            0.738511,
+            0.6064453
+          ],
+          "xy": [
+            0.5707721,
+            0.7369792
+          ]
+        }
+      ]
+    }
+  ]
+}

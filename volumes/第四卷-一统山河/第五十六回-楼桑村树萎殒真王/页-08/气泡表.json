@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰留郭淮守寨，选兵\n七万入柳城塞；鲜卑二\n将先至，讨战遇伏，三\n营齐开，强弩射退之。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "乘丧入塞，\n直取柳城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 764,
+      "y": 124,
+      "face": [
+        628,
+        162,
+        68,
+        84
+      ],
+      "tail": {
+        "to": [
+          662,
+          204
+        ]
+      }
+    },
+    {
+      "speaker": "鲜卑将",
+      "text": "汉营三寨，\n深沟高垒，\n不可轻进！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "三营齐开，\n强弩齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 544,
+      "y": 1232,
+      "face": [
+        578,
+        1042,
+        72,
+        82
+      ],
+      "tail": {
+        "to": [
+          614,
+          1083
+        ]
+      }
+    }
+  ]
+}

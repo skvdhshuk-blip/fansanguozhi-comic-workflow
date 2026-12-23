@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超马岱至许昌，徐庶郊迎\n祭告父墓，痛哭失声；马岱\n谏留马龙领兵奉祀，徐庶\n为许昌北郊镇将。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐庶",
+      "text": "孟起放心，\n老将军墓，\n岁岁祭奠！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "父亲在上，\n孩儿西归，\n特来祭告！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 312,
+      "y": 860,
+      "face": [
+        144,
+        701,
+        61,
+        64
+      ],
+      "tail": {
+        "to": [
+          174,
+          733
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "留马龙领兵\n千人，世守\n祭祀。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 712,
+      "y": 1036,
+      "face": [
+        887,
+        1169,
+        33,
+        36
+      ],
+      "tail": {
+        "to": [
+          910,
+          1180
+        ]
+      }
+    }
+  ]
+}

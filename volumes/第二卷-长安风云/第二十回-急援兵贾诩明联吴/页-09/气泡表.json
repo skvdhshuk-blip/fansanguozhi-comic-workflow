@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "白衣摇橹，暗藏\n刀兵；黑云压城，\n巴陵危在旦夕！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "潘璋",
+      "text": "到了巴陵，\n便取城池！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "潘璋",
+      "text": "白衣卸去，\n直取城门！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1030,
+      "face": [
+        189,
+        896,
+        27,
+        38
+      ],
+      "tail": {
+        "to": [
+          202,
+          915
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "巴陵，已在\n掌握！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

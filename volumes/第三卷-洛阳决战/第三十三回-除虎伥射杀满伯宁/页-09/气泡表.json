@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超夜渡洛水，受降诸葛\n诞，连破三屯；刺张雄、\n挑眭固，曹彰退兵；三营\n横亘偃洛，洛阳大震。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马岱",
+      "text": "三屯已破，\n速报主帅！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        820,
+        218,
+        64,
+        53
+      ],
+      "tail": {
+        "to": [
+          852,
+          245
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "眭固休走，\n吃我一枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 190,
+      "y": 785,
+      "face": [
+        122,
+        937,
+        45,
+        42
+      ],
+      "tail": {
+        "to": [
+          144,
+          958
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "诸屯已破，\n速退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 835,
+      "y": 890,
+      "face": [
+        902,
+        1061,
+        80,
+        103
+      ],
+      "tail": {
+        "to": [
+          942,
+          1112
+        ]
+      }
+    }
+  ]
+}

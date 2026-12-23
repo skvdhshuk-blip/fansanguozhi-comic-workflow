@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐晃遣人赴叶县告急，\n令钟会邓艾据崤函\n拒马超；黄忠至城下，\n不攻，先巡视。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐晃",
+      "text": "分头差人，\n紧守城池！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "城防坚固，\n不可强攻。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 860,
+      "face": [
+        209,
+        975,
+        58,
+        77
+      ],
+      "tail": {
+        "to": [
+          239,
+          1014
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "弘农筑垒，\n断敌援路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

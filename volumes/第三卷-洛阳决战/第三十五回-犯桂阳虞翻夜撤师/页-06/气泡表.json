@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "三日已满，惟一流卒\n逃回，报称山中\n遍是汉兵；虞汜\n急令连夜撤军回番禺。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "探卒",
+      "text": "山里尽伏兵\n同伴皆被擒\n惟我逃回！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "幸未入险，\n全军而返\n为上！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "连夜撤兵，\n不得声张！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 880,
+      "y": 1036,
+      "face": [
+        749,
+        1153,
+        47,
+        57
+      ],
+      "tail": {
+        "to": [
+          772,
+          1182
+        ]
+      }
+    }
+  ]
+}

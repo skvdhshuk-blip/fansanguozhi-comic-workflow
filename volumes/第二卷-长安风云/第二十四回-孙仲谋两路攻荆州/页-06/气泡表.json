@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云令军士换\n吴兵衣甲，赚开\n江夏南门；蒋钦\n仓皇东逃。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "衣甲已换，\n赚开南门！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 195,
+      "face": [
+        744,
+        224,
+        64,
+        95
+      ],
+      "tail": {
+        "to": [
+          777,
+          271
+        ]
+      }
+    },
+    {
+      "speaker": "吴守兵",
+      "text": "是朱将军\n得胜回城！\n开门！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 170,
+      "y": 300,
+      "face": [
+        232,
+        182,
+        53,
+        70
+      ],
+      "tail": {
+        "to": [
+          259,
+          219
+        ]
+      }
+    },
+    {
+      "speaker": "蒋钦",
+      "text": "赵云！你\n怎入城来？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 340,
+      "y": 860,
+      "face": [
+        263,
+        947,
+        55,
+        72
+      ],
+      "tail": {
+        "to": [
+          289,
+          982
+        ]
+      }
+    }
+  ]
+}

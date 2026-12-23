@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云定计：水师掩护\n陆军渡江，由庐山攻\n九江；向宠请檄长沙\n桂阳，分定各郡。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "水师掩护，\n渡过南岸，\n由庐山攻\n九江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "请檄长沙\n桂阳，分定\n各郡县！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        165,
+        1120,
+        62,
+        70
+      ],
+      "tail": {
+        "to": [
+          196,
+          1155
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "水陆并进，\n直抵城下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 850,
+      "y": 1238,
+      "face": [
+        754,
+        1043,
+        58,
+        79
+      ],
+      "tail": {
+        "to": [
+          783,
+          1082
+        ]
+      }
+    }
+  ]
+}

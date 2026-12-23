@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超兵临孟津，典满\n许仪迎敌；文鸯姜维\n绕攻城后，孙礼韩德\n惧地道，开北门出击。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙礼",
+      "text": "开城出击，\n勿使掘成！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 120,
+      "face": [
+        881,
+        336,
+        80,
+        77
+      ],
+      "tail": {
+        "to": [
+          922,
+          374
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "曹兵中计，\n杀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 780,
+      "face": [
+        154,
+        1015,
+        103,
+        115
+      ],
+      "tail": {
+        "to": [
+          220,
+          1075
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "南门已开，\n随我杀入！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1030,
+      "face": [
+        825,
+        875,
+        41,
+        51
+      ],
+      "tail": {
+        "to": [
+          846,
+          902
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "no": 58,
+  "folder": "第五十八回-封功臣六王膺上赏",
+  "title": "封功臣六王膺上赏",
+  "summary": "中兴少主还朝颁诏，追封孔明、册封关张马赵黄六王，论功行赏；庞统关羽画四大军区，四督镇守雄边，旌恤将士、表彰忠义。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "洛阳正殿 · 颁诏封功",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳正殿 · 秋晨",
+      "setting_en": "The great audience hall of the restored Han palace in Luoyang on a clear autumn morning: crimson pillars, a raised throne dais, rows of court officials and armored generals, a rolled silk edict on a lacquered tray, warm shafts of sunlight and tall crimson standards, a solemn expectant mood.",
+      "leave": "open pale hall wall at the top-left and upper-right of panel 1, open pale hall wall at the lower-left of panel 2, and open pale hall wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide throne-hall establishing shot",
+          "desc": "Top wide panel, wide establishing shot inside the great audience hall of the restored Han palace in Luoyang on a clear autumn morning: at the right-center, the young Han emperor, a slender young man in his early twenties with a gentle resolute face and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped crown with tassels, sits upright on the raised throne dais with one hand lifted in summons; at the left-center on the polished floor, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade and Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap stand at the head of the officials, both raising a rolled memorial scroll wrapped in dark silk; behind them rows of court officials in dark robes and armored generals in polished helmets stand in silent ranks; tall crimson pillars, hanging bronze lamps, a lacquered tray carrying a rolled silk edict tied with a crimson cord, morning sunlight slanting through high latticed windows. The upper-left corner and the upper-right area of this panel are open pale hall wall away from the faces. Solemn, expectant mood."
+        },
+        {
+          "pos": "bottom left, medium edict shot",
+          "desc": "Bottom-left panel, medium shot on the steps below the throne: at the left-center, the young Han emperor stands with one hand raised as he proclaims the edict, the wide silk scroll spread open in the hands of a kneeling attendant in a dark robe beside him; behind them the carved throne dais, a tall gilded screen and the folded sleeves of court officials fill the upper half; warm daylight from the high latticed windows falls across the crimson carpet and the golden edge of the silk roll, which bears no writing. The lower-left corner of this panel is an open pale hall wall away from the faces. A young ruler speaks with weight."
+        },
+        {
+          "pos": "bottom right, medium salute shot",
+          "desc": "Bottom-right panel, medium shot among the ranks of generals: at the right-lower area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade raises his clasped hands in salute with a stern joyful face; beside him at the center-left, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd beams broadly and cups his fists, and behind them a row of armored generals bow together with lifted sleeves; tall crimson pillars and bright silk hangings line the hall, and warm sunlight catches the polished helmets and shoulder plates. The lower-right corner of this panel is open pale hall wall away from the faces. Loyal, jubilant mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "中兴少主祭天南郊，\n回銮正殿受贺；云长\n士元呈请封功臣表，\n诏书随颁，大封功臣。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "少帝",
+          "style": "round",
+          "text": "朕承大命，\n论功行赏，\n昭示大公！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "少帝",
+          "style": "round",
+          "text": "卿等功在\n社稷，朕不\n敢忘！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "臣等谨奉\n诏书，宣示\n天下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "正殿 · 追封琅琊王",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳正殿偏殿 · 晨",
+      "setting_en": "A side hall of the Luoyang palace set for a memorial enfeoffment in morning light: a hanging portrait scroll on a dark wall, incense curling from a bronze burner, white silk and jade tokens laid on an altar table, a solemn mournful mood.",
+      "leave": "open pale hall wall at the top-left and lower-left of panel 1, open pale hall wall at the upper-right of panel 2, and open pale hall floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall memorial enfeoffment shot",
+          "desc": "Left tall panel, medium-wide shot in a side hall of the Luoyang palace during a memorial enfeoffment: at the left-center, a fair-faced clean-shaven young man of about eighteen with clear bright eyes and black hair in a neat topknot, wearing a dark court robe and a tall black cap kneels on a woven mat and receives a rolled royal patent tied with crimson silk with both hands, tears shining in his eyes; on the dark wall behind and to the right of him hangs a large portrait scroll of Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan, painted in pale ink against misty mountains; below the portrait an altar table holds a bronze incense burner with curling smoke, folded white silk, jade discs and three wine cups; two attendants in grey robes stand behind the kneeling official. The top-left corner and the lower-left area of this panel are open pale hall wall away from the faces. Mournful, reverent mood."
+        },
+        {
+          "pos": "right top, medium kinsmen shot",
+          "desc": "Right-top panel, medium shot beside the altar: at the right-upper area, a mature official in a dark plum court robe and a tall black cap with a thin mustache and a short chin beard bows with clasped hands, his face deeply moved; behind him at the center-left stand two other kinsmen in dark official robes, one older with grey temples and one younger, all lifting their sleeves in gratitude; a low table with folded silk and jade ornaments and a crimson pillar stand behind them. The upper-right corner of this panel is an open pale hall wall away from the faces. Gratitude and grief."
+        },
+        {
+          "pos": "right bottom, medium vow shot",
+          "desc": "Right-bottom panel, medium shot at the far end of the side hall: at the right-lower area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands with his hands clasped before the altar, his ruddy face solemn as he faces the painted portrait of the late chancellor; beside him two officials hold up rolls of white silk, and incense smoke drifts across the warm bronze lamp glow; the wall behind them is bare and pale. The lower-right corner of this panel is open pale hall floor away from the faces. A promise honored."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诏追封孔明为琅琊王，\n令诸葛瞻绍封；又推恩\n诸葛诞等，一门列侯；\n忠武王配享太庙。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛诞",
+          "style": "round",
+          "text": "先兄之功，\n庇及满门，\n诞等感戴！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "瞻敢不竭诚\n奉祀，无负\n先人！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "忠武王配享\n太庙，世世\n勿替！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "正殿 · 关张二王",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳正殿 · 晨",
+      "setting_en": "The great hall of the Luoyang palace at morning: two rows of tall crimson standards, golden morning light on polished armor, a low dais with silk patents and bronze seals, a mood of proud celebration and brotherly loyalty.",
+      "leave": "open pale hall wall at the top-left and left side of panel 1, open pale hall wall at the upper-right of panel 2, and open pale hall floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium seal shot",
+          "desc": "Top-left panel, medium shot in the great hall: at the left-center-lower area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade receives a heavy bronze seal and a rolled royal patent with both hands, his ruddy face glowing with grave joy; behind him an attendant in a dark robe holds open a lacquered box lined with red silk; crimson pillars, rows of officials' folded sleeves and warm morning light on the bronze fill the scene. The top-left corner and the left side of this panel are open pale hall wall away from the faces. An old oath rewarded."
+        },
+        {
+          "pos": "top right, medium cup shot",
+          "desc": "Top-right panel, medium shot: at the right-upper area, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd throws back his head in a great honest laugh as he lifts a small bronze wine cup, his dark tanned face bright with joy; beside him at the left an attendant in a grey robe offers a lacquered tray with royal gifts and a rolled patent; crimson hangings and pale wall behind, morning light along the edge of his armor. The upper-right corner of this panel is an open pale hall wall away from his face. Blunt, triumphant delight."
+        },
+        {
+          "pos": "bottom, wide sons-honored shot",
+          "desc": "Bottom wide panel, wide shot at the foot of the throne steps: four young warriors kneel in a neat row on the crimson carpet, each raising both hands to receive a tall bronze seal, a vigorous young Shu general in his twenties with a bold handsome face, thick dark brows, bright eyes and a clean-shaven face, wearing silver-white armor and a silver helmet with a white plume, his long serpent halberd slung across his back, at the left-center, a young warrior in green-black lamellar beside him, a young general in green armor at the center-right and a stout young warrior in dark iron armor at the right-center; behind them stand Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade and Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd watching with proud faces; rows of officials and armored guards line both sides, tall crimson standards of solid cloth with no writing rise along the pillars, warm morning light floods the hall. The lower-right corner of this panel is open pale hall floor away from the faces. Honors shared by two houses."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "关羽封武安王，三子平、\n索、兴皆封列侯；张飞封\n武定王，子张苞为涿侯，\n领幽并第一军区。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "燕人张飞，\n世受国恩，\n敢不效死！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "臣羽愿为\n大汉屏藩，\n死而后已！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "张苞",
+          "style": "round",
+          "text": "臣愿随父\n镇守幽并，\n永护北疆！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "正殿 · 六王列封",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳正殿 · 晨",
+      "setting_en": "The great hall of the Luoyang palace at morning during the grand enfeoffment: six lacquered trays of royal patents and seals, tall crimson standards, polished armor and ceremonial robes, bright shafts of daylight, a mood of high glory and new trust.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the upper-right of panel 2, open pale hall wall at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium edict-trays shot",
+          "desc": "Top-left panel, medium shot at the throne steps: the young Han emperor in a dark crimson-and-black imperial dragon robe and a tall flat-topped crown with tassels stands pointing with a slender hand toward six lacquered trays carried by kneeling attendants, each tray holding a rolled royal patent tied with red silk and a bronze seal; behind him a tall gilded screen, carved pillars and hanging silk catch the morning light, and bright shafts of daylight fall across the crimson carpet and the gold-trimmed trays. The top-left corner of this panel is an open pale hall wall away from the faces. Six crowns bestowed at once."
+        },
+        {
+          "pos": "top right, medium prince Ma shot",
+          "desc": "Top-right panel, medium shot: at the right-upper area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands tall with one hand pressed to his chest as he bows in thanks, his fierce bright eyes shining; at the left an attendant holds out a tray bearing a golden-tasselled baton and two tall feathered standards of solid cloth with no writing; warm morning light gleams on his silver armor and white lion cloak. The upper-right corner of this panel is an open pale hall wall away from his face. A Xiliang hero rewarded."
+        },
+        {
+          "pos": "bottom left, medium general Zhao shot",
+          "desc": "Bottom-left panel, medium shot: at the left-center-lower area, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear kneels on one knee to receive a rolled royal patent and a tall bronze seal, his head slightly bowed and his bright eyes firm; beside him an attendant in a dark robe holds a crimson-lined tray with jade ornaments; behind them crimson pillars, tall crimson standards of solid cloth with no writing and rows of officials. The lower-left corner of this panel is an open pale hall wall away from his face. Steady and faithful."
+        },
+        {
+          "pos": "bottom right, medium old general shot",
+          "desc": "Bottom-right panel, medium shot: at the right-lower area, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre stands straight with white beard and brows bristling with spirit, holding a rolled royal patent in one hand and resting his heavy bow against his shoulder with the other; behind him a young officer in dark red armor holds a tray of silk gifts, and old iron-armored veterans cheer at the left edge; warm light falls across the polished hall floor. The lower-right corner of this panel is open pale hall floor away from his face. An old lion still proud."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超封武威王领雍梁军区，\n赵云封武成王领荆扬军区，\n黄忠封武平王领青兖军区；\n云妻马云騄别封敦煌公主。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "臣超世笃\n忠贞，永镇\n西陲！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "臣云愿为\n大汉砥柱，\n永镇东南！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "老夫虽迈，\n犹能开弓\n镇山东！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "正殿 · 论功行赏",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳正殿 · 午前",
+      "setting_en": "The great hall of the Luoyang palace late in the morning: long tables piled with bamboo tallies, bolts of silk and bronze vessels, ranks of generals and officials awaiting their rewards, warm light and a jubilant solemn air.",
+      "leave": "open pale hall wall at the top-left and top-right of panel 1, open pale hall wall at the lower-left of panel 2, and open pale hall floor at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide reward-list shot",
+          "desc": "Top panel, wide shot across the great hall late in the morning: at the right-upper area, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap stands before a low table reading from a long silk list while two scribes beside him hold bamboo tallies; at the left and center, rows of generals in dark armor and officials in court robes stand in order, some holding their breath; on the table lie neat stacks of bamboo slips, bolts of colored silk and small bronze vessels; tall crimson pillars and pale wall panels stand behind them. The top-left corner and the top-right corner of this panel are open pale hall wall away from the faces. Rewards meted out in order."
+        },
+        {
+          "pos": "middle, medium young-officer shot",
+          "desc": "Middle panel, medium shot: at the left-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear receives a jade tally and a bolt of red silk with both hands, his bright face shining; beside him at the right, Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre claps him on the shoulder with a broad grin, and behind them a row of officers in dark armor cheer; warm sunlight slants across the smooth hall floor. The lower-left corner of this panel is an open pale hall wall away from the faces. The boldest honored first."
+        },
+        {
+          "pos": "bottom, medium scholar-honored shot",
+          "desc": "Bottom panel, medium-wide shot across the cheering hall: at the left-lower area, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist bows in his dark slate-blue scholar's robe as he receives a rolled patent and a small bronze seal from an attendant; behind him a crowd of generals and officials raise their cups and cheer, and old veterans at the right edge smile warmly; stacks of silk bolts and trays of bronze vessels cover the tables, tall crimson standards of solid cloth with no writing line the hall, and warm noon light pours in from the high windows. The bottom-left corner of this panel is an open pale hall floor away from the faces. A scholar honored above all."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "六王各食三万户；\n魏延姜维王平文鸯徐庶，\n功最食二万户；蒋琬马岱\n张翼李严食万户。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "功次已定，\n按籍受赏，\n毋得紊乱！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "得封冀城侯\n母封县君，\n维敢效死！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "徐庶何功，\n敢受临颍侯\n之赏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "舆图 · 四督镇雄边",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳枢府与四镇边地 · 四景",
+      "setting_en": "Four frontier scenes in one day: the northern hills of You and Bing, the western desert road of Yong and Liang, the river camps of Jing and Yang, and the Shandong lowlands of Qing and Yan, each under a wide pale sky with dust, wind and steady standards, a mood of firm defense.",
+      "leave": "open pale sky at the top-left and upper-left of panel 1, open pale desert sky at the top-right of panel 2, open pale river sky at the lower-left of panel 3, and open pale countryside sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide northern ridge shot",
+          "desc": "Top-left panel, medium-wide shot on a northern frontier ridge in early autumn: at the left-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands on a rocky outcrop overlooking a long grey wall and watchtowers winding over the hills, one hand gripping his serpent halberd and the other raised toward the passes; behind him a column of northern cavalry in dark iron armor with fur-trimmed collars halts along the ridge, and tall dark-green standards of solid cloth with no writing snap in the wind; dry grass bends under a wide pale sky. The top-left corner and the upper-left side of this panel are open pale sky away from his face. The north held by a lion."
+        },
+        {
+          "pos": "top right, wide western desert shot",
+          "desc": "Top-right panel, wide shot on the desert road of the western frontier at dawn: Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides at the head of a long column of Xiliang cavalry in silver-white and dark fur-trimmed armor, his long silver spear planted upright as he looks toward the far grey mountains; behind him riders with bows and tasselled standards of solid cloth with no writing climb the sandy rise, and a lonely beacon tower stands on the horizon under a pale dawn sky. The top-right corner of this panel is open pale desert sky away from the faces. The west guarded by a golden lion."
+        },
+        {
+          "pos": "bottom left, medium-wide river camp shot",
+          "desc": "Bottom-left panel, medium-wide shot at a river camp in the southland among morning mist: at the left-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands on a wooden landing beside a moored war boat with his long silver-tipped spear in hand, pointing across the wide misty river toward distant hills; behind him officers in bright armor gather around a low table and soldiers pole supply boats along the bank, while tall solid white-and-crimson standards with no writing rise among the reed beds; a pale river sky spreads above. The lower-left corner of this panel is open pale river sky away from his face. The south-east bound into one."
+        },
+        {
+          "pos": "bottom right, medium eastern farmland shot",
+          "desc": "Bottom-right panel, medium shot across broad farmland in the east at golden afternoon: at the right-lower area, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre sits on a dark horse with his heavy bow in one hand and his broad sabre at his belt, turning his keen eyes toward a cloud of dust over the far fields; beside him a young officer in dark red armor points toward a line of wooden watchtowers and grain wagons, and behind them a row of archers in red-plumed helmets stand ready under tall solid red standards with no writing; warm golden light lies across the stubble fields. The lower-right corner of this panel is open pale countryside sky away from his face. The east guarded by an old archer."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "庞统关羽划定四大军区：\n张飞镇幽并，马超镇雍梁，\n赵云镇荆扬，黄忠镇青兖；\n四督各镇雄边，以固国防。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "幽并四州，\n翼德镇守，\n保境安民！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "荆扬交广，\n联成一气，\n永固东南！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1337316,
+            0.6416016,
+            0.0537684,
+            0.0498047
+          ],
+          "tail_to": [
+            0.160386,
+            0.6663411
+          ],
+          "xy": [
+            0.0220588,
+            0.5065104
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "青兖山东，\n老夫镇之，\n誓保无虞！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "枢府 · 边地军政",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳枢府与边镇 · 秋",
+      "setting_en": "A lamplit council chamber in Luoyang with a great sand table of the realm, and the frontier garrisons of Yingzhou and the western road beyond: cords, colored markers, dust and marching columns, a mood of careful statecraft.",
+      "leave": "open pale wall at the top-left and lower-left of panel 1, open pale sky at the upper-right of panel 2, and open pale sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall council-table shot",
+          "desc": "Left tall panel, medium-wide shot in a lamplit council chamber at night: at the left-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap leans over a great sand table of the realm with both hands on its wooden rim, pointing at the northern ridge of the table; beside him at the right stands Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade in his left hand, the tall curved crescent blade with its golden dragon-head guard held upright and clearly visible beside him at the right edge of this panel, its bright edge rising high above his shoulder, while his right hand strokes his long beard, studying the sand hills, tiny wooden walls, colored pebbles and white cords that mark the frontier routes; behind them a tall screen with a pale map and a bronze lamp stand cast warm light; the top-left corner and the lower-left area of this panel are open pale wall away from the faces. Strategy at the table."
+        },
+        {
+          "pos": "right top, medium frontier garrison shot",
+          "desc": "Right-top panel, medium-wide shot at a frontier garrison in the north-east: at the right-upper area, Wang Ping, a steady Shu general in his thirties with a square sun-browned face and a short beard, wearing dark iron armor and a plain steel helmet, wielding a long sabre, stands on a timber gate tower with one hand raised, looking out over rows of newly arrived soldiers drilling with spears in the yard below; beyond the palisade lie grey brown hills and a wide pale sky, and tall dark standards of solid cloth with no writing stand along the wall. The upper-right corner of this panel is open pale sky away from his face. A new garrison in the east."
+        },
+        {
+          "pos": "right bottom, medium western camp shot",
+          "desc": "Right-bottom panel, medium shot in the western courtyard of the Luoyang camp at morning: at the right-lower area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands beside his saddled warhorse with his long silver spear planted beside him, one hand resting on the horse's neck as he looks east with a firm proud face; behind him Xiliang riders in silver-white and dark armor tighten girths and load supply wagons, and a young officer in a dark cloak holds the reins of a pack horse; the grey city wall and a pale morning sky rise behind. The lower-right corner of this panel is open pale sky away from his face. Ready to go home in glory."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "蒋琬听子龙节度，\n姜维留江南，王平移营州，\n黄叙驻历城，马岱还淮北，\n马超振旅还京。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王平",
+          "style": "round",
+          "text": "平移屯营州\n兼护辽东，\n永固北门！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8690257,
+            0.086263,
+            0.0372243,
+            0.0276693
+          ],
+          "tail_to": [
+            0.8874081,
+            0.0999349
+          ],
+          "xy": [
+            0.8216912,
+            0.1497396
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "伯约留江南\n公琰听子龙\n节度，边事\n自安。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1015625,
+            0.2815755,
+            0.0886949,
+            0.0628255
+          ],
+          "tail_to": [
+            0.1456801,
+            0.3128255
+          ],
+          "xy": [
+            0.0220588,
+            0.1334635
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "超振旅还京\n便返武威！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6852022,
+            0.5921224,
+            0.0675551,
+            0.0478516
+          ],
+          "tail_to": [
+            0.7182904,
+            0.6162109
+          ],
+          "xy": [
+            0.6985294,
+            0.6966146
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "正殿 · 恤民旌忠",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳殿前、明堂工地、殿侧与旧墓 · 秋",
+      "setting_en": "Four scenes of the new rule in clear autumn daylight: an edict of relief read before the hall, an old scholar marking out a new ritual hall, an old mother honored, and an old tomb swept with offerings, all in warm solemn tones.",
+      "leave": "open pale hall wall at the top-left and upper-left of panel 1, open pale sky at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale autumn sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium relief edict shot",
+          "desc": "Top-left panel, medium shot on the steps of the Luoyang palace in clear autumn daylight: at the left-center, the young Han emperor in a dark crimson-and-black imperial dragon robe and a tall flat-topped crown with tassels stands holding a spread silk edict, one hand raised as he proclaims relief; a kneeling attendant holds the other end of the silk, and two rows of officials in dark court robes bow their heads below the steps; behind them the carved pillars and the tall doorway of the hall, with pale wall above. The top-left corner and the upper-left side of this panel are open pale hall wall away from his face. Mercy proclaimed from the steps."
+        },
+        {
+          "pos": "top right, wide ritual-hall site shot",
+          "desc": "Top-right panel, wide shot at a construction site beside the palace in autumn: at the center, a serene old scholar in his seventies with a long white beard and a white cloth cap holds a wooden measuring rule and points toward a freshly leveled earthen platform, while three officials in dark robes and a master builder in a short brown jacket hold cords and sighting rods around him; stacked timber, grey roof tiles, stone plinths and a half-built hall of dark beams stand under a pale sky. The upper-right corner of this panel is open pale sky away from the faces. A new hall of rites rises."
+        },
+        {
+          "pos": "bottom left, medium honored-mother shot",
+          "desc": "Bottom-left panel, medium shot in a quiet courtyard in autumn: at the left-center, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist bends with both hands to support his old mother, a dignified old woman in her sixties with silver hair in a neat bun, a lined kind face and clear stern eyes, wearing an undecorated dark blue widow's robe, as she receives a long lacquered staff and folded bolts of pale silk from a smiling attendant; behind them a low table with a bronze wine jug and trays of grain, a pale wall and an autumn maple branch fill the corner. The lower-left corner of this panel is an open pale wall away from the faces. A mother honored for her son."
+        },
+        {
+          "pos": "bottom right, medium-wide tomb-sweeping shot",
+          "desc": "Bottom-right panel, medium-wide shot on a grassy hill in autumn: at the right-lower area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands with clasped hands beside a low tomb mound shaded by winter-green holly trees, his ruddy face grave; before the mound an attendant in a grey robe lays down offerings of wine and meat while two soldiers in dark armor sweep fallen twigs from the stone path; two old stone pillars stand by the grave and a pale autumn sky hangs behind. The lower-right corner of this panel is open pale autumn sky away from his face. Old rivals honored in death."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诏恤从征将士，蠲涿郡租赋\n复明堂辟雍；徐母封长安\n郡君；又录吴魏忠臣后裔，\n官为祭扫孙坚孙策之墓。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "少帝",
+          "style": "round",
+          "text": "将士血战，\n朕不敢忘，\n各加恤赏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "老母受封\n长安郡君，\n徐庶叩谢！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1594669,
+            0.5934245,
+            0.0556066,
+            0.0406901
+          ],
+          "tail_to": [
+            0.1870404,
+            0.6136068
+          ],
+          "xy": [
+            0.0220588,
+            0.6738281
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "破虏讨逆\n二墓，官为\n祭扫！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "天下 · 风雷正肃",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳殿前、西凉营地与阴山塞外 · 秋暮",
+      "setting_en": "Three wide views at dusk: the steps of the Luoyang palace crowded with jubilant officials and townsfolk, the western camp where Xiliang cavalry make ready to march, and a cold camp beneath the Yin Mountains under a pale sky, a mood of triumph and coming change.",
+      "leave": "open pale hall wall at the top-left and top-right of panel 1, open pale dusk sky at the lower-left of panel 2, and open pale dusk sky at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide palace-steps celebration shot",
+          "desc": "Top panel, wide shot before the great hall of Luoyang at dusk: a joyful crowd of officials in court robes, armored officers and townsfolk in undecorated cotton clothes fills the broad steps, some raising their sleeves and cheering, some bowing to a group of frontier envoys in fur-trimmed cloaks who hold ceremonial gifts; at the right-upper area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands on the top step with one hand lifted, his ruddy face bright with pride as he addresses the crowd; tall crimson standards of solid cloth with no writing line the stairway, bronze lanterns glow under the eaves, and the palace roof rises against a warm dusk sky. The top-left corner and the top-right corner of this panel are open pale hall wall away from the faces. Joy spreads from the court to the frontiers."
+        },
+        {
+          "pos": "middle, medium-wide western camp shot",
+          "desc": "Middle panel, medium-wide shot in the western camp on the Luoyang outskirts at dusk: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits on his warhorse before a long column of Xiliang cavalry in silver-white and fur-trimmed armor, his long silver spear upright, his white lion cloak stirring in the evening wind; behind him soldiers tighten saddle girths, load grain carts and unfurl solid dark standards with no writing, while the grey city wall of Luoyang and a pale dusk sky form the background. The lower-left corner of this panel is an open pale dusk sky away from his face. The hero turns homeward."
+        },
+        {
+          "pos": "bottom, wide northern camp shot",
+          "desc": "Bottom panel, wide shot at a lonely camp beneath the Yin Mountains at dusk: at the left-lower area, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, sits on a dark horse beside a cluster of round felt tents and watchfires, his face set and brooding as he looks north toward the dark ridgeline; Wei cavalrymen in dark armor stand around the fires with their horses, and solid dark standards with no writing hang limp in the still air under a cold pale dusk sky. The bottom-left corner of this panel is an open pale dusk sky away from his face. A storm gathers beyond the wall."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诏书一出，内外欢跃称庆；\n四境严军，边将遣使谢恩。\n兴朝文采，自昭日月之光；\n四境风雷，雄边永固。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "诏书一出，\n万民称庆，\n边使谢恩！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.754136,
+            0.0589193,
+            0.1089154,
+            0.0940755
+          ],
+          "tail_to": [
+            0.808364,
+            0.1057943
+          ],
+          "xy": [
+            0.6985294,
+            0.1953125
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "振旅还京，\n西归武威！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "暂度阴山，\n再图后举！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    }
+  ]
+}

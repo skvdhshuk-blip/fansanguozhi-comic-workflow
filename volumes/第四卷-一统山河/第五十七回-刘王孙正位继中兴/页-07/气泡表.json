@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "少帝下诏旌表忠烈：\n追赠孔融，官为封树，\n录叙遗裔；管宁从祀\n孔庙，刘璋封华阳侯。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "孔融边让，\n盛宪祢衡，\n管宁皆宜\n旌表！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 580,
+      "y": 330,
+      "face": [
+        624,
+        110,
+        96,
+        156
+      ],
+      "tail": {
+        "to": [
+          672,
+          188
+        ]
+      }
+    },
+    {
+      "speaker": "秦宓",
+      "text": "孔融遗孤，\n送太学；\n管宁从祀\n孔庙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 640,
+      "face": [
+        294,
+        619,
+        78,
+        63
+      ],
+      "tail": {
+        "to": [
+          333,
+          650
+        ]
+      }
+    },
+    {
+      "speaker": "刘璋",
+      "text": "罪臣季玉，\n谢陛下\n不杀之恩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 150,
+      "y": 1044,
+      "face": [
+        365,
+        1175,
+        82,
+        71
+      ],
+      "tail": {
+        "to": [
+          406,
+          1210
+        ]
+      }
+    }
+  ]
+}

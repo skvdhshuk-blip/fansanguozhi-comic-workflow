@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云至巴陵，闻\n吕蒙换防失踪，\n料江东必有举动，\n急赴道人矶。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "无事换防，\n必有举动！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "水军将校",
+      "text": "得令！即刻\n封锁江面！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 790,
+      "face": [
+        121,
+        978,
+        75,
+        86
+      ],
+      "tail": {
+        "to": [
+          167,
+          1021
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "江东船只\n敢过者斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

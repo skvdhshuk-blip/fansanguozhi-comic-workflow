@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云连刺曹惠曹爽；\n司马懿大军忽至，汉\n兵退至黄河；云回马\n一枪，挑司马昭下马。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "全军压上，\n休放赵云！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 872,
+      "y": 134,
+      "face": [
+        706,
+        224,
+        50,
+        58
+      ],
+      "tail": {
+        "to": [
+          731,
+          253
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "大丈夫当\n死中求活！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "休伤张郃，\n曹洪在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 796,
+      "y": 1300,
+      "face": [
+        810,
+        1086,
+        84,
+        92
+      ],
+      "tail": {
+        "to": [
+          852,
+          1132
+        ]
+      }
+    }
+  ]
+}

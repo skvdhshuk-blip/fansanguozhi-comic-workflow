@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云处决贼众，\n携图直赴荆州；\n孔明看图大喜，\n暗令赵云整军。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "益州居长江\n上游，有图\n便知地势。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        859,
+        215,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          284
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "劫杀贡使，\n罪无可赦，\n就地正法！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "军师何出\n此言？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

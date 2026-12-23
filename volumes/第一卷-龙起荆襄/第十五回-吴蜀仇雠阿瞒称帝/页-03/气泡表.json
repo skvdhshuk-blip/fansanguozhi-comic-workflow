@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操封建安为\n山阳公，大封群臣：\n曹丕为太子，\n司马懿为丞相。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "国号大魏，\n大赦天下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "华歆",
+      "text": "臣等叩谢\n陛下隆恩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "曹丕",
+      "text": "儿臣领旨，\n永固大魏。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

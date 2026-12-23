@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "四人商议未定，探马\n飞报：周翼至曲江，\n蒋珪攻桂林，蒋琬攻\n苍梧，赣闽俱已动兵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙英",
+      "text": "江东霸业，\n一旦消亡；\n东南半壁，\n竟无寸土！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "舟船久备，\n请尊小侯\n为主！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "孙英",
+      "text": "可谕州县，\n望风迎降，\n勿苦生民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 1080,
+      "face": [
+        641,
+        965,
+        71,
+        138
+      ],
+      "tail": {
+        "to": [
+          700,
+          1060
+        ]
+      }
+    }
+  ]
+}

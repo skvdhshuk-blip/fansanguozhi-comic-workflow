@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平突入王庭，大获全胜；\n兵士生擒曹彰、李典家小，\n王平尽释之，但掠其资粮\n驼马牛羊，全师而还。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王平",
+      "text": "曹彰抗命，\n妻孥何罪？\n不得系虏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 780,
+      "y": 100,
+      "face": [
+        640,
+        198,
+        82,
+        100
+      ],
+      "tail": {
+        "to": [
+          681,
+          248
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "一律释放，\n好生慰藉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 810,
+      "face": [
+        200,
+        915,
+        68,
+        88
+      ],
+      "tail": {
+        "to": [
+          234,
+          959
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "尽载资粮，\n收兵回师！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 912,
+      "face": [
+        578,
+        962,
+        80,
+        96
+      ],
+      "tail": {
+        "to": [
+          618,
+          1010
+        ]
+      }
+    }
+  ]
+}

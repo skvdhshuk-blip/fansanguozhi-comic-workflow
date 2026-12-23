@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诏书一出，内外欢跃称庆；\n四境严军，边将遣使谢恩。\n兴朝文采，自昭日月之光；\n四境风雷，雄边永固。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "关羽",
+      "text": "诏书一出，\n万民称庆，\n边使谢恩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 300,
+      "face": [
+        820,
+        90,
+        118,
+        144
+      ],
+      "tail": {
+        "to": [
+          879,
+          162
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "振旅还京，\n西归武威！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "暂度阴山，\n再图后举！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1414,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

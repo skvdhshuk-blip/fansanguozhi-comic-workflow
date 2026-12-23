@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹仁得报，星夜\n引兵来救方城；\n行至山侧，伏兵\n左右杀出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹仁",
+      "text": "左右伏兵！\n稳住阵脚，\n休要慌乱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 830,
+      "y": 180,
+      "face": [
+        787,
+        324,
+        39,
+        44
+      ],
+      "tail": {
+        "to": [
+          810,
+          349
+        ]
+      }
+    },
+    {
+      "speaker": "关兴",
+      "text": "牛金受死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "曹仁",
+      "text": "两人齐上，\n曹仁何惧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 850,
+      "y": 970,
+      "face": [
+        762,
+        1014,
+        53,
+        54
+      ],
+      "tail": {
+        "to": [
+          789,
+          1039
+        ]
+      }
+    }
+  ]
+}

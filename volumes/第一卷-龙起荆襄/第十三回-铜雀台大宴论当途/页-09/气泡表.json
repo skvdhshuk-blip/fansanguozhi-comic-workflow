@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "华歆出班问计，\n曹操大笑：可行则行，\n毋须揖让，\n孤自帝自王！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "华歆",
+      "text": "丞相既定，\n可令文武\n联名劝进。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "可行则行，\n何俟于劝？\n孤不为也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "应运代兴\n孤自帝自王\n有何不可！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

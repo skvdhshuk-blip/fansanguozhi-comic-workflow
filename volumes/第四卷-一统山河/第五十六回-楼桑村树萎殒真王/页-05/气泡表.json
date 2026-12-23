@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰败走柳城，出塞至\n阴山，招兵买马；鲜卑\n匈奴来投，控弦十余万，\n自称大魏天皇。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "孤自称大魏\n天皇，誓众\n内犯！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 588,
+      "y": 482,
+      "face": [
+        794,
+        297,
+        58,
+        78
+      ],
+      "tail": {
+        "to": [
+          823,
+          336
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "控弦十万，\n马六万匹，\n足以雪耻！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "李典",
+      "text": "愿随大王，\n叩关内犯！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 872,
+      "y": 1402,
+      "face": [
+        816,
+        1212,
+        50,
+        62
+      ],
+      "tail": {
+        "to": [
+          841,
+          1243
+        ]
+      }
+    }
+  ]
+}

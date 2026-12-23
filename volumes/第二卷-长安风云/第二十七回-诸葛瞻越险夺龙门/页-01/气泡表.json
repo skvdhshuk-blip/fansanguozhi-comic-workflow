@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超在宜阳接孔明\n将令，大开中门\n迎接诸葛瞻、关索、\n马成三将。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "三位贤侄，\n不必多礼！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 340,
+      "y": 60,
+      "face": [
+        527,
+        251,
+        39,
+        48
+      ],
+      "tail": {
+        "to": [
+          547,
+          276
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "龙门虽险，\n小侄愿往\n一试！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "龙门险峻，\n不利骑兵；\n步步为营。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 633,
+      "y": 1097,
+      "face": [
+        640,
+        870,
+        70,
+        84
+      ],
+      "tail": {
+        "to": [
+          675,
+          912
+        ]
+      }
+    }
+  ]
+}

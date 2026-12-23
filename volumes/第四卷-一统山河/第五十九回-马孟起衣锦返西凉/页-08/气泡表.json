@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰度阴山，猎至昭君墓前\n见墓前题诗，吟咏再三知是\n东阿王手笔，急令左右\n四处搜求。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "汉皇厌功臣\n韩彭尽俎醢",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "此必东阿王\n手笔，离此\n不远！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        241,
+        901,
+        52,
+        81
+      ],
+      "tail": {
+        "to": [
+          267,
+          942
+        ]
+      }
+    },
+    {
+      "speaker": "胡人",
+      "text": "山北汉人，\n穴居牧马，\n数年不语！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 823,
+      "y": 1237,
+      "face": [
+        903,
+        1035,
+        51,
+        66
+      ],
+      "tail": {
+        "to": [
+          906,
+          1070
+        ]
+      }
+    }
+  ]
+}

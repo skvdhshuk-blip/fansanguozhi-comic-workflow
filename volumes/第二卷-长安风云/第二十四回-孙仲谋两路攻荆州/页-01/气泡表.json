@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张郃败归叶县，\n顿首请罪；司马懿\n问明白河之败，\n方知马超西来。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "全军覆没？\n何人领兵？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "张郃",
+      "text": "西凉马超！\n半渡伏发，\n黑夜大乱。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "胜败常事，\n将军何罪！\n速分兵守\n洛阳巩县。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

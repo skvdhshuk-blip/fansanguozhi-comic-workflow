@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王凌遣牙将王云\n领三百骑下山；\n诸葛瞻佯退，\n一箭射落王云。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "引他远离\n山口，正好\n下手！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 333,
+      "y": 36,
+      "face": [
+        144,
+        172,
+        38,
+        37
+      ],
+      "tail": {
+        "to": [
+          164,
+          190
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "敢来者，\n格杀勿论！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "绑回大营，\n再作计较！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 575,
+      "y": 1156,
+      "face": [
+        685,
+        956,
+        73,
+        48
+      ],
+      "tail": {
+        "to": [
+          722,
+          979
+        ]
+      }
+    }
+  ]
+}

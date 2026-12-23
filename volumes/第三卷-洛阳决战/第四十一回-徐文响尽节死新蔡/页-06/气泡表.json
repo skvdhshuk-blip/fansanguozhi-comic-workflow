@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐盛不屈，向东再拜，\n自刎而亡；赵云以玄纁\n裹尸送还，吴兵皆哭。\n孙权迎棺痛哭，葬于钟山。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "受主厚恩，\n不能图报，\n死有余辜！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 727,
+      "y": 128,
+      "face": [
+        670,
+        412,
+        82,
+        86
+      ],
+      "tail": {
+        "to": [
+          710,
+          454
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "盛受孙氏\n三世厚恩，\n有死而已！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "文响！孤失\n股肱，痛煞\n孤也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 530,
+      "y": 1230,
+      "face": [
+        705,
+        1019,
+        80,
+        97
+      ],
+      "tail": {
+        "to": [
+          744,
+          1068
+        ]
+      }
+    }
+  ]
+}

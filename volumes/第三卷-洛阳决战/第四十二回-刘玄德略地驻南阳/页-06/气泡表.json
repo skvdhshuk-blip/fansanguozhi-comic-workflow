@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄武倾土石断流，水与城\n齐；四将开南门突围，\n王观赵俨溺死，辛毗\n高堂隆败走许昌。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄武",
+      "text": "倾土断流，\n水灌临颖！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 296,
+      "y": 61,
+      "face": [
+        102,
+        183,
+        55,
+        76
+      ],
+      "tail": {
+        "to": [
+          130,
+          221
+        ]
+      }
+    },
+    {
+      "speaker": "辛毗",
+      "text": "城不可守，\n速开南门\n突围！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 686,
+      "y": 497,
+      "face": [
+        711,
+        316,
+        68,
+        87
+      ],
+      "tail": {
+        "to": [
+          745,
+          360
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "决堰救民，\n勿伤百姓！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

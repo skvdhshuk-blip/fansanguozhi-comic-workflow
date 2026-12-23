@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延受辽东献俘，\n授公孙渊辽东太守；\n孔明号令曹丕曹休\n首级，四路围延津。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "四路并进，\n围攻延津！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 668,
+      "y": 22,
+      "face": [
+        746,
+        168,
+        76,
+        98
+      ],
+      "tail": {
+        "to": [
+          784,
+          217
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "首级验过，\n重赏来使！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 322,
+      "y": 24,
+      "face": [
+        238,
+        118,
+        64,
+        74
+      ],
+      "tail": {
+        "to": [
+          270,
+          155
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "直扑封邱，\n雪我前耻！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 790,
+      "y": 871,
+      "face": [
+        688,
+        966,
+        72,
+        82
+      ],
+      "tail": {
+        "to": [
+          724,
+          1007
+        ]
+      }
+    }
+  ]
+}

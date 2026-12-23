@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "方城由曹洪\n领兵三万驻守；\n闻张飞兵至，\n曹洪竟不请援。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹洪",
+      "text": "我军三万，\n足供战守，\n何须张皇！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "文聘",
+      "text": "张飞二万，\n云长又至，\n宜速求援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 180,
+      "face": [
+        97,
+        429,
+        68,
+        79
+      ],
+      "tail": {
+        "to": [
+          126,
+          450
+        ],
+        "max_length": 220
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "张飞远来\n疲乏，待我\n出城击之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

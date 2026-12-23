@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明念东阿惨烈，\n七夕不寐；夜治\n军书，忽喷血伏椅，\n只教子勿惊。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "不必惊惶，\n休息数日\n便好。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 150,
+      "face": [
+        738,
+        322,
+        112,
+        104
+      ],
+      "tail": {
+        "to": [
+          800,
+          380
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "连年征战，\n心血亏耗，\n中心伊郁。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        318,
+        339,
+        52,
+        72
+      ],
+      "tail": {
+        "to": [
+          340,
+          375
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "父亲病势\n日重，不肯\n服药，如何\n是好？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

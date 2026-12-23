@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "三更时分，上房忽\n喊有贼；诸葛瞻提剑\n奔出，迎头撞见三青\n衣刺客，挥刀便杀。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "上房有变，\n随我来！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "围住刺客，\n休放走脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 184,
+      "y": 778,
+      "face": [
+        206,
+        974,
+        48,
+        66
+      ],
+      "tail": {
+        "to": [
+          230,
+          1007
+        ]
+      }
+    },
+    {
+      "speaker": "刺客",
+      "text": "事败被擒，\n要杀便杀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 672,
+      "y": 1324,
+      "face": [
+        898,
+        1120,
+        58,
+        86
+      ],
+      "tail": {
+        "to": [
+          927,
+          1163
+        ]
+      }
+    }
+  ]
+}

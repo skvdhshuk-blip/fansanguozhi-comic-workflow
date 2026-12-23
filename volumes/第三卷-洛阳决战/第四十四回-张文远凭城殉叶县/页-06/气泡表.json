@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张辽力竭，五千部众尽死；\n云长收殓，与徐晃合葬；\n曹汉战死者一律掩埋；\n分遣张飞马超追截。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张辽",
+      "text": "今日方践\n此誓！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 607,
+      "y": 14,
+      "face": [
+        497,
+        130,
+        56,
+        62
+      ],
+      "tail": {
+        "to": [
+          525,
+          161
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "好生收殓，\n葬于徐晃\n墓侧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 787,
+      "face": [
+        132,
+        882,
+        73,
+        84
+      ],
+      "tail": {
+        "to": [
+          169,
+          924
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "翼德截击\n荥阳，孟起\n追赶陈留！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

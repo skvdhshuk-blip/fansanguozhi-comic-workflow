@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延李严乘势登南\n城，李严杀下城开\n门，汉兵如潮入城；\n司马懿弃城走洛阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "魏延",
+      "text": "南城空虚，\n随我登城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 346,
+      "y": 36,
+      "face": [
+        243,
+        142,
+        48,
+        54
+      ],
+      "tail": {
+        "to": [
+          269,
+          172
+        ]
+      }
+    },
+    {
+      "speaker": "张郃",
+      "text": "魏延休走，\n张郃在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 901,
+      "y": 160,
+      "face": [
+        798,
+        195,
+        70,
+        76
+      ],
+      "tail": {
+        "to": [
+          832,
+          233
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "新安已陷，\n退往洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 830,
+      "y": 856,
+      "face": [
+        677,
+        1004,
+        58,
+        76
+      ],
+      "tail": {
+        "to": [
+          707,
+          1042
+        ]
+      }
+    }
+  ]
+}

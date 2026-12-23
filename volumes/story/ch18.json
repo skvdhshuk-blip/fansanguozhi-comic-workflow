@@ -1,0 +1,834 @@
+{
+  "no": 18,
+  "folder": "第十八回-侈亲征魏武帝逞兵",
+  "title": "侈亲征魏武帝逞兵",
+  "summary": "曹操亲率九万大军西征，庞统三路出兵牵制；孔明遣马超增援潼关，姜维将计就计破伏，川兵反杀夺曹操御盖。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "许昌 · 御驾亲征",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌郊外灵棚与城外校场 · 阴云",
+      "setting_en": "A white-draped mourning tent outside Xuchang and a vast army assembly ground under heavy clouds: plain white curtains, dense standards, dust and steel, a mood of cold fury and imperial expedition.",
+      "leave": "open pale grey sky at the top-left of panel 1, open pale grey sky at the upper-right of panel 1, open pale dust at the lower-left of panel 2, and open pale road sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide mourning shot",
+          "desc": "Top wide panel, wide shot at a white-draped mourning tent outside a great city: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands before a dark altar table with a white spirit tablet, offering incense with tears glistening in his sharp eyes; rows of officials and generals in dark armor and white mourning sashes bow behind him; plain white banners (plain solid white cloth, no writing) and white curtains flap in a cold wind, grey clouds low overhead; the upper-right corner of this panel is open pale grey sky away from his face. Cold, imperial grief."
+        },
+        {
+          "pos": "bottom left, wide assembly shot",
+          "desc": "Bottom-left panel, wide assembly shot at a huge parade ground outside a city gate: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword, now in heavy dark armor over his black-and-gold robe with a tall dark crown, stands on a raised wooden platform with one hand on his sword; below him endless ranks of soldiers with spears, halberds and plain dark banners (plain solid black cloth, no writing) stretch to the horizon, dust rising under grey cloud; the lower-left corner of this panel is open pale dust away from his face. Vast, ominous muster."
+        },
+        {
+          "pos": "bottom right, medium action shot on the road",
+          "desc": "Bottom-right panel, medium action shot on a broad road heading west: Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre rides at the center-right on a dark warhorse, his sabre raised to urge on the cavalry column behind him, his broad dark face fierce with eagerness; a forest of lances and plain dark banners (plain solid black cloth, no writing) fills the road behind, dust billowing under a heavy sky; the lower-right corner of this panel is open pale road sky away from his face. Revenge-driven vanguard."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操惊闻汉中\n失守、夏侯渊阵亡，\n大封功臣，亲率\n九万大军西征。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "征西既亡，\n孤当亲征\n报仇！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "太子监国，\n孤领大军\n亲赴潼关！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "先入长安，\n为夏侯将军\n报仇雪恨！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "襄阳 · 三路出兵",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "襄阳军议堂、南阳与叶县道",
+      "setting_en": "A military council hall in Xiangyang, a dusty road through hills, and a Wei camp at the foot of Fangcheng Mountain: maps, banners, marching columns, a mood of coordinated diversion.",
+      "leave": "open pale wall at the lower-left of panel 1, open pale wall at the upper-right of panel 2, open pale sky at the lower-left of panel 3, and open pale mountain sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide council shot",
+          "desc": "Top-left panel, medium-wide shot in a military council hall: Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap leans over a broad map table, pointing at three marked routes with a bamboo baton, his shrewd eyes bright; beside him at the right, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands with one hand on his serpent halberd, his fierce eyes fixed on the map; a row of officers listens around the table, candle stands, scrolls and a bronze seal on the wood; the lower-left corner of this panel is open pale wall away from their faces. Bold coordinated plan."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up: Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap raises his baton with a confident half-smile, a folded campaign map tucked under his arm; behind him a lattice window shows marching soldiers and fluttering banners (plain solid cloth, no writing) in the courtyard; the upper-right corner of this panel is open pale wall away from his face. Shrewd confidence."
+        },
+        {
+          "pos": "bottom left, wide marching shot",
+          "desc": "Bottom-left panel, wide marching shot on a dusty road winding between green hills: two Shu columns march side by side, one led by a young general in red-trimmed armor with a trumpet-bearer, the other by a sturdy officer with a tall plain red banner (plain solid red cloth, no writing); spears bristle above the dust, carts lumber behind; the lower-left corner of this panel is open pale sky away from the faces. Two-pronged advance."
+        },
+        {
+          "pos": "bottom right, medium shot at a camp",
+          "desc": "Bottom-right panel, medium shot at a Wei camp below a wooded mountain: Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre reins in his horse at the center-right, one hand lifted to halt his column as a scout kneels before him pointing south; behind him rows of Wei tents, palisades and plain dark banners (plain solid black cloth, no writing) stretch along the ridge; the lower-right corner of this panel is open pale mountain sky away from his face. Cautious halt."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "庞统定议：关兴\n趋舞阳，张苞出\n伊阳，张飞驻\n南召接应。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "关兴趋舞阳\n张苞出伊阳\n三路并进",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "俺自驻南召\n接应两路！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.28033,
+            0.70312,
+            0.04228,
+            0.03516
+          ],
+          "tail_to": [
+            0.30147,
+            0.71094
+          ],
+          "xy": [
+            0.27574,
+            0.60547
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "荆州出兵，\n不过是虚张\n声势！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.67555,
+            0.64453,
+            0.04779,
+            0.03776
+          ],
+          "tail_to": [
+            0.71691,
+            0.67383
+          ],
+          "xy": [
+            0.82261,
+            0.67708
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "阌乡 · 悬赏黄忠",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阌乡魏帝行营 · 日",
+      "setting_en": "A vast imperial field headquarters at Wenxiang in daylight: gathered defeated generals, endless standards and a tall canopied command platform, a mood of magnanimous words hiding cold revenge.",
+      "leave": "open pale camp wall at the mid-left of panel 1, open pale sky at the upper-right of panel 2, and open pale sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Top-left panel, medium two-shot in an imperial field tent: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword in dark armor and a tall crown steps forward to raise a kneeling general in dark iron armor by the arm, his sharp face composed and gracious; the kneeling general bows his head in gratitude; behind them a tall folding screen, a stone seal and a bronze incense burner, guards in black armor standing still; the mid-left area of this panel is open pale camp wall away from their faces. Calculated graciousness."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot: Xu Huang, a veteran Wei general in his forties with a lean weathered face, sharp eyes and a short beard, wearing dark iron armor and a steel helmet, wielding a long axe kneels with his helmet held against his chest, his lean weathered face streaked with tears of shame and gratitude; behind him a swamp of Wei tents, horse lines and plain dark banners (plain solid black cloth, no writing); the upper-right corner of this panel is open pale sky away from his face. Shame turned to devotion."
+        },
+        {
+          "pos": "bottom, wide review shot",
+          "desc": "Bottom wide panel, wide review shot over an endless Wei army camp: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands on a tall canopied command platform with one arm raised, proclaiming before a sea of soldiers and tall standards whose poles line the road for miles under drifting dust; below the platform a gigantic warrior in heavy black iron armor and a spiked helmet grips a massive broad sabre at the ready; the lower-right corner of this panel is open pale sky away from the faces. Awe-inspiring horde."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操至阌乡，\n抚慰徐晃张郃\n诸将，悬赏黄忠\n首级，进逼潼关。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐晃",
+          "style": "round",
+          "text": "败退无功，\n愧对陛下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "孤援不及，\n诸将何罪\n之有？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "取黄忠首级\n赏千金封侯\n谁敢一战！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "长安 · 马超请缨",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "长安军府、黄河渡口与西行大道",
+      "setting_en": "A candlelit war hall in Chang'an, a cold river frontier post on the Yellow River and a dusty road heading east: maps, watchtowers, columns of Xiliang cavalry, a mood of sworn vengeance and careful defence.",
+      "leave": "open pale wall at the upper-left of panel 1, open pale hall wall at the upper-right of panel 2, open pale river sky at the lower-left of panel 3, and open pale sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Top-left panel, medium two-shot inside a candlelit war hall: at the left, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands behind a map table with his feather fan lowered, his calm eyes fixed on the warrior before him; at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands with his head bowed, his fists clenched at his sides; bronze lamp, bamboo scrolls and a drawn map on the table; the upper-left corner of this panel is open pale wall away from their faces. Grave charge."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up: Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear lifts his head with tears shining in his fierce eyes, his jaw set hard as he presses a fist to his chest; his lion-shaped silver helmet rests on the table beside him; the upper-right corner of this panel is open pale hall wall away from his face. Vows of vengeance."
+        },
+        {
+          "pos": "bottom left, medium-wide shot at a river fort",
+          "desc": "Bottom-left panel, medium-wide shot at a cold river fort on the Yellow River: Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre stands on the wooden watchtower at the left-center with his long sabre at his side, looking upstream at a wide grey river and a long wooden bridge crossing; below him rows of Shu soldiers drill with spears behind a palisade, plain red banners (plain solid red cloth, no writing) and watchfires along the bank; bare shores and ice patches on the water; the lower-left corner of this panel is open pale river sky away from his face. Vigilant watch on the river."
+        },
+        {
+          "pos": "bottom right, wide march shot",
+          "desc": "Bottom-right panel, wide march shot on a dusty road leaving a great city at dawn: at the center-right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides at the head of ten thousand Xiliang cavalry, his white lion cloak and silver helmet bright in the morning light; the column with plain red banners (plain solid red cloth, no writing) winds toward the eastern hills; the city wall and gate towers fade behind; the lower-right corner of this panel is open pale sky away from his face. Swift march to battle."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孔明布防黄河，\n遣魏延守上流；\n马超请缨，领\n万人赴潼关。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "孟起，为父\n报仇，正在\n今日！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "魏延",
+          "style": "round",
+          "text": "钟邓若来\n偷渡，教他\n有来无回！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.13419,
+            0.59245,
+            0.04228,
+            0.04557
+          ],
+          "tail_to": [
+            0.17004,
+            0.61523
+          ],
+          "xy": [
+            0.22978,
+            0.55339
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "此去潼关，\n誓取曹操\n首级！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "潼关 · 贾诩献计",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "潼关关楼与曹军大营 · 暮",
+      "setting_en": "The height of Tong Pass overlooking an enormous Wei camp at dusk, and the imperial command tent at night: endless banners, deep shadows, a mood of patient defence and cold plotting.",
+      "leave": "open pale sky at the middle-left of panel 1, open dark tent wall at the upper-right of panel 2, and open dark camp ground at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium-wide shot on the wall of a mountain pass at dusk: at the left-center, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre lays a firm hand on the arm of Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, his white beard and red-plumed helmet lit by the setting sun, gesturing with his other hand toward the vast Wei camp below; the pass battlements, wooden watchtowers and plain red banners (plain solid red cloth, no writing) frame the scene; the Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear frowns in restrained impatience; the mid-left area of this panel is open pale sky away from their faces. Cool-headed caution."
+        },
+        {
+          "pos": "right top, medium two-shot in a tent",
+          "desc": "Right-top panel, medium two-shot inside an imperial command tent at night: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits at a low table with a map, leaning forward, while Jia Xu, a thin cunning strategist in his forties with a narrow calm face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap stands at the right side with one finger raised, explaining in a calm silky voice; candle stands and a bronze lamp light the dark tent walls; the upper-right corner of this panel is open dark tent wall away from their faces. Cunning counsel."
+        },
+        {
+          "pos": "right bottom, medium shot in the camp",
+          "desc": "Right-bottom panel, medium shot at the gate of a great Wei camp at night: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands at the right-center with one hand on his sword, looking toward the pass under a cold moon; in the blurred background two Wei officers lead small columns out into the dark toward the foot of the pass; rows of tents and plain dark banners (plain solid black cloth, no writing) stretch behind; the lower-right corner of this panel is open dark camp ground away from his face. Hidden blade in the dark."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "黄忠劝马超\n坚守天险；贾诩\n献计攻武关之兵，\n诱川兵出关。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "贾诩",
+          "style": "round",
+          "text": "盛兵临张苞\n黄忠必出关\n来追！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.87316,
+            0.14844,
+            0.0864,
+            0.0625
+          ],
+          "tail_to": [
+            0.90993,
+            0.15625
+          ],
+          "xy": [
+            0.81801,
+            0.01628
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "曹兵势大，\n且守天险，\n候伯约来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "钟邓伏关外\n只等川兵出\n关袭其后",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "潼关 · 将计就计",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "潼关关楼与关外战场 · 晨",
+      "setting_en": "Inside a pass watchtower, the narrow field before the pass gate and a hillside battlefield at dawn: banners, dust, a sudden sortie, a mood of outwitting the ambusher.",
+      "leave": "open pale wall at the mid-left of panel 1, open pale dawn sky at the upper-right of panel 2, and open pale dust at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium council shot",
+          "desc": "Top-left panel, medium council shot inside a pass watchtower: at the left-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear leans over a low table spread with a rough map, his bright eyes quick and confident as he points at two markers; beside him, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear and Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre bend in to listen, their faces clearing with understanding; spear racks, a bronze brazier and arrow bundles line the wall; the mid-left area of this panel is open pale wall away from his face. Quick-witted counter-plan."
+        },
+        {
+          "pos": "top right, action shot of a sortie",
+          "desc": "Top-right panel, dynamic sortie shot outside a pass gate at dawn: Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear gallops at the center-right with his silver spear leveled, the white lion cloak streaming from his shoulders as he drives straight at a Wei officer in dark armor who is turning his horse too late; behind him Shu cavalry pour from the open gate with plain red banners (plain solid red cloth, no writing) and drums sounding; the upper-right corner of this panel is open pale dawn sky away from his face. Lightning strike."
+        },
+        {
+          "pos": "bottom, wide ambush fight",
+          "desc": "Bottom wide panel, wide battlefield shot before the pass at dawn: Wei troops spring up from two hidden wings, but Shu columns wheel to meet them; at the right-center, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre charges into the Wei ambush with his broad sabre raised, while Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear and Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre press the other wing; the first ambush breaks and Wei soldiers scatter back with broken spears, dust rolling across the plain; the lower-right corner of this panel is open pale dust away from the faces. Ambush shattered."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "姜维献策，\n四将分路出关；\n马超一枪刺死\n侯成，直入伏中。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "侯成匹夫，\n纳命来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "将计就计，\n反截伏兵！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.07904,
+            0.18229,
+            0.08456,
+            0.05729
+          ],
+          "tail_to": [
+            0.11765,
+            0.23307
+          ],
+          "xy": [
+            0.02206,
+            0.27995
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "钟会邓艾，\n伏兵已破！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "潼关 · 破围反杀",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "关外平野与关前箭阵 · 日",
+      "setting_en": "Open plain before Tong Pass in bright daylight: a command chariot under a canopy, swirling dust, a wall of crossbowmen, a mood of fierce clash and disciplined retreat.",
+      "leave": "open pale dust at the upper-left of panel 1, open pale sky at the upper-right of panel 2, open pale dust at the lower-left of panel 3, and open pale sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium duel shot",
+          "desc": "Top-left panel, medium duel shot on a dusty plain: Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear wheels his white warhorse between two Wei officers who charge him from both sides in dark armor with spears leveled; his silver spear sweeps in a wide arc, the lion-helmet plume whipping; broken standards and fallen riders litter the ground; the upper-left corner of this panel is open pale dust away from his face. Fierce one-against-two."
+        },
+        {
+          "pos": "top right, medium shot on a chariot",
+          "desc": "Top-right panel, medium shot on a tall command chariot under a red canopy: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands gripping the chariot rail with one hand, his other arm thrust out in command, his face purple with rage as he waves a tall command baton; behind him generals and standard-bearers spur their horses outward; the upper-right corner of this panel is open pale sky away from his face. Roaring encirclement order."
+        },
+        {
+          "pos": "bottom left, medium shot at the pass gate",
+          "desc": "Bottom-left panel, medium shot before a pass gate: at the left, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands behind a line of kneeling crossbowmen with his arm raised high, while Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear gallops back between them toward the gate; behind the crossbowmen, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre waits with his long sabre, shields and quivers stacked on the ground; the lower-left corner of this panel is open pale dust away from the faces. Measured trap."
+        },
+        {
+          "pos": "bottom right, wide pursuit shot",
+          "desc": "Bottom-right panel, wide pursuit shot on a plain at dusk: at the right foreground, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear leads Shu riders in a surging countercharge, his silver cloak flying, with Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre's red-plumed helmet and Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear's blue standard close behind; ahead of them a broken Wei host scatters across the darkening plain, dropping spears and shields; the lower-right corner of this panel is open pale sky away from his face. Crushing pursuit."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超连斩二将，\n曹操挥旗合围；\n马超引退，川兵\n弓弩齐发，反杀。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "围住马超，\n休教走脱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.65993,
+            0.10807,
+            0.06434,
+            0.0638
+          ],
+          "tail_to": [
+            0.70956,
+            0.11393
+          ],
+          "xy": [
+            0.74449,
+            0.01953
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "马超回关，\n弓弩齐发！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.05331,
+            0.67318,
+            0.05699,
+            0.04297
+          ],
+          "tail_to": [
+            0.09651,
+            0.6901
+          ],
+          "xy": [
+            0.11029,
+            0.57943
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "追杀二十里\n莫教曹操\n喘息！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "潼关 · 攻守易势",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "潼关城下曹军大营与关门前 · 日",
+      "setting_en": "The siege lines beneath a towering pass fortress in daylight: scaling ladders, smoke, fallen soldiers, then a sudden two-pronged countercharge from the open gate, a mood of turned tide.",
+      "leave": "open pale sky at the middle-left of panel 1, open dark tent wall at the upper-right of panel 2, and open pale dust at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium-wide shot at the foot of a pass wall: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands on a wooden siege platform under a plain red canopy, his face haggard and furious as he points at the towering battlements; Wei soldiers swarm up bamboo scaling ladders and are beaten back by rocks and boiling water, the ground below piled with fallen shields and helmets; smoke rises from burning ladders, plain dark banners (plain solid black cloth, no writing) droop in the dust; the mid-left area of this panel is open pale sky away from his face. Brutal, failing siege."
+        },
+        {
+          "pos": "right top, medium shot",
+          "desc": "Right-top panel, medium shot inside a battered command tent: Liu Ye, a clever Wei court advisor in his thirties with a refined narrow face, quick eyes and a neat mustache, wearing a dark plum official's robe and a black cap bows slightly before a tired commander, one hand raised in earnest counsel, his quick eyes clear and worried; behind him folding screens and broken arrows leaning against a spear rack; the upper-right corner of this panel is open dark tent wall away from his face. Timely remonstrance."
+        },
+        {
+          "pos": "right bottom, wide sortie shot",
+          "desc": "Right-bottom panel, wide sortie shot at a pass gate in daylight: the gate bursts open and two Shu wings flood out, left led by Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre and Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear, right led by Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear and Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre; their blades flash as they slam into the exhausted Wei lines, whose siege ladders topple and whose ranks break apart; dust and smoke swirl across the plain; the lower-right corner of this panel is open pale dust away from the faces. Thunderbolt counterstroke."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操愤攻三日，\n死伤山积；刘晔\n谏止，川兵两路\n杀出，曹军大溃。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘晔",
+          "style": "round",
+          "text": "顿兵坚城，\n兵家大忌，\n请止攻。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.62132,
+            0.15104,
+            0.09926,
+            0.0612
+          ],
+          "tail_to": [
+            0.71507,
+            0.1888
+          ],
+          "xy": [
+            0.82169,
+            0.19531
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "三日不下，\n孤不归矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "曹军攻城\n已疲，杀！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "潼关 · 夺盖雪恨",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "潼关前曹军中军与关前 · 黄昏",
+      "setting_en": "The broken center of a Wei army before Tong Pass at crimson dusk: a wrecked command chariot, scattered guards, the captured imperial canopy raised aloft, a mood of blazing revenge fulfilled.",
+      "leave": "open pale smoke at the top-left of panel 1, open pale smoke at the upper-right of panel 1, open dark dusk sky at the lower-left of panel 2, and open pale dusk sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide charge shot",
+          "desc": "Top wide panel, wide charge shot into a broken Wei center at dusk: Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear gallops at the right-center with his silver spear leveled straight toward a tall crimson-canopied command chariot, his lion-helmet plume and white cloak streaming; a gigantic Wei warrior in heavy black iron armor and a spiked helmet swings a massive broad sabre to block him, while Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, spurs in; behind them the chariot guards scatter and the canopy tilts; smoke and late red sunlight flood the field; the upper-right corner of this panel is open pale smoke away from the faces. Blazing vengeance charge."
+        },
+        {
+          "pos": "bottom left, medium shot in retreat",
+          "desc": "Bottom-left panel, medium shot in a fighting retreat: Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear rides close beside a swaying chariot at the center, holding the reins of the imperial horse with one hand and his spear with the other, his face grim as he looks back; beside him Xu Chu, a gigantic Wei warrior with a broad brutal face, glaring eyes and a bushy black beard, wearing heavy black iron armor and a spiked helmet, wielding a massive broad sabre holds off pursuers with his great sabre; the torn canopy hangs crooked over the chariot; the lower-left corner of this panel is open dark dusk sky away from the faces. Bitter escorted flight."
+        },
+        {
+          "pos": "bottom right, triumphant shot at the pass",
+          "desc": "Bottom-right panel, triumphant shot before a pass gate at sunset: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits on his white warhorse holding the captured crimson imperial chariot canopy high above his head, torn tassels hanging from its rim; beside him Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre laughs with his broad sabre planted in the ground, and Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear signals the gong to recall the troops; Shu soldiers cheer around plain red banners (plain solid red cloth, no writing); the lower-right corner of this panel is open pale dusk sky away from the faces. Vengeance fulfilled."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超直取中军，\n许褚曹彰死战\n相拒；川兵夺得\n曹操御用车盖。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "休要放走了\n曹操！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.82721,
+            0.07812
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "车盖被夺，\n奇耻大辱！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.02206,
+            0.5026
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "夺得御盖，\n雪我父仇！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.60478,
+            0.60677,
+            0.04228,
+            0.03646
+          ],
+          "tail_to": [
+            0.63419,
+            0.625
+          ],
+          "xy": [
+            0.69853,
+            0.61849
+          ]
+        }
+      ]
+    }
+  ]
+}

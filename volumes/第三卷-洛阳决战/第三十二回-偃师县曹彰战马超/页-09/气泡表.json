@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明调马超会攻新安，\n定计三更劫营：先除\n徐晃羽翼满宠、牵招，\n令文鸯专射二人。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "欲除徐晃，\n先诛满宠\n牵招！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "今夜三更，\n劫张郃营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 296,
+      "y": 771,
+      "face": [
+        128,
+        912,
+        39,
+        57
+      ],
+      "tail": {
+        "to": [
+          148,
+          940
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "劫徐晃营，\n擂鼓放火！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

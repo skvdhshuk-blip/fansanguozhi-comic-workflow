@@ -1,0 +1,879 @@
+{
+  "no": 55,
+  "folder": "第五十五回-赵子龙按甲定闽瓯",
+  "title": "赵子龙按甲定闽瓯",
+  "summary": "钟山葬孙氏君臣，赵云按甲定闽瓯；姜维静镇散山寇，蒋琬三路收交广；孙英浮海存吴祀，岭南九郡尽归汉。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "钟山 · 按甲送葬",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业钟山与都督府大堂 · 秋日",
+      "setting_en": "The foot of Bell Mountain outside Jianye on a grey autumn day, and the commander's hall inside the city: a long white-robed funeral procession with lacquered coffins, ranks of armored guards, tall dark timber pillars, cold river wind and low clouds, a mood of solemn vigilance and sudden alarm.",
+      "leave": "pale autumn sky at the upper-right of panel 1, pale hall floor at the lower-left of panel 2, and pale hall wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, wide establishing shot on the stone road at the foot of Bell Mountain outside Jianye on a grey autumn day: a long funeral procession of white-robed mourners winds between dark pines, bearing several great lacquered coffins draped in white silk; thousands of former Wu officials in pale mourning robes kneel along both sides of the road, weeping with their sleeves raised; on a low stone terrace at the right-center stands Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear, holding his spear upright while his sharp eyes sweep the crowd, one hand raised in a calm gesture; behind him ranks of Han soldiers in dark armor with halberds stand at strict attention along the road; low grey clouds drift over the mountain ridge and paper coins flutter in the cold wind. The upper-right corner of this panel is open pale autumn sky away from the faces. Solemn, watchful mood."
+        },
+        {
+          "pos": "bottom left, medium report at the hall",
+          "desc": "Bottom-left panel, medium shot inside the commander's hall at Jianye: at the left-center kneel three dusty frontier generals in worn dark armor with their helmets under their arms, their faces tired and urgent; the leading general, a lean veteran with a scarred cheek, holds up a rolled bamboo dispatch in both hands; behind them a row of dark timber pillars and a tall lattice window showing grey autumn sky; at the right edge a low table holds a bronze lamp, a bundle of scrolls and a sheathed sword; cold daylight and warm lamp glow meet across the floor. The lower-left corner of this panel is open pale hall floor away from the faces. Urgent report of revolt."
+        },
+        {
+          "pos": "bottom right, medium council shot",
+          "desc": "Bottom-right panel, medium shot at the map table in the commander's hall: at the left-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear leans over a spread campaign map with one hand pressed on its corner, his brows knit in thought; at the right-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands calm with his hands folded inside his sleeves, a slight confident smile on his lips; behind them a young officer in dark armor holds a tall torch, and a wall map hangs in deep shadow; warm lamplight touches their faces against cool blue shadows. The bottom-right corner of this panel is open pale hall wall away from the faces. Quiet calculation."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙亮君臣灵柩归葬钟山，\n江东旧臣数万人哭临；\n赵云按甲监护，三日\n水陆严防，送葬如礼。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "送葬如礼，\n乱者立斩！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5703125,
+            0.1442057,
+            0.0703125,
+            0.0621745
+          ],
+          "tail_to": [
+            0.6254596,
+            0.1891276
+          ],
+          "xy": [
+            0.7077206,
+            0.1432292
+          ]
+        },
+        {
+          "speaker": "廖化",
+          "style": "round",
+          "text": "会稽闽中，\n孙氏旧臣\n勾连山贼！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0133272,
+            0.6103516,
+            0.0556066,
+            0.0517578
+          ],
+          "tail_to": [
+            0.051011,
+            0.6350911
+          ],
+          "xy": [
+            0.0220588,
+            0.5078125
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "伯约可有\n破敌之策？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5647978,
+            0.5771484,
+            0.1024816,
+            0.0764974
+          ],
+          "tail_to": [
+            0.6346507,
+            0.6253255
+          ],
+          "xy": [
+            0.6985294,
+            0.6510417
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "建业 · 伯约献策",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业都督府与玄武湖 · 秋",
+      "setting_en": "The commander's hall at Jianye and the broad grey water of Xuanwu Lake under a pale autumn sky: a map table, listening officers, rows of armored soldiers and tall warships, a mood of cool confidence and quiet strength.",
+      "leave": "pale wall at the top-right of panel 1, pale wall at the lower-left of panel 2, and pale lake sky at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, medium council shot",
+          "desc": "Top horizontal panel, medium shot inside the commander's hall at Jianye: at the right-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands beside a spread map and raises one hand with calm certainty, his clear quick eyes bright; at the left, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear listens with his head tilted, one arm resting on the table; behind them a young officer in dark armor stands by a tall lattice window showing grey sky, a bronze lamp glows on the desk, and a rabbit-shaped bronze tally and brushes lie on the map. The upper-right corner of this panel is open pale wall away from the faces. Earnest counsel."
+        },
+        {
+          "pos": "middle strip, medium two-shot",
+          "desc": "Middle horizontal panel, medium shot at the map table: at the left-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear leans forward with admiration and claps one hand on Jiang Wei's shoulder; at the right-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear bows slightly, holding a freshly written letter in his other hand; on the table lie an opened bamboo dispatch, a bronze inkstone and a brush; warm lamplight and cool shadows divide the room. The lower-left corner of this panel is open pale wall away from the faces. Mutual trust."
+        },
+        {
+          "pos": "bottom strip, wide lakeside review",
+          "desc": "Bottom horizontal panel, wide shot on the shore of Xuanwu Lake under a pale autumn sky: at the left-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear stands on a low wooden reviewing terrace with one hand lifted, while Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands beside him; behind them a young officer in dark armor watches; on the grey lake long warships with tall oars and rows of armored sailors stretch across the water, and on the shore columns of soldiers in dark armor hold spears and halberds; pale reeds bend in the wind along the bank and low hills fade in the distance. The bottom-left corner of this panel is open pale lake sky away from the faces. Majestic, disciplined display."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "姜维进言：闽瓯新定，\n鼠窃假名，若大军四出，\n反致响应；不若静镇，\n大阅建业之兵以备之。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "千金之弩，\n不为鼷鼠\n发机！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "伯约料事\n如神！即依\n此策行事。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "大阅水陆，\n一月之内，\n必无事矣！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.2734375,
+            0.7626953,
+            0.0454963,
+            0.0452474
+          ],
+          "tail_to": [
+            0.3037684,
+            0.804362
+          ],
+          "xy": [
+            0.2757353,
+            0.8463542
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "闽中 · 山寇瓦解",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "会稽闽中山道与建业城外 · 秋",
+      "setting_en": "The wooded hills and dirt roads of Minou in autumn, and the city gate of Jianye with grey walls: fleeing bandits, mounted patrols, a returning young general greeted by armored lords and a feast in a hall, a mood of swift collapse and easy triumph.",
+      "leave": "pale grey sky at the upper-left of panel 1, pale misty hills at the upper-right of panel 2, pale road dust at the lower-left of panel 3, and pale city wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium flight shot",
+          "desc": "Top-left panel, medium shot on a muddy mountain road in Minou in autumn: at the left-center, a wiry bandit in a torn hemp jacket and a faded headband stumbles forward through yellow grass, waving one arm to hurry his fellows, his face panic-stricken; behind him a rabble of ragged bandits drops stolen cloth bundles, a copper pot and a chicken cage as they scatter up the slope; far on the ridge three neat Han camps stand with rows of spears and dark tents, and red maple foliage drifts on the cold wind under heavy grey clouds. The upper-left corner of this panel is open pale grey sky away from the faces. A rabble scattering."
+        },
+        {
+          "pos": "top right, wide patrol shot",
+          "desc": "Top-right panel, wide shot in a mountain valley cleared of bandits: mounted Han soldiers in dark armor ride in a loose line along a shallow stream, rounding up ragged captives with bound hands; at the left, three frontier generals in worn dark armor sit on horses and point toward a hidden ravine; thin white mist hangs among the hills, autumn woods glow dull red and ochre, and a small village of thatched roofs sits safe in the distance. The upper-right corner of this panel is open pale misty hills away from the faces. Order restored."
+        },
+        {
+          "pos": "bottom left, medium welcome shot",
+          "desc": "Bottom-left panel, medium shot outside the gate of Jianye in clear autumn light: at the left-center, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear rides a chestnut horse through the open gate, bowing in the saddle with a formal salute; at the right, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear steps forward to welcome him with one hand raised in greeting; a young officer in dark armor and a crowd of townsfolk watch with respectful faces; grey battlements and red-leafed trees rise behind them under a pale blue sky. The lower-left corner of this panel is open pale road dust away from the faces. Victorious return."
+        },
+        {
+          "pos": "bottom right, medium banquet shot",
+          "desc": "Bottom-right panel, medium shot inside a lamplit hall at night: around a low table set with roast meat, wine jars and bronze cups, three frontier generals in dark armor raise their cups with hearty laughter; at the right-center, a lean veteran general with a scarred cheek stands with his cup lifted high, his face flushed with relief and pride; at the left edge a messenger kneels with a sealed dispatch ready for the road; candles throw warm amber light on the walls and a tall dark screen stands behind them. The bottom-right corner of this panel is open pale hall floor away from the faces. Celebration and dispatch."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "严寿、黄武、廖化守险\n静待，山寇闻建业大兵\n将至，如鸟兽散；一月\n之内，闽中瓦解冰消。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "山寇",
+          "style": "round",
+          "text": "汉军大至，\n快走！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "山寇已平，\n全赖都督\n镇静之功！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0840993,
+            0.6136068,
+            0.0795037,
+            0.0511068
+          ],
+          "tail_to": [
+            0.1475184,
+            0.6448568
+          ],
+          "xy": [
+            0.2251838,
+            0.5696615
+          ]
+        },
+        {
+          "speaker": "严寿",
+          "style": "round",
+          "text": "山寇荡尽，\n即遣人飞报\n洛阳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8046875,
+            0.6194661,
+            0.0409007,
+            0.0452474
+          ],
+          "tail_to": [
+            0.8276654,
+            0.6578776
+          ],
+          "xy": [
+            0.8216912,
+            0.7486979
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "零陵 · 公琰点将",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "零陵大帐 · 秋日",
+      "setting_en": "A great command tent at Lingling in autumn: tall dark curtains, a long map table, racks of halberds, warm shafts of daylight through the tent opening, six armored generals in two rows, a mood of solemn resolve before a southern campaign.",
+      "leave": "pale tent wall at the top-left of panel 1, pale tent wall at the upper-right of panel 2, and pale tent floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium commander shot",
+          "desc": "Top-left panel, medium shot inside a great command tent at Lingling in autumn: at the left-center, Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap sits upright on a carved wooden chair behind a low desk, one hand raised in an open gesture as he addresses his officers; before him lie a bronze tiger tally and a rolled bamboo scroll; behind him a tall dark curtain and a stand of halberds; warm daylight seeps through the tent flap. The lower-left corner of this panel is open pale tent wall away from his face. Grave resolve."
+        },
+        {
+          "pos": "top right, medium six-officers shot",
+          "desc": "Top-right panel, medium shot across the great tent: six officers in dark armor stand in two loose rows, each with a helmet under one arm and a hand on a sword hilt, their weathered faces attentive; at the right-center, a lean sharp-eyed officer in his thirties with a thin mustache, wearing dark teal armor over a scholar's under-robe and a black cap, steps half a pace forward and cups his fists; hanging oil lamps and dark tent drapery fill the background. The upper-right corner of this panel is open pale tent wall away from the faces. Ready counsel."
+        },
+        {
+          "pos": "bottom, wide oath shot",
+          "desc": "Bottom wide panel, wide shot inside the great tent during the oath: at the center-left, Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap stands behind a long map table and lifts a bronze wine cup high; before him on both sides six generals in dark armor raise their cups with solemn faces, and at the right-center a burly veteran general with a grey-streaked beard lifts his cup and answers loudly; a huge campaign map hangs on the tent wall, a tripod brazier burns with warm amber flames, and racks of spears line the canvas. The lower-right corner of this panel is open pale tent floor away from the faces. United purpose."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "蒋琬屯兵零陵，奉汉中王\n令旨统兵进收交广；即日\n召集六将，左右分列，\n抗声誓师。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "周翼",
+          "style": "round",
+          "text": "末将周翼，\n愿陈方略！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "蒋琬",
+          "style": "round",
+          "text": "三分天下，\n已归一统，\n岭南未平。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1806066,
+            0.1442057,
+            0.0500919,
+            0.0445964
+          ],
+          "tail_to": [
+            0.207261,
+            0.1826172
+          ],
+          "xy": [
+            0.2665441,
+            0.1367188
+          ]
+        },
+        {
+          "speaker": "六将",
+          "style": "round",
+          "text": "愿随都督，\n共此功名！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8506434,
+            0.5641276,
+            0.042739,
+            0.069987
+          ],
+          "tail_to": [
+            0.8754596,
+            0.5895182
+          ],
+          "xy": [
+            0.625,
+            0.546875
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "零陵 · 三路分兵",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "零陵大帐与岭南山道 · 秋日",
+      "setting_en": "Inside the great command tent at Lingling and along the autumn mountain roads leading south: a bronze arrow-token, six armored generals, columns of infantry and cavalry winding over forested ridges toward the southern passes, a mood of brisk decision and marching power.",
+      "leave": "pale tent wall at the upper-left of panel 1, pale tent wall at the upper-right of panel 2, pale forested ridge at the lower-left of panel 3, and pale autumn sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium map council",
+          "desc": "Top-left panel, medium shot inside the great tent at Lingling: at the left-center, Zhou Yi, a lean sharp-eyed Shu officer in his thirties with a thin mustache, wearing dark teal armor over a scholar's under-robe and a black cap, leans over a map table and points with a wooden baton at a winding river pass; at the right, Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap leans forward with brightening eyes, one hand on the table edge; candlelight, a bronze tiger tally, rolled maps and dark tent drapery fill the scene. The upper-left corner of this panel is open pale tent wall away from the faces. A strategy unfolding."
+        },
+        {
+          "pos": "top right, medium token shot",
+          "desc": "Top-right panel, medium shot across the table: Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap holds out a long bronze arrow-token toward a young general in dark armor at the right-center, who receives it with both hands and a deep bow; behind them two more generals in dark armor watch and nod; a large map of rivers and mountain ridges covers the canvas wall, and a lamp burns low with warm amber light. The upper-right corner of this panel is open pale tent wall away from the faces. Orders given."
+        },
+        {
+          "pos": "bottom left, wide mountain column",
+          "desc": "Bottom-left panel, wide shot on a narrow autumn mountain road winding through pine-covered ridges: at the left-center, Jiang Gui, a burly veteran general in his forties with a square bearded face, wearing dark iron armor and a red-plumed helmet, rides a dark horse at the head of a long column of infantry and baggage carts, raising his sabre forward; beside him a younger deputy general in dark armor rides with a spear; the column winds back toward distant low hills under a pale sky, dust rising from the road. The lower-left corner of this panel is open pale forested ridge away from the faces. The vanguard marches south."
+        },
+        {
+          "pos": "bottom right, wide river ford",
+          "desc": "Bottom-right panel, wide shot at a river ford in autumn: at the center of this panel, Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap sits on a grey horse at the front of a great column and lifts his hand to signal the march; beside him a standard-bearer carries a tall red standard of solid cloth with no writing and a drummer strikes a war drum on a cart; thousands of soldiers in dark armor with spears and halberds stream along the river bank toward misty southern mountains, a wide river glinting cold blue; dust and drifting maple foliage fill the wind. The bottom-right corner of this panel is open pale autumn sky away from the faces. A three-pronged campaign begins."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周翼献策：东出番禺，\n南取苍梧，两路合兵；\n蒋琬拔令箭，分兵\n三路，六万余人南下。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "周翼",
+          "style": "round",
+          "text": "东出番禺，\n南取苍梧，\n两路合兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "蒋珪",
+          "style": "round",
+          "text": "前部二万，\n直取桂林！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "蒋琬",
+          "style": "round",
+          "text": "三路并进，\n会于岭南！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6815257,
+            0.6578776,
+            0.0436581,
+            0.0485026
+          ],
+          "tail_to": [
+            0.7127757,
+            0.7034505
+          ],
+          "xy": [
+            0.7352941,
+            0.7291667
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "番禺 · 虞翻遗命",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺虞府病榻与密室 · 秋夜",
+      "setting_en": "The sickroom of the governor's residence at Panyu and its sealed inner chamber at night: a dying old scholar on a couch, seven weeping sons, an opened scroll held before young Wu nobles, deep shadows and warm candle glow, a mood of prophetic sorrow and hard decision.",
+      "leave": "pale bedchamber wall at the lower-left of panel 1, pale sealed chamber wall at the upper-right of panel 2, and pale chamber wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, deathbed scene",
+          "desc": "Left tall panel, medium shot in a sickroom at Panyu at night: at the left-center, an old dying scholar-official in his sixties with a thin grey beard and sunken cheeks, wearing a loose pale grey robe, lies propped on a couch and raises one trembling hand; around the couch seven sons in dark robes kneel with tears on their faces, the eldest gripping his father's sleeve; a bronze lamp burns on a low stand, a bowl of medicine and a folded scroll rest beside the bed, and dark bed curtains hang in deep shadow. The lower-left area of this panel is open pale bedchamber wall away from the faces. A last testament."
+        },
+        {
+          "pos": "top right, medium chamber shot",
+          "desc": "Top-right panel, medium shot inside a sealed inner chamber at night: at the left-center upper area, a proud young Wu nobleman in his twenties with a sharp handsome face, wearing a white mourning robe over a dark robe, holds an opened scroll in both hands and reads it with wide shocked eyes; beside him a gaunt young official in his thirties with a pale grieving face, wearing a white hemp mourning robe, points at the scroll; a calm young man with a short sword and a tall earnest young man lean in behind them; a single candle lights the dark walls. The upper-right corner of this panel is open pale sealed chamber wall away from the faces. A fateful letter."
+        },
+        {
+          "pos": "bottom right, medium counsel shot",
+          "desc": "Bottom-right panel, medium shot in the candlelit secret chamber: at the left-center, a calm young Wu officer in his late twenties with a fair refined face and a neat headband, wearing a dark teal robe over a light breastplate, speaks with one open hand while the proud young nobleman sits slumped on a low couch at the left and the gaunt young official nods at the right; the opened scroll lies on the table between cups of cold tea; the candle flame throws long shadows on the bare wall. The bottom-right corner of this panel is open pale sealed chamber wall away from the faces. A hard choice."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "番禺太守虞翻病危，\n遗命七子：汉室当兴，\n江东气尽，不可逆天；\n七子含泪顿首受命。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙英",
+          "style": "round",
+          "text": "虞公遗命，\n竟至于此！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5914522,
+            0.1298828,
+            0.0574449,
+            0.0615234
+          ],
+          "tail_to": [
+            0.620864,
+            0.1761068
+          ],
+          "xy": [
+            0.5367647,
+            0.2148438
+          ]
+        },
+        {
+          "speaker": "虞翻",
+          "style": "round",
+          "text": "汉室当兴，\n江东气尽，\n不可逆天！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1999081,
+            0.3603516,
+            0.0565257,
+            0.086263
+          ],
+          "tail_to": [
+            0.254136,
+            0.4332682
+          ],
+          "xy": [
+            0.2297794,
+            0.5078125
+          ]
+        },
+        {
+          "speaker": "周循",
+          "style": "round",
+          "text": "事已至此，\n不如浮海\n以存国脉！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5703125,
+            0.5732422,
+            0.0611213,
+            0.0628255
+          ],
+          "tail_to": [
+            0.6024816,
+            0.6285807
+          ],
+          "xy": [
+            0.6709559,
+            0.5989583
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "番禺 · 汉兵压境",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺府堂 · 秋夜",
+      "setting_en": "The governor's hall at Panyu on an autumn night: a dusty scout kneeling on the timber floor, a weeping young nobleman in white mourning robes, three men bowing low, lamps against dark pillars, a mood of shattered hope and solemn resolve.",
+      "leave": "pale hall wall at the top-left of panel 1, pale hall wall at the upper-right of panel 2, pale hall floor at the lower-left of panel 3, and pale night sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium scout report",
+          "desc": "Top-left panel, medium shot inside the governor's hall at Panyu at night: at the center, a dusty scout in a dark travel cloak kneels on one knee and points back over his shoulder, his face urgent; behind him a long table is spread with a map, and the young Wu nobleman in white mourning robes, the calm young officer and the gaunt young official gather around it with startled faces; bronze lamps cast warm light on the timber walls and a tall lattice door shows the cold night sky. The top-left corner of this panel is open pale hall wall away from the faces. Sudden alarm."
+        },
+        {
+          "pos": "top right, close shot of the young nobleman",
+          "desc": "Top-right panel, close shot of the young Wu nobleman at the left-center: he throws back his head and looks up at the sky, tears streaming down his sharp handsome face, his hands clenched inside his white mourning sleeves; behind him the calm young officer with a neat headband lowers his eyes in silence, and a cold lamp flame wavers on the wall. The upper-right corner of this panel is open pale hall wall away from his face. Grief and despair."
+        },
+        {
+          "pos": "bottom left, medium bowing shot",
+          "desc": "Bottom-left panel, medium shot in the same hall: at the left-center, a gaunt young official in a white hemp mourning robe over a dark robe bows low with his hands clasped, and behind him two young men in white mourning robes bow even lower; light from a brass lamp falls on their bowed backs and the dark timber floor, while a long scroll case and a bundle of maps lie on the table nearby. The lower-left corner of this panel is open pale hall floor away from the faces. Loyalty pledged to a new lord."
+        },
+        {
+          "pos": "bottom right, medium doorway shot",
+          "desc": "Bottom-right panel, medium shot at the doorway of the hall: at the left-center, the young Wu nobleman in white mourning robes bends forward to raise the gaunt young official by the arm, his face wet with tears yet resolved; behind them the calm young officer gives orders to an attendant carrying a bundle of rolled proclamations; the open door shows dark roofs and a cold moonlit sky over Panyu. The bottom-right corner of this panel is open pale night sky away from the faces. Mercy on the people."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "四人商议未定，探马\n飞报：周翼至曲江，\n蒋珪攻桂林，蒋琬攻\n苍梧，赣闽俱已动兵。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙英",
+          "style": "round",
+          "text": "江东霸业，\n一旦消亡；\n东南半壁，\n竟无寸土！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "舟船久备，\n请尊小侯\n为主！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "孙英",
+          "style": "round",
+          "text": "可谕州县，\n望风迎降，\n勿苦生民！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.589614,
+            0.6285807,
+            0.0657169,
+            0.0901693
+          ],
+          "tail_to": [
+            0.6438419,
+            0.6904297
+          ],
+          "xy": [
+            0.6985294,
+            0.703125
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "番禺 · 浮海存祀",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺码头、城门与南海 · 秋暮",
+      "setting_en": "The stone quay and the open city gate of Panyu in autumn dusk, and the grey open sea beyond: chests and scrolls carried aboard great ships, an unopposed column entering the city, white sails against the low sun, a mood of bittersweet farewell and safe deliverance.",
+      "leave": "pale harbor sky at the upper-left of panel 1, pale autumn sky at the lower-left of panel 2, and pale sea sky at the upper-right and lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium quay scene",
+          "desc": "Top-left panel, medium shot on the stone quay of Panyu harbor at dusk: at the left-center, the young Wu nobleman in white mourning robes stands at the head of the quay and points toward a row of great ships, while porters and soldiers carry lacquered chests, bundled scrolls and bolts of silk up the gangplanks; the gaunt young official stands beside him holding a tally; lanterns glow amber against the cold blue water and a pale evening sky. The upper-left corner of this panel is open pale harbor sky away from the faces. Departure without plunder."
+        },
+        {
+          "pos": "bottom left, wide silent city entry",
+          "desc": "Bottom-left panel, wide shot on the main street of Panyu in autumn: a long column of Han soldiers in dark armor marches through the open city gate with spears levelled, led by a lean officer in dark teal armor riding a dark horse, while townsfolk kneel along both sides holding incense and covered baskets, unharmed; grey tiled roofs and shop fronts line the street, and calm golden light falls over the walls. The lower-left corner of this panel is open pale autumn sky away from the faces. A bloodless entry."
+        },
+        {
+          "pos": "right tall, wide sea voyage",
+          "desc": "Right tall panel, wide shot at sea at dusk: a fleet of great wooden ships with tall masts and pale sails beats out from the harbor toward the open sea; in the upper area of this panel at the right-center, the gaunt young official in a white hemp mourning robe stands on the deck of the leading ship beside lashed chests and scroll baskets, one hand lifted toward the horizon, while behind him a row of white sails catches the low sun; in the lower area at the right-center, the young Wu nobleman in white mourning robes stands at the bow with one hand on the rail, gazing back at the distant coast with wet eyes; two young men in dark teal robes stand behind him; gulls wheel over the grey waves and the low sun gilds the clouds. The upper-right and lower-right corners of this panel are open pale sea sky away from the faces. A remnant sails into exile."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙英决意远走，传谕\n州县望风迎降；府库\n财物典籍尽载海船，\n合吏民数万浮海。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "吏民数万，\n同舟浮海！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.644761,
+            0.2939453,
+            0.0491728,
+            0.0426432
+          ],
+          "tail_to": [
+            0.676011,
+            0.3193359
+          ],
+          "xy": [
+            0.7169118,
+            0.1953125
+          ]
+        },
+        {
+          "speaker": "孙英",
+          "style": "round",
+          "text": "府库典籍，\n尽载舟中，\n勿扰百姓！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "孙英",
+          "style": "round",
+          "text": "故土虽舍，\n宗祀不绝！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8662684,
+            0.7561849,
+            0.0850184,
+            0.0823568
+          ],
+          "tail_to": [
+            0.9195772,
+            0.8011068
+          ],
+          "xy": [
+            0.6985294,
+            0.6510417
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "岭南 · 九郡荡平",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺、苍梧、桂林与交趾道 · 秋末",
+      "setting_en": "The southern commandery halls of Panyu, Cangwu and Guilin and a road toward Jiaozhi in late autumn: an old scroll on a hall wall, a city gate opening in surrender, columns marching past green karst peaks and a captive pair brought before the commander, a mood of bloodless conquest and settling order.",
+      "leave": "pale hall wall at the upper-left of panel 1, pale autumn sky at the upper-right of panel 2, pale southern hills at the lower-left of panel 3, and pale hall wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium hall discovery",
+          "desc": "Top-left panel, medium shot inside the governor's hall at Panyu: at the left-center, Zhou Yi, a lean sharp-eyed officer with a thin mustache, wearing dark teal armor over a scholar's under-robe and a black cap, stands before the hall wall and holds up a lantern toward a long opened scroll fixed there, his face full of wonder; beside him a stocky officer in dark armor studies the scroll; the soft ink strokes on the scroll are blurred by distance, and a timber pillar and a tall window showing pale sky stand behind. The upper-left corner of this panel is open pale hall wall away from the faces. A dead man's foresight."
+        },
+        {
+          "pos": "top right, wide surrender at Cangwu",
+          "desc": "Top-right panel, wide shot outside the gate of Cangwu in autumn: at the right-center a plump elderly official in a dark official's robe kneels at the open gate with both hands raised, offering a bunch of keys and a wooden tally box, while behind him a row of attendants bows low; before the gate a column of Han cavalry in dark armor waits calmly, a young officer at its head raising one hand to accept the surrender; grey walls, autumn trees and pale sky surround them, not a blade is drawn. The upper-right corner of this panel is open pale autumn sky away from the faces. A city opens its gates."
+        },
+        {
+          "pos": "bottom left, wide southward march",
+          "desc": "Bottom-left panel, wide shot on a road winding into the far south: at the left-center, Jiang Gui, a burly veteran general in his forties with a square bearded face, wearing dark iron armor and a red-plumed helmet, rides a dark horse at the head of a long column of infantry, pointing his sabre toward green karst peaks and palm groves; the open gate of Guilin stands behind him with a young officer standing watch on its wall; warm southern haze softens the hills under a pale sky. The lower-left corner of this panel is open pale southern hills away from the faces. Onward to Jiaozhi."
+        },
+        {
+          "pos": "bottom right, medium captive scene",
+          "desc": "Bottom-right panel, medium shot in the hall of Guilin: at the right-center, Jiang Wan, a calm capable Shu commander in his forties with a square refined face, steady eyes and a short neat beard, wearing a dark blue-violet robe over light armor and a black official's cap sits behind a low desk stacked with registers and a bronze seal box, one hand raised in a calm order; before him at the left, two soldiers in dark armor hold a plump middle-aged man in a worn long robe and a pale frightened youth, their hands lightly bound with cord; a frightened local official in a neat robe bows nearby; warm lamp glow touches the dark timber hall. The bottom-right corner of this panel is open pale hall wall away from the faces. Old enemies held, order restored."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周翼入番禺见虞翻手谕；\n苍梧开门降，蒋珪得桂林，\n日南九真诸郡皆下；蒋琬\n自民间搜出刘璋父子。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "周翼",
+          "style": "round",
+          "text": "虞翻遗命，\n早已料此！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1263787,
+            0.1826172,
+            0.0905331,
+            0.0680339
+          ],
+          "tail_to": [
+            0.1750919,
+            0.2281901
+          ],
+          "xy": [
+            0.2297794,
+            0.1236979
+          ]
+        },
+        {
+          "speaker": "蒋珪",
+          "style": "round",
+          "text": "桂林已下，\n直取交趾！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1383272,
+            0.6461589,
+            0.0592831,
+            0.0472005
+          ],
+          "tail_to": [
+            0.1613051,
+            0.6839193
+          ],
+          "xy": [
+            0.0220588,
+            0.5729167
+          ]
+        },
+        {
+          "speaker": "蒋琬",
+          "style": "round",
+          "text": "九郡荡平，\n飞报洛阳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8589154,
+            0.6722005,
+            0.0767463,
+            0.0738932
+          ],
+          "tail_to": [
+            0.8965993,
+            0.7294922
+          ],
+          "xy": [
+            0.6985294,
+            0.8138021
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明决意奇袭孟津，\n绝洛阳之粮；马超\n与马岱姜维文鸯领\n命，分路而进。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "袭取孟津，\n绝其粮道！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 200,
+      "face": [
+        238,
+        182,
+        97,
+        114
+      ],
+      "tail": {
+        "to": [
+          287,
+          239
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "孟津之路，\n吾最熟悉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 380,
+      "face": [
+        738,
+        236,
+        104,
+        124
+      ],
+      "tail": {
+        "to": [
+          789,
+          297
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "虚掘地道，\n曹兵胆寒！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 740,
+      "y": 830,
+      "face": [
+        629,
+        936,
+        59,
+        93
+      ],
+      "tail": {
+        "to": [
+          659,
+          981
+        ]
+      }
+    }
+  ]
+}

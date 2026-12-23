@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云騄一枪挑潘璋下马，\n严寿挥刀斩为两段；\n江东兵大溃，徐盛救应，\n赵云大胜，徐庶书至。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马云騄",
+      "text": "潘璋落马！\n严寿快斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 300,
+      "face": [
+        627,
+        151,
+        65,
+        101
+      ],
+      "tail": {
+        "to": [
+          660,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "兵势已溃，\n且战且退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "元直既来，\n夏口可取！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

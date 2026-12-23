@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "鲁肃病故，孙权\n授吕蒙水军都督，\n尽起江东之兵，\n两路再攻荆州。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙权",
+      "text": "吕蒙为帅，\n水陆并进，\n速取荆州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "水军都督\n既属某，\n誓取荆州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 8,
+      "y": 220,
+      "face": [
+        70,
+        480,
+        109,
+        150
+      ],
+      "tail": {
+        "to": [
+          125,
+          555
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "朱桓佯攻，\n甘宁潜江，\n某率水师\n溯江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 476,
+      "y": 1358,
+      "face": [
+        570,
+        1200,
+        89,
+        99
+      ],
+      "tail": {
+        "to": [
+          615,
+          1249
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "向宠火筏顺烧吴军，\n赵云破垒直抵城下；\n分遣严寿黄武徇定\n南昌鄱阳豫章各郡。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "水陆合围，\n九江孤立\n无援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "分徇南昌\n鄱阳豫章，\n断其外援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 242,
+      "y": 834,
+      "face": [
+        97,
+        951,
+        92,
+        111
+      ],
+      "tail": {
+        "to": [
+          143,
+          1006
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "水师碇泊\n城下，一船\n不放！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 482,
+      "y": 1066,
+      "face": [
+        743,
+        940,
+        39,
+        55
+      ],
+      "tail": {
+        "to": [
+          762,
+          968
+        ]
+      }
+    }
+  ]
+}

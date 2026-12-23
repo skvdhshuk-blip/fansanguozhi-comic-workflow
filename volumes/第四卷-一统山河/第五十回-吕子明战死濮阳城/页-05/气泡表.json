@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "战至八十余合，吕蒙\n力尽；庞丰后戟，张飞\n一矛刺落马下，庞丰\n补上一戟结果性命。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞丰",
+      "text": "都督小心，\n庞丰来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "吕蒙力尽，\n受死吧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "庞丰",
+      "text": "吕蒙已死，\n吴兵还不\n投降！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 580,
+      "y": 1000,
+      "face": [
+        792,
+        940,
+        62,
+        70
+      ],
+      "tail": {
+        "to": [
+          823,
+          975
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明戎服出阵，请司\n马懿答话，劝其解\n甲归降；司马懿反\n责其始创凶器。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "始创凶器，\n以毒生民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 40,
+      "face": [
+        791,
+        138,
+        77,
+        130
+      ],
+      "tail": {
+        "to": [
+          831,
+          203
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "世为汉臣，\n何故助贼？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 180,
+      "face": [
+        265,
+        125,
+        82,
+        134
+      ],
+      "tail": {
+        "to": [
+          306,
+          192
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "执迷不悟，\n洛阳将为\n新安之续！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 230,
+      "y": 790,
+      "face": [
+        134,
+        943,
+        70,
+        86
+      ],
+      "tail": {
+        "to": [
+          170,
+          988
+        ]
+      }
+    }
+  ]
+}

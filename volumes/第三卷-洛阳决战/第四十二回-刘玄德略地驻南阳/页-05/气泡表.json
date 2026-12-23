@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄武沿河筑偃月长墙，\n伐木排桩，二三日堰成；\n辛毗巡城识破，急令\n疏渠移粮，崔颀暗堵水闸。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "辛毗",
+      "text": "赵云筑堰，\n欲灌临颖！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        874,
+        150,
+        68,
+        99
+      ],
+      "tail": {
+        "to": [
+          908,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "辛毗",
+      "text": "疏浚沟渠，\n粮械移高，\n门板作筏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 119,
+      "y": 785,
+      "face": [
+        70,
+        1034,
+        55,
+        67
+      ],
+      "tail": {
+        "to": [
+          97,
+          1067
+        ]
+      }
+    },
+    {
+      "speaker": "崔颀",
+      "text": "巨石封堵\n南门水闸，\n滴水不漏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 671,
+      "y": 930,
+      "face": [
+        879,
+        1064,
+        72,
+        96
+      ],
+      "tail": {
+        "to": [
+          915,
+          1112
+        ]
+      }
+    }
+  ]
+}

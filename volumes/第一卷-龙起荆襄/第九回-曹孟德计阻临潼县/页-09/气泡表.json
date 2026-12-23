@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明遣魏延诈败，\n诱张任入伏，乱箭\n射杀；巴州城破，\n赵云义说严颜。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "严颜",
+      "text": "益州荆州，\n原是一家，\n何故动兵？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "季玉暗弱，\n益州早晚\n属他人，\n不如归刘！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "严颜",
+      "text": "事已至此，\n愿随将军\n并马入城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

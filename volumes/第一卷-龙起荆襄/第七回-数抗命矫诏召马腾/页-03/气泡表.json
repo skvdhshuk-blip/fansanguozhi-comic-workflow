@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马腾入相府参谒，\n曹操面数其罪，\n许褚伏兵拿下；\n马腾怒骂，从容就义。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "推出斩首，\n薄棺埋于\n西郊！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马腾",
+      "text": "奸贼！吾虽\n一死，你也\n没有下场！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "许褚",
+      "text": "围住馆驿，\n一个不留！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

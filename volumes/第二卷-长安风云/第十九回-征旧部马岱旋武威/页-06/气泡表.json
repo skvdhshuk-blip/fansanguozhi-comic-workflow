@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延姜维合兵攻\n平陆，半日破城；\n凭河筑垒，以待\n曹兵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "魏将",
+      "text": "平陆已破，\n速退垣曲！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 910,
+      "y": 270,
+      "face": [
+        862,
+        384,
+        39,
+        57
+      ],
+      "tail": {
+        "to": [
+          884,
+          404
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "先破隔岸\n孤军，再据\n大河之险！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 540,
+      "face": [
+        162,
+        397,
+        73,
+        69
+      ],
+      "tail": {
+        "to": [
+          198,
+          432
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "川将知兵，\n吾事败矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

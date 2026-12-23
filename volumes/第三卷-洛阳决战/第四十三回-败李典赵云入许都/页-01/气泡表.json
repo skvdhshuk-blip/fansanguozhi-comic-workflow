@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长痛悼徐晃，欲厚葬之；\n元直献策陈尸城下，只许\n一日，以乱张辽军心；张辽\n识破其计，举酒遥奠。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐庶",
+      "text": "陈尸一日，\n足乱其心！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "曹仁",
+      "text": "让我出城，\n夺回尸首！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "此乃元直\n乱心之计，\n明日收殓。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平奉马谡之命出榆关，\n至辽东见公孙渊，取出\n四州大都督令箭、大司\n马虎符；渊与曹彰世仇。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "公孙渊",
+      "text": "八千骑卒，\n悉听将军\n调遣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 730,
+      "y": 125,
+      "face": [
+        600,
+        198,
+        92,
+        132
+      ],
+      "tail": {
+        "to": [
+          646,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "令箭虎符，\n请公孙将军\n验看！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 490,
+      "face": [
+        88,
+        315,
+        76,
+        100
+      ],
+      "tail": {
+        "to": [
+          126,
+          365
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "军情紧急，\n即刻起程！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 850,
+      "face": [
+        548,
+        952,
+        82,
+        102
+      ],
+      "tail": {
+        "to": [
+          589,
+          1003
+        ]
+      }
+    }
+  ]
+}

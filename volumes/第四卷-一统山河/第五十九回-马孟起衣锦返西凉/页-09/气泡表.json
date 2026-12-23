@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰驰赴北麓，兄弟重逢，\n抱头痛哭；曹植不愿入营，\n曹彰乃为筑室阴山北首，\n任其终老。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "四哥！你叫\n兄弟好找！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 834,
+      "y": 200,
+      "face": [
+        676,
+        378,
+        40,
+        52
+      ],
+      "tail": {
+        "to": [
+          688,
+          394
+        ]
+      }
+    },
+    {
+      "speaker": "曹植",
+      "text": "出亡以来，\n早知有此；\n家亡国破，\n尚复何言！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "曹植",
+      "text": "弟能报仇，\n甚善！兄欲\n长居塞外，\n各行其志。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 798,
+      "y": 1151,
+      "face": [
+        911,
+        1048,
+        52,
+        84
+      ],
+      "tail": {
+        "to": [
+          921,
+          1090
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "费诗至长沙传令，\n蒋琬以费诗代守，\n星夜驰赴黄石岭；\n闻零陵已降吴。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "零陵告急，\n某当亲赴！\n长沙付公。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 32,
+      "y": 288,
+      "face": [
+        138,
+        155,
+        87,
+        82
+      ],
+      "tail": {
+        "to": [
+          182,
+          197
+        ]
+      }
+    },
+    {
+      "speaker": "吴郁",
+      "text": "刘璋献城，\n士燮困于\n黄沙河",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 260,
+      "y": 788,
+      "face": [
+        138,
+        923,
+        80,
+        82
+      ],
+      "tail": {
+        "to": [
+          177,
+          965
+        ]
+      }
+    },
+    {
+      "speaker": "张盛",
+      "text": "船户尽逃，\n吴兵无船，\n难进寸步！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

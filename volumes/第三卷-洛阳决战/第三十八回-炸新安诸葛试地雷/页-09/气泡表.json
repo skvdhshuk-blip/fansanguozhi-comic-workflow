@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "邓艾献计掘堑洛水，\n南引洛水北注黄河；\n孔明为堑所阻，乃\n全师渡洛，合马超。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "邓艾",
+      "text": "堑引洛水，\n阻亮之兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 14,
+      "face": [
+        867,
+        197,
+        21,
+        49
+      ],
+      "tail": {
+        "to": [
+          878,
+          220
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "全师渡洛，\n直趋宜阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 240,
+      "y": 744,
+      "face": [
+        157,
+        855,
+        63,
+        109
+      ],
+      "tail": {
+        "to": [
+          189,
+          890
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "且不声张，\n静候其变！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

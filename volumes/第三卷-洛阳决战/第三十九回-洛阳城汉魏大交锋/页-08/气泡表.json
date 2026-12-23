@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马岱斩韩德，文鸯刺\n孙礼，孟津遂下；曹\n彰败走偃师，孔明令\n筑围墙困洛阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "文鸯",
+      "text": "孙礼休走，\n吃我一枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 310,
+      "face": [
+        92,
+        566,
+        53,
+        59
+      ],
+      "tail": {
+        "to": [
+          119,
+          595
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "老将军莫放\n曹彰，马超\n来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 490,
+      "y": 410,
+      "face": [
+        653,
+        213,
+        72,
+        89
+      ],
+      "tail": {
+        "to": [
+          689,
+          259
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "司马懿已成\n釜中之鱼！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

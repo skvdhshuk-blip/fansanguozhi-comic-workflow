@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "洛阳兵扑马超右营，\n见营门大开，偃旗\n息鼓；邓艾谏有伏\n兵，张郃不听。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "败军之将，\n敢来耀武！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 200,
+      "face": [
+        190,
+        422,
+        83,
+        96
+      ],
+      "tail": {
+        "to": [
+          232,
+          470
+        ]
+      }
+    },
+    {
+      "speaker": "邓艾",
+      "text": "营中杀气\n腾腾，必有\n伏兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 400,
+      "face": [
+        892,
+        243,
+        70,
+        94
+      ],
+      "tail": {
+        "to": [
+          927,
+          290
+        ]
+      }
+    },
+    {
+      "speaker": "张郃",
+      "text": "虽有伏兵，\n何足惧哉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 830,
+      "face": [
+        794,
+        865,
+        58,
+        76
+      ],
+      "tail": {
+        "to": [
+          822,
+          903
+        ]
+      }
+    }
+  ]
+}

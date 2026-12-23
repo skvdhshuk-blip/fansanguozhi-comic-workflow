@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙水军覆没，\n欲自刎谢罪；\n甘宁潜江亦败于\n马云騄火攻。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "血战经旬，\n反失江夏，\n何面目回见\n吴侯！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "身经百战，\n未尝败北；\n今为一女子\n所败！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 880,
+      "y": 752,
+      "face": [
+        769,
+        748,
+        62,
+        77
+      ],
+      "tail": {
+        "to": [
+          800,
+          787
+        ]
+      }
+    },
+    {
+      "speaker": "马云騄",
+      "text": "贤侄休慌，\n咱家来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        175,
+        785,
+        60,
+        65
+      ],
+      "tail": {
+        "to": [
+          205,
+          816
+        ]
+      }
+    }
+  ]
+}

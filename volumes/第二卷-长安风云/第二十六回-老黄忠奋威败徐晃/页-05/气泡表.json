@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张翼北城斩凉茂，\n开门放进汉兵；\n黄忠张翼夹击，\n徐晃弃城而走。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张翼",
+      "text": "城门已开，\n迎接大军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "北城已破，\n随我杀敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "徐晃",
+      "text": "城不可守，\n且退函谷！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 830,
+      "face": [
+        551,
+        1029,
+        77,
+        87
+      ],
+      "tail": {
+        "to": [
+          591,
+          1075
+        ]
+      }
+    }
+  ]
+}

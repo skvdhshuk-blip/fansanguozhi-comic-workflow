@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰发令箭征四郡\n突骑二万；鲜卑慕容\n轨贺拔奇来助，两军\n大战至日色沉西。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "鲜卑二将，\n休得猖狂！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 748,
+      "y": 111,
+      "face": [
+        613,
+        244,
+        58,
+        78
+      ],
+      "tail": {
+        "to": [
+          642,
+          283
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "四郡突骑，\n尽集于此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 120,
+      "y": 220,
+      "face": [
+        76,
+        390,
+        40,
+        50
+      ],
+      "tail": {
+        "to": [
+          96,
+          415
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "西凉铁骑，\n有进无退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 740,
+      "y": 771,
+      "face": [
+        614,
+        898,
+        66,
+        94
+      ],
+      "tail": {
+        "to": [
+          647,
+          945
+        ]
+      }
+    }
+  ]
+}

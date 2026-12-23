@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙围封邱诱赵云来\n救，旋即退兵；甘宁\n倍道闯马超营，延津\n曹兵乘势溃围东走。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "甘宁",
+      "text": "马超休走，\n甘宁来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 9,
+      "face": [
+        738,
+        218,
+        72,
+        66
+      ],
+      "tail": {
+        "to": [
+          774,
+          251
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "吕蒙休狂，\n赵云来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "休放走了\n司马懿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

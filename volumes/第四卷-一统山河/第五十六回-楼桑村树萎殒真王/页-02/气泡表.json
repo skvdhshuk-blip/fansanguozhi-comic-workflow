@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长读罢色变，士元\n屏开左右，低声劝早\n作预备：调关兴马岱\n入卫，备梓宫，定寿陵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "屏退左右，\n万一不讳，\n早作预备！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "主公病入\n膏肓，恐难\n即愈！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "调兵入卫，\n早备梓宫，\n预定寿陵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 590,
+      "y": 1040,
+      "face": [
+        765,
+        736,
+        105,
+        100
+      ],
+      "tail": {
+        "to": [
+          818,
+          786
+        ],
+        "max_length": 225
+      }
+    }
+  ]
+}

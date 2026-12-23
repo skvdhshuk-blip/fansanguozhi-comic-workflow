@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹仁会合刘晔，以\n一字长蛇阵夹击赵\n云；汉兵恃胜轻敌，\n竟被冲退十里。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹仁",
+      "text": "两翼齐进，\n死战赵云！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 788,
+      "y": 133,
+      "face": [
+        606,
+        168,
+        60,
+        66
+      ],
+      "tail": {
+        "to": [
+          636,
+          201
+        ]
+      }
+    },
+    {
+      "speaker": "马云騄",
+      "text": "敌袭后队，\n随我迎战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "刘晔",
+      "text": "长蛇搅尾，\n冲其后队！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 908,
+      "y": 1002,
+      "face": [
+        815,
+        920,
+        34,
+        48
+      ],
+      "tail": {
+        "to": [
+          832,
+          944
+        ]
+      }
+    }
+  ]
+}

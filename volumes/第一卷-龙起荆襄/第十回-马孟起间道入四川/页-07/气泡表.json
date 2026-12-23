@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德出营迎接马超，\n携手入帐，许以\n共报父仇；刘璋\n开城纳降。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "超愿随皇叔\n共扶汉室！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        859,
+        215,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          284
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "川事平定，\n必与将军\n共报父仇！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "马将军，\n请饮此杯！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

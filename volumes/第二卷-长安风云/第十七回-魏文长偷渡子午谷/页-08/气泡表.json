@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "杨阜设三路夹击，\n姜维将计就计；\n马超直取泾阳，\n两军混战城下。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "杨阜",
+      "text": "马超兵疲，\n三路夹击！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "张郃轻出，\n必有伏兵，\n正好破之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 176,
+      "y": 778,
+      "face": [
+        114,
+        920,
+        82,
+        127
+      ],
+      "tail": {
+        "to": [
+          154,
+          983
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "杨阜看枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 905,
+      "y": 950,
+      "face": [
+        740,
+        1014,
+        68,
+        66
+      ],
+      "tail": {
+        "to": [
+          774,
+          1046
+        ]
+      }
+    }
+  ]
+}

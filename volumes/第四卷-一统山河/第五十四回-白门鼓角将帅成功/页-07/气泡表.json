@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德病重，手令云长入\n洛、元直镇许昌、子龙\n守建业；关张至洛，\n玄德托孤，命飞赴幽州。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "此子失父，\n今以累卿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "臣等愿竭\n股肱之力，\n以报知遇！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 780,
+      "face": [
+        118,
+        884,
+        54,
+        55
+      ],
+      "tail": {
+        "to": [
+          145,
+          911
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "民政付士元\n军事付云长",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 1060,
+      "face": [
+        925,
+        896,
+        64,
+        106
+      ],
+      "tail": {
+        "to": [
+          957,
+          951
+        ]
+      }
+    }
+  ]
+}

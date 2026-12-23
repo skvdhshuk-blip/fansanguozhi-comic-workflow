@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "周翼献策：东出番禺，\n南取苍梧，两路合兵；\n蒋琬拔令箭，分兵\n三路，六万余人南下。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "周翼",
+      "text": "东出番禺，\n南取苍梧，\n两路合兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "蒋珪",
+      "text": "前部二万，\n直取桂林！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "三路并进，\n会于岭南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 1120,
+      "face": [
+        741,
+        1010,
+        47,
+        74
+      ],
+      "tail": {
+        "to": [
+          775,
+          1080
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明张目，嘱诸葛瞻\n「年少贵宠，勿以骄\n满亡身」，言讫气绝，\n瞻兄弟抚床痛哭。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "年少贵宠，\n勿以骄满\n亡身！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 617,
+      "y": 64,
+      "face": [
+        812,
+        160,
+        100,
+        140
+      ],
+      "tail": {
+        "to": [
+          862,
+          230
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "父亲遗训，\n瞻不敢忘！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "父亲——！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 561,
+      "y": 1084,
+      "face": [
+        828,
+        1018,
+        104,
+        108
+      ],
+      "tail": {
+        "to": [
+          880,
+          1072
+        ]
+      }
+    }
+  ]
+}

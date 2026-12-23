@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云水师顺流直撞\n吴军；吕蒙被逼\n跌倒船上，江东\n水军大溃。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "常山赵子龙\n来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "荆州兵",
+      "text": "吕蒙被杀\n了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 850,
+      "y": 800,
+      "face": [
+        959,
+        985,
+        60,
+        75
+      ],
+      "tail": {
+        "to": [
+          990,
+          1021
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "吕蒙休走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    }
+  ]
+}

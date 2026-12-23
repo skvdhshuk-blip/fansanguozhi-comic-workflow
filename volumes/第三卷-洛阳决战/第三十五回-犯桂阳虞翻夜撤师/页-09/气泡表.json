@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "蒋琬诱敌入空营，\n两翼伏兵齐出，\n弩箭如雨；士燮弃营\n东走，至九嶷山下被围。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄英",
+      "text": "伏兵四起，\n休教走脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        855,
+        200,
+        65,
+        64
+      ],
+      "tail": {
+        "to": [
+          879,
+          231
+        ]
+      }
+    },
+    {
+      "speaker": "士燮",
+      "text": "援兵已断，\n孤城难守，\n且走苍梧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 320,
+      "y": 18,
+      "face": [
+        198,
+        246,
+        62,
+        46
+      ],
+      "tail": {
+        "to": [
+          228,
+          268
+        ]
+      }
+    },
+    {
+      "speaker": "向充",
+      "text": "士燮休走！\n三将并力\n擒之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 716,
+      "y": 818,
+      "face": [
+        592,
+        1039,
+        55,
+        67
+      ],
+      "tail": {
+        "to": [
+          619,
+          1074
+        ]
+      }
+    }
+  ]
+}

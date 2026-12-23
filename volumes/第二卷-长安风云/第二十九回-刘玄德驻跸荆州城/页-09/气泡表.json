@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐盛弃城北走，赵云夫妻\n追至，折兵大半，得甘宁\n接应；子龙书至荆州，\n玄德发新军一万五千。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "幸得甘将军\n接应，收兵\n仙桃镇！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "徐盛休走，\n赵云候此\n多时！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 220,
+      "face": [
+        155,
+        192,
+        92,
+        106
+      ],
+      "tail": {
+        "to": [
+          209,
+          285
+        ],
+        "max_length": 200
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "子龙苦战，\n发新军一万\n五千助之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

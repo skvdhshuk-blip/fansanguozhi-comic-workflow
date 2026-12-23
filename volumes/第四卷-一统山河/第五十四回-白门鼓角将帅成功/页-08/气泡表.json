@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "东吴君臣浮海十余日，\n闻会稽已陷、瓯闽不\n通；将至舟山海峡，\n骤起飓风，白浪滔天。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "陆逊",
+      "text": "风势大作，\n船只难拢，\n如何是好！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 60,
+      "face": [
+        452,
+        150,
+        72,
+        108
+      ],
+      "tail": {
+        "to": [
+          488,
+          204
+        ]
+      }
+    },
+    {
+      "speaker": "孙亮",
+      "text": "若孙氏不亡\n即时风息！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "孙亮",
+      "text": "风势更甚，\n天亡孙氏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 460,
+      "y": 1120,
+      "face": [
+        348,
+        1105,
+        68,
+        100
+      ],
+      "tail": {
+        "to": [
+          380,
+          1155
+        ]
+      }
+    }
+  ]
+}

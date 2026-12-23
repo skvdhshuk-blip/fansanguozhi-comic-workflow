@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日午刻，地雷连\n环三声，新安北城\n崩塌百余丈，司马\n师全军埋入地穴。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "擂鼓佯攻，\n诱敌北城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "快去抢护\n缺口！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "放箭！休教\n曹兵立足！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 895,
+      "y": 1010,
+      "face": [
+        777,
+        973,
+        77,
+        96
+      ],
+      "tail": {
+        "to": [
+          817,
+          1021
+        ]
+      }
+    }
+  ]
+}

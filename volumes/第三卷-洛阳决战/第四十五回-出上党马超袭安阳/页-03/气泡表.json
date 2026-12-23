@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平七千横行河北，\n抵获嘉与张郃相望为营；\n司马懿大惊，遣张郃张雄各\n领万人，限期剿灭王平。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王平",
+      "text": "倚营自固，\n待主将至！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "急令张郃，\n剿灭王平！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 135,
+      "y": 787,
+      "face": [
+        58,
+        958,
+        75,
+        100
+      ],
+      "tail": {
+        "to": [
+          96,
+          1008
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "星夜兼程，\n接应王平！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "六路人马并进，\n旌旗直指洛阳；\n汉中王新立，\n汉室声威大振。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "老将当先，\n直取阌乡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "此去洛阳，\n当扫中原！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "六路合围，\n洛阳可下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

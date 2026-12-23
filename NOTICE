@@ -1,0 +1,22 @@
+Third-party notices
+===================
+
+This repository bundles the following third-party work:
+
+  skills/yemo-comic-generator/ — 夜秣漫画生成器 v2.2.0
+  Copyright (c) 2026 夜秣
+  Licensed under the MIT License (full text in skills/yemo-comic-generator/LICENSE).
+  Vendored unmodified so that the pipeline (lettering.py, make_title.py, reference
+  rules) remains reproducible.
+
+All other scripts, documentation and data in this repository are
+Copyright (c) 2026 skwang-uk, licensed under the MIT License (see LICENSE).
+
+Source novel:
+  《反三国演义》 by 周大荒 (1930) is in the public domain. This repository does not
+  include the source novel text; 《反三国志》 is its comic adaptation.
+
+Not included in this repository:
+  - the full text of the source novel 《反三国演义》;
+  - rendered page images (无字页/成品页/扉页 PNG) and the assembled PDFs;
+  - cover source artwork, API keys, CxC credentials/session data and system fonts.

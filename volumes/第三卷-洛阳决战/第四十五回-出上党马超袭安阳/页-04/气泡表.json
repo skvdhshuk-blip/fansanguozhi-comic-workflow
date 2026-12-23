@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张郃张雄来攻王平，\n忽闻北道鼓震尘起，\n马超率西凉铁骑二万杀至；\n张郃大惊，列阵迎敌。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张郃",
+      "text": "马超何来？\n列阵迎敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 445,
+      "y": 77,
+      "face": [
+        702,
+        120,
+        57,
+        72
+      ],
+      "tail": {
+        "to": [
+          731,
+          156
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "张郃败将，\n幽州已得，\n往何处逃！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 353,
+      "y": 535,
+      "face": [
+        204,
+        610,
+        63,
+        84
+      ],
+      "tail": {
+        "to": [
+          236,
+          652
+        ]
+      }
+    },
+    {
+      "speaker": "张郃",
+      "text": "弃了荥泽，\n退保原武！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

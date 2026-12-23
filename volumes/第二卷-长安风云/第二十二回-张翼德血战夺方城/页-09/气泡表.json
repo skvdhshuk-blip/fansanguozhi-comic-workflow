@@ -1,0 +1,93 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "襄阳四将新至，\n庞统令分巡四境；\n曹仁诸将惊惧，\n连夜飞报晋阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "四队巡弋，\n旗帜时时\n更换！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        946,
+        231,
+        44,
+        44
+      ],
+      "tail": {
+        "to": [
+          957,
+          251
+        ],
+        "max_length": 180
+      }
+    },
+    {
+      "speaker": "曹仁",
+      "text": "城西黄旗！\n城东白旗！\n汉军几何？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 790,
+      "face": [
+        97,
+        1009,
+        77,
+        89
+      ],
+      "tail": {
+        "to": [
+          134,
+          1045
+        ],
+        "max_length": 200
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "伊阳舞阳\n俱失，速报\n晋阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

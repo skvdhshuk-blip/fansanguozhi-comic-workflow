@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延夺了长安，\n安辑居民，严守\n待命；孔明兼程\n而至，重赏魏延。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "夏侯懋",
+      "text": "长安已破，\n速去泾阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "降者免死，\n妄杀者斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 330,
+      "y": 290,
+      "face": [
+        245,
+        183,
+        63,
+        86
+      ],
+      "tail": {
+        "to": [
+          277,
+          227
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "文长先入，\n当记首功！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

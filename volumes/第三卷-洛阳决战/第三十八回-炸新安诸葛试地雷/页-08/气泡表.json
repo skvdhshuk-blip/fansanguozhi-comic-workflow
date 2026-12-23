@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿退入洛阳，\n痛司马师阵亡；写\n表自劾，曹操手诏\n慰勉，赐恤阵亡。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "为国而死，\n尚何言哉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "上表自劾，\n请恤阵亡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "追赠骠骑，\n谥曰勇烈！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 905,
+      "y": 1090,
+      "face": [
+        862,
+        883,
+        94,
+        112
+      ],
+      "tail": {
+        "to": [
+          909,
+          940
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超振旅入都，夫妻重逢；\n朝觐少帝，请祭惠陵；\n少帝命刘理、诸葛瞻、许靖\n同往陪祭。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "振旅入都，\n奏凯还朝！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "渴别多年，\n今日方得\n团圆！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "臣请以太牢\n祭告惠陵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 604,
+      "y": 1132,
+      "face": [
+        869,
+        1008,
+        45,
+        108
+      ],
+      "tail": {
+        "to": [
+          892,
+          1062
+        ]
+      }
+    }
+  ]
+}

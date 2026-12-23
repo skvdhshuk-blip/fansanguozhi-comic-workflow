@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐盛决意死守仙桃镇，飞报\n吕蒙求援；吕蒙遣蒋钦先\n领五千步卒，调张绣马队，\n部将胡车儿领五千骑来会。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "先遣蒋钦，\n再调张绣\n马来援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 610,
+      "y": 155,
+      "face": [
+        934,
+        205,
+        62,
+        96
+      ],
+      "tail": {
+        "to": [
+          959,
+          261
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "退则赵云\n必至夏口，\n不如死守！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "胡车儿",
+      "text": "奉张帅令，\n五千马队\n来援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 860,
+      "y": 1180,
+      "face": [
+        845,
+        1054,
+        55,
+        76
+      ],
+      "tail": {
+        "to": [
+          874,
+          1092
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明至前敌，赵云\n禀报：吕蒙屯西南，\n司马懿屯西北，\n互为犄角。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "两军合势，\n正未可侮；\n明日决战，\n以觇敌情！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "末将愿与\n夫人同去\n敌吕蒙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 150,
+      "face": [
+        141,
+        99,
+        82,
+        108
+      ],
+      "tail": {
+        "to": [
+          182,
+          153
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "末将领命，\n五万铁骑\n直捣魏营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 304,
+      "y": 780,
+      "face": [
+        505,
+        1012,
+        78,
+        86
+      ],
+      "tail": {
+        "to": [
+          544,
+          1055
+        ]
+      }
+    }
+  ]
+}

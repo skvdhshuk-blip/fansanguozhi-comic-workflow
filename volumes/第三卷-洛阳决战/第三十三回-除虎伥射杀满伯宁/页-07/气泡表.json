@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛诞见侄儿言辞清朗，\n亲自松绑赐坐；诸葛瞻\n陈说三路会师、天下\n九州汉已得其四。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛诞",
+      "text": "你真是\n诸葛瞻么？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 41,
+      "face": [
+        780,
+        195,
+        166,
+        180
+      ],
+      "tail": {
+        "to": [
+          860,
+          285
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "侄儿奉元帅\n将令，前来\n参见叔父。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 294,
+      "y": 31,
+      "face": [
+        118,
+        225,
+        83,
+        112
+      ],
+      "tail": {
+        "to": [
+          159,
+          281
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "天下九州，\n汉中王已\n得其四！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 320,
+      "y": 830,
+      "face": [
+        611,
+        941,
+        107,
+        107
+      ],
+      "tail": {
+        "to": [
+          665,
+          995
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "火光中诸葛瞻挺枪\n杀入魏营，王凌\n惊逃前山；马岱\n关索催兵直上。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "放火！随我\n杀入魏营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 717,
+      "y": 45,
+      "face": [
+        644,
+        269,
+        77,
+        86
+      ],
+      "tail": {
+        "to": [
+          684,
+          313
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "火起！杀上\n龙门山！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "伤我父亲，\n拿命来！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 805,
+      "y": 1005,
+      "face": [
+        866,
+        779,
+        53,
+        56
+      ],
+      "tail": {
+        "to": [
+          892,
+          890
+        ]
+      }
+    }
+  ]
+}

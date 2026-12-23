@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云早已探知吴兵\n动静，先遣兵将\n驰援潜江，再与\n向宠定计。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "夫人领兵，\n驰援刘封，\n谨守潜江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        920,
+        249,
+        84,
+        89
+      ],
+      "tail": {
+        "to": [
+          961,
+          295
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "巴陵之兵，\n不过虚张\n声势！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 180,
+      "y": 788,
+      "face": [
+        54,
+        854,
+        95,
+        115
+      ],
+      "tail": {
+        "to": [
+          102,
+          912
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "某取江夏，\n扼守洪湖\n十日！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1060,
+      "face": [
+        814,
+        900,
+        134,
+        112
+      ],
+      "tail": {
+        "to": [
+          881,
+          956
+        ]
+      }
+    }
+  ]
+}

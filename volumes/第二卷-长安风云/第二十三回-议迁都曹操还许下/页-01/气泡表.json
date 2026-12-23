@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹仁曹洪告急，\n雪片飞至晋城；\n曹操星夜还许都，\n分兵驰援两路。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "叶县若失，\n许昌难守，\n速还许都！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 400,
+      "y": 40,
+      "face": [
+        599,
+        164,
+        75,
+        109
+      ],
+      "tail": {
+        "to": [
+          640,
+          214
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "令张郃曹休\n驰援叶县；\n邓艾钟会\n赴阌乡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        131,
+        795,
+        55,
+        82
+      ],
+      "tail": {
+        "to": [
+          160,
+          840
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "众卿，朕欲\n迁都幽州，\n以为如何？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 840,
+      "y": 1070,
+      "face": [
+        757,
+        880,
+        53,
+        61
+      ],
+      "tail": {
+        "to": [
+          785,
+          911
+        ]
+      }
+    }
+  ]
+}

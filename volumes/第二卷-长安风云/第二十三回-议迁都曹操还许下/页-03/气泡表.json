@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿献策：\n扼守崤函，全力\n拒关张；遣张郃\n越桐柏袭襄阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "臣请督师，\n先拒云长；\n令张郃暗袭\n襄阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 150,
+      "face": [
+        602,
+        329,
+        55,
+        72
+      ],
+      "tail": {
+        "to": [
+          629,
+          365
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "潼关险固，\n孔明未敢\n轻出；但守\n三月自安。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "知己知彼，\n百战百胜！\n朕以七万兵\n付仲达。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

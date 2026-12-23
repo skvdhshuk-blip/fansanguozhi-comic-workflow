@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超连斩二将，\n曹操挥旗合围；\n马超引退，川兵\n弓弩齐发，反杀。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "围住马超，\n休教走脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 810,
+      "y": 30,
+      "face": [
+        718,
+        165,
+        70,
+        97
+      ],
+      "tail": {
+        "to": [
+          772,
+          174
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "马超回关，\n弓弩齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 120,
+      "y": 890,
+      "face": [
+        58,
+        1034,
+        62,
+        66
+      ],
+      "tail": {
+        "to": [
+          105,
+          1059
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "追杀二十里\n莫教曹操\n喘息！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张辽民船夜渡，\n被吴军截杀败回；\n刘晔献骄兵之计，\n诱吴兵深入山前。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘晔",
+      "text": "可令骄兵\n诱敌，伏兵\n山前夹击。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        761,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "周瑜",
+      "text": "子敬速调\n张绣马队，\n击曹后路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "黄盖",
+      "text": "硝磺火箭\n俱已备齐，\n只待号令！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1379,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

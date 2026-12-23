@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超兵至宿迁，丁奉\n固守不出；姜维献计\n绕洪泽湖袭盱眙，\n进窥扬州。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "陆逊",
+      "text": "马超兵锐，\n固守疲之，\n方可决战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 581,
+      "y": 32,
+      "face": [
+        644,
+        200,
+        84,
+        86
+      ],
+      "tail": {
+        "to": [
+          686,
+          243
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "绕洪泽湖，\n袭取盱眙，\n进窥扬州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "分兵三万，\n伯约领之，\n径取盱眙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 769,
+      "y": 1175,
+      "face": [
+        832,
+        930,
+        68,
+        84
+      ],
+      "tail": {
+        "to": [
+          866,
+          972
+        ]
+      }
+    }
+  ]
+}

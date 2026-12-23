@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日天明，赵云进兵；\n吴阵门开，韩当周泰\n双战严寿黄武，\n五十合汉将渐怯。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "韩当周泰，\n左右出战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 804,
+      "y": 16,
+      "face": [
+        694,
+        220,
+        84,
+        90
+      ],
+      "tail": {
+        "to": [
+          736,
+          265
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "众将齐出，\n随我冲阵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "韩当周泰\n苦战，待我\n出城接应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

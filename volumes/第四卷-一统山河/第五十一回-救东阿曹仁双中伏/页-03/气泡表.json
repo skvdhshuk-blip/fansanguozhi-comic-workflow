@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李严马超急报孔明；\n孔明令弃营分列，\n任魏兵出入，暗遣\n诸葛瞻埋设火炮。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "速弃大营，\n左右分列，\n任其出入！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "地雷火炮\n沿路埋设，\n硫磺引火\n遍地布置！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 230,
+      "y": 850,
+      "face": [
+        83,
+        952,
+        40,
+        60
+      ],
+      "tail": {
+        "to": [
+          105,
+          975
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "曹兵冲杀，\n不许抵拦；\n中间道路，\n不许擅入！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

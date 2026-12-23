@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超破甘宁于泗阳，\n穷追陆逊至高邮；\n姜维张苞左右杀出，\n凌统开城救走陆逊。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "甘宁",
+      "text": "马超休走，\n甘宁在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 896,
+      "y": 32,
+      "face": [
+        806,
+        198,
+        74,
+        86
+      ],
+      "tail": {
+        "to": [
+          843,
+          241
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "全军直冲，\n休教走了\n甘宁！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 292,
+      "y": 24,
+      "face": [
+        188,
+        188,
+        68,
+        90
+      ],
+      "tail": {
+        "to": [
+          222,
+          233
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "陆逊休走，\n姜维在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 380,
+      "y": 855,
+      "face": [
+        244,
+        938,
+        66,
+        84
+      ],
+      "tail": {
+        "to": [
+          277,
+          980
+        ]
+      }
+    }
+  ]
+}

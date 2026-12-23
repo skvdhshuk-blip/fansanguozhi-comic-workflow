@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐盛领中军出阵，与赵云\n战六十余合；甘宁助战，\n赵云一枪刺中徐盛右臂，\n甘宁飞马接住。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "六十余合，\n赵云果然\n名不虚传！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        825,
+        226,
+        75,
+        99
+      ],
+      "tail": {
+        "to": [
+          859,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "徐盛看枪！\n中你右臂！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 780,
+      "face": [
+        152,
+        929,
+        84,
+        79
+      ],
+      "tail": {
+        "to": [
+          195,
+          968
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "兴霸在此，\n赵云休狂！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 1120,
+      "face": [
+        820,
+        948,
+        68,
+        66
+      ],
+      "tail": {
+        "to": [
+          854,
+          981
+        ]
+      }
+    }
+  ]
+}

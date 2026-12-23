@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿退守延津，分兵拒敌\n曹仁当赵云，自当孔明；\n于禁来归守延津。原武阵前\n张飞一矛挑死张雄。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "曹仁迎击\n赵云；某自\n迎击孔明！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "张雄看矛！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 162,
+      "y": 795,
+      "face": [
+        128,
+        950,
+        72,
+        72
+      ],
+      "tail": {
+        "to": [
+          164,
+          986
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "拦腰一刀，\n送你上路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 661,
+      "y": 864,
+      "face": [
+        840,
+        978,
+        66,
+        72
+      ],
+      "tail": {
+        "to": [
+          873,
+          1014
+        ]
+      }
+    }
+  ]
+}

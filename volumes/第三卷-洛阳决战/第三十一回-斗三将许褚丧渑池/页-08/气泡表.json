@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马昭斩使，与徐晃\n弃函谷而走，塞谷口\n以阻追兵；马超截击，\n文鸯马岱夹攻于硖石。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "徐晃休走，\n留下人头！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        888,
+        211,
+        64,
+        86
+      ],
+      "tail": {
+        "to": [
+          920,
+          255
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "绕道硖石，\n截其归路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 148,
+      "y": 789,
+      "face": [
+        150,
+        968,
+        43,
+        39
+      ],
+      "tail": {
+        "to": [
+          172,
+          988
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "灵宝空城，\n速扑余火！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 770,
+      "y": 1167,
+      "face": [
+        760,
+        989,
+        89,
+        74
+      ],
+      "tail": {
+        "to": [
+          805,
+          1027
+        ]
+      }
+    }
+  ]
+}

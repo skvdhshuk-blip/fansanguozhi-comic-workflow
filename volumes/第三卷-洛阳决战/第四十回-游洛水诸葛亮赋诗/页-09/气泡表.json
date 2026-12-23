@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹真愿让合肥，请吴\n夹攻赵云；孙权从黄\n盖之言，传檄取合肥，\n遣徐盛出攻新蔡。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张昭",
+      "text": "昔赵受上党\n而邯郸被围\n今事恐类此",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "公覆之言\n是也！合肥\n不可不取！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 308,
+      "y": 20,
+      "face": [
+        145,
+        201,
+        63,
+        97
+      ],
+      "tail": {
+        "to": [
+          177,
+          250
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "领命！直取\n新蔡，生擒\n赵云！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

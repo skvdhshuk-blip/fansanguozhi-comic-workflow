@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞入柳城塞，魏延参\n谒，详报曹彰动静；马\n谡献策：固守待敌，匿\n精兵山谷，命将袭其王庭。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "魏延",
+      "text": "曹彰招纳\n鲜卑匈奴，\n游牧塞外。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        761,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "马谡",
+      "text": "彼众游牧，\n越塞深入，\n必成擒矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 416,
+      "y": 549,
+      "face": [
+        318,
+        630,
+        80,
+        88
+      ],
+      "tail": {
+        "to": [
+          358,
+          696
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "文长守塞，\n子均奇袭！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1414,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

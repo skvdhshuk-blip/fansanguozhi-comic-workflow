@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙全军覆没，陆逊\n甘宁上表请罪；孙权\n览表流涕，手书慰勉，\n厚恤诸将家属。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙权",
+      "text": "文响既亡，\n子明复殒，\n悠悠长江，\n吾其已乎？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        815,
+        310,
+        88,
+        102
+      ],
+      "tail": {
+        "to": [
+          859,
+          361
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "历城既弃，\n退扼濠泗，\n保守淮南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "陆逊",
+      "text": "失地丧师，\n臣等愿效死\n以报吴王！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹洪中计，追出三十余里；\n马超令文鸯诈作曹兵，\n乘暮直抵郏鄏城下，\n一鼓夺门而入。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹洪",
+      "text": "彼军回救，\n虽诈何惧，\n追！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "文鸯先行，\n赚开城门！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "城门已破，\n随我杀入！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 884,
+      "y": 1004,
+      "face": [
+        785,
+        1090,
+        70,
+        72
+      ],
+      "tail": {
+        "to": [
+          818,
+          1150
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "少帝追封马腾为武威王，\n马休、马铁、程银、杨秋\n及董承、伏完、穆顺皆\n受追赠；马岱奉命祭告。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马岱",
+      "text": "先父有灵，\n今追封\n武威王！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 850,
+      "y": 250,
+      "face": [
+        696,
+        408,
+        53,
+        42
+      ],
+      "tail": {
+        "to": [
+          722,
+          429
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "景升推让\n荆州，当封\n刘琦！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 210,
+      "y": 784,
+      "face": [
+        110,
+        928,
+        64,
+        72
+      ],
+      "tail": {
+        "to": [
+          142,
+          964
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "元直之言\n甚是，当先\n封刘琦！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 1155,
+      "face": [
+        600,
+        888,
+        80,
+        112
+      ],
+      "tail": {
+        "to": [
+          640,
+          944
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "向宠奉令率荆州水师\n三万顺流而下，与赵云\n会于九江；南岸黄盖\n死守，北岸汉营整严。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "雄师坐镇，\n江汉安流，\n某可一意\n北行矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 601,
+      "y": 84,
+      "face": [
+        647,
+        386,
+        49,
+        54
+      ],
+      "tail": {
+        "to": [
+          672,
+          413
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "宠不过奉行\n威令，何敢\n言功！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        141,
+        375,
+        40,
+        65
+      ],
+      "tail": {
+        "to": [
+          161,
+          408
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "水师掩护，\n陆军渡江，\n直取九江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 372,
+      "y": 917,
+      "face": [
+        631,
+        1014,
+        42,
+        67
+      ],
+      "tail": {
+        "to": [
+          652,
+          1048
+        ]
+      }
+    }
+  ]
+}

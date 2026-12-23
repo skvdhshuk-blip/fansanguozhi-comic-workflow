@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "华歆破口大骂；\n马超马岱揎袖持刀，\n割肉炙火，剖心沥血，\n以祭马腾与西门诸冢。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "华歆",
+      "text": "汝父违抗\n朝命，本该\n斩首！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        851,
+        136,
+        62,
+        111
+      ],
+      "tail": {
+        "to": [
+          879,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "你害我父，\n今日血债\n血偿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 250,
+      "y": 772,
+      "face": [
+        152,
+        902,
+        72,
+        87
+      ],
+      "tail": {
+        "to": [
+          187,
+          946
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "仇人已炙，\n父亲安息！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1040,
+      "face": [
+        805,
+        904,
+        65,
+        84
+      ],
+      "tail": {
+        "to": [
+          837,
+          947
+        ]
+      }
+    }
+  ]
+}

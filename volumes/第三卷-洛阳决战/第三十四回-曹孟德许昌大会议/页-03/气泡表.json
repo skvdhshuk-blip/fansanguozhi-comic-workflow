@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操授许仪、典满\n各万人赴偃师，贾诩\n持节监护；复起于禁\n越桐柏窥襄阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "许仪典满，\n各领兵万人\n赴偃师！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "于禁",
+      "text": "末将即日\n整军息县，\n直窥襄阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 258,
+      "y": 813,
+      "face": [
+        155,
+        940,
+        62,
+        61
+      ],
+      "tail": {
+        "to": [
+          187,
+          970
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "重兵护粮，\n绕道速运\n新安！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 821,
+      "y": 1168,
+      "face": [
+        723,
+        958,
+        75,
+        86
+      ],
+      "tail": {
+        "to": [
+          762,
+          1000
+        ]
+      }
+    }
+  ]
+}

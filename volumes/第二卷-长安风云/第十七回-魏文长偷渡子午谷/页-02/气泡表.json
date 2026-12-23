@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延领三千兵，\n攀岩度险出\n子午谷；一鼓取\n鄠县，乘夜奔长安。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "魏延",
+      "text": "过了此谷，\n长安便在\n眼前！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "川兵",
+      "text": "斜谷张将军\n大败，特来\n求救！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 84,
+      "y": 1008,
+      "face": [
+        179,
+        1200,
+        48,
+        61
+      ],
+      "tail": {
+        "to": [
+          204,
+          1230
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "夺了长安，\n休扰百姓！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

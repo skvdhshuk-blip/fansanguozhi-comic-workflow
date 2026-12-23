@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐盛闻皂角市失守，\n连夜拔营退往蔡甸；\n赵云夫妻与关平周仓合追，\n一枪挑陈武下马。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "全军速退，\n蔡甸会合！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        705,
+        325,
+        68,
+        74
+      ],
+      "tail": {
+        "to": [
+          740,
+          360
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "后路已失，\n两面受敌，\n全师必覆！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "陈武落马！\n快退蔡甸！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 580,
+      "y": 1040,
+      "face": [
+        607,
+        918,
+        80,
+        89
+      ],
+      "tail": {
+        "to": [
+          648,
+          961
+        ]
+      }
+    }
+  ]
+}

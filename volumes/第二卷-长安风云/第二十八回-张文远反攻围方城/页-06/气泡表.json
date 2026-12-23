@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长兵至，张辽列阵相迎；\n两军阵前叙旧，十载相知，\n各为其主，战六十余合，\n约明日再战。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "关羽",
+      "text": "文远！十载\n相知，何忍\n兵戎相见！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "各为其主，\n先公谊而\n后私情。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 33,
+      "y": 192,
+      "face": [
+        120,
+        425,
+        56,
+        88
+      ],
+      "tail": {
+        "to": [
+          148,
+          469
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "君侯，明日\n再战如何？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 811,
+      "y": 776,
+      "face": [
+        680,
+        850,
+        62,
+        82
+      ],
+      "tail": {
+        "to": [
+          711,
+          891
+        ]
+      }
+    }
+  ]
+}

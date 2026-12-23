@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞取空禹县而回；\n庞统料辽必冒死出战，\n预令诸军提防；辽果冲阵，\n张飞入叶县，马超合围。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张辽",
+      "text": "全军随我，\n直冲汉营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "文远必出\n死战，诸军\n小心提防！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 326,
+      "y": 14,
+      "face": [
+        90,
+        202,
+        106,
+        112
+      ],
+      "tail": {
+        "to": [
+          143,
+          258
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "张辽被围，\n休教走脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

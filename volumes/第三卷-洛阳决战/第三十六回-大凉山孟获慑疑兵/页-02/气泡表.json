@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕凯在越隽七年，\n屯田练兵，得兵三万、\n骑五千、粟支十年；\n先遣精兵二万守大凉山。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕凯",
+      "text": "凭山筑垒，\n万弩毒矢，\n静候蛮兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        915,
+        295,
+        47,
+        57
+      ],
+      "tail": {
+        "to": [
+          939,
+          324
+        ]
+      }
+    },
+    {
+      "speaker": "王伉",
+      "text": "七年屯田，\n兵精粮足，\n可守四郡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 29,
+      "y": 547,
+      "face": [
+        168,
+        285,
+        63,
+        105
+      ],
+      "tail": {
+        "to": [
+          200,
+          337
+        ]
+      }
+    },
+    {
+      "speaker": "信使",
+      "text": "飞骑已赴\n成都报信！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        948,
+        1098,
+        54,
+        64
+      ],
+      "tail": {
+        "to": [
+          975,
+          1130
+        ]
+      }
+    }
+  ]
+}

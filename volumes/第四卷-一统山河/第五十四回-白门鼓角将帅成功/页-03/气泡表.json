@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "东吴文武七十余人齐集\n议策：张昭劝开城纳\n款，周泰主背城死战，\n陆逊请弃城建业浮海。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张昭",
+      "text": "汉兵压境，\n不如开城\n纳款！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "周泰",
+      "text": "背城借一，\n不胜与国\n偕亡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 30,
+      "y": 786,
+      "face": [
+        253,
+        896,
+        69,
+        77
+      ],
+      "tail": {
+        "to": [
+          287,
+          934
+        ]
+      }
+    },
+    {
+      "speaker": "陆逊",
+      "text": "顺天者存，\n不如浮海\n入南粤！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 1040,
+      "face": [
+        812,
+        881,
+        84,
+        112
+      ],
+      "tail": {
+        "to": [
+          854,
+          937
+        ]
+      }
+    }
+  ]
+}

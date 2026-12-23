@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄忠搦战新安，与张郃\n大战三日；黄忠一刀砍落\n其盔，挥兵直入，曹兵\n败退，司马懿出城接应。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张郃",
+      "text": "黄忠老儿，\n今日受死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 13,
+      "face": [
+        821,
+        163,
+        43,
+        72
+      ],
+      "tail": {
+        "to": [
+          844,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "张郃休走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 180,
+      "y": 915,
+      "face": [
+        267,
+        769,
+        55,
+        74
+      ],
+      "tail": {
+        "to": [
+          296,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "乘胜追击，\n直叩新安！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 380,
+      "y": 1408,
+      "face": [
+        313,
+        1203,
+        41,
+        72
+      ],
+      "tail": {
+        "to": [
+          334,
+          1239
+        ]
+      }
+    }
+  ]
+}

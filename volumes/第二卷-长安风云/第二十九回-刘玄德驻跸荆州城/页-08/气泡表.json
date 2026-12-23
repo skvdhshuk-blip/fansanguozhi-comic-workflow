@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马云騄挥西凉兵攻徐盛营，\n向宠闻金鼓自后杀来；前后\n夹攻，江东兵大溃，徐盛\n死战得脱，折二千余人。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "马云騄！\n休得猖狂！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "金鼓震天，\n救兵到了，\n随我杀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 40,
+      "y": 890,
+      "face": [
+        164,
+        1035,
+        68,
+        95
+      ],
+      "tail": {
+        "to": [
+          214,
+          1069
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "前后夹攻，\n速退沔阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

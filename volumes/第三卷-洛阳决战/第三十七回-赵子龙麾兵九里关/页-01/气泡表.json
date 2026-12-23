@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄夫人越隽擒孟获，\n荆襄连得三路捷报；\n玄德大喜，令董厥\n作书布告前敌。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "三路皆捷，\n吾无忧矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 792,
+      "y": 40,
+      "face": [
+        665,
+        165,
+        92,
+        127
+      ],
+      "tail": {
+        "to": [
+          711,
+          230
+        ]
+      }
+    },
+    {
+      "speaker": "董厥",
+      "text": "捷音传布，\n士气百倍！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "众将",
+      "text": "愿效死力，\n剪此余孽！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

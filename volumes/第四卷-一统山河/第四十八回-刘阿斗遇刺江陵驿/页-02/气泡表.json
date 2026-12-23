@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛瞻奉命回成都，\n拜见母亲妻子，入府\n呈上令旨；世子以益\n州牧印绶亲授法正。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘禅",
+      "text": "前敌情形，\n细细说来！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 769,
+      "y": 48,
+      "face": [
+        636,
+        210,
+        70,
+        94
+      ],
+      "tail": {
+        "to": [
+          671,
+          257
+        ]
+      }
+    },
+    {
+      "speaker": "法正",
+      "text": "敢竭股肱，\n以报世子！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 6,
+      "y": 777,
+      "face": [
+        148,
+        958,
+        76,
+        92
+      ],
+      "tail": {
+        "to": [
+          186,
+          1004
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "启程东下，\n护送宫眷！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 787,
+      "y": 879,
+      "face": [
+        702,
+        966,
+        44,
+        52
+      ],
+      "tail": {
+        "to": [
+          724,
+          992
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德至南阳，刘琰出迎；\n分兵助关张，输粮械于\n四路，遣子刘理犒劳孔明；\n依马谡议免灾地租赋三年。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "拜谢王恩！\n将士用命，\n收复中原！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马谡",
+      "text": "荆益粮械，\n分道补充\n四路大军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 146,
+      "y": 795,
+      "face": [
+        107,
+        1044,
+        60,
+        77
+      ],
+      "tail": {
+        "to": [
+          138,
+          1083
+        ]
+      }
+    },
+    {
+      "speaker": "老农",
+      "text": "三年免租，\n百姓感戴！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 836,
+      "y": 1411,
+      "face": [
+        631,
+        1228,
+        97,
+        132
+      ],
+      "tail": {
+        "to": [
+          681,
+          1294
+        ]
+      }
+    }
+  ]
+}

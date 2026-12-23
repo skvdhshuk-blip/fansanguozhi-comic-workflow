@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明回书赞马超，遣\n文鸯张翼来助；定七队\n游击之策，分扰洛阳、\n禹县、颖密，疲曹兵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "避坚攻瑕，\n动合古法；\n分兵扰敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 336,
+      "y": 14,
+      "face": [
+        603,
+        154,
+        114,
+        104
+      ],
+      "tail": {
+        "to": [
+          660,
+          207
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "分兵七队，\n虚扰曹兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 699,
+      "face": [
+        148,
+        873,
+        60,
+        79
+      ],
+      "tail": {
+        "to": [
+          177,
+          913
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "虚张声势，\n疲彼奔命！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 758,
+      "y": 943,
+      "face": [
+        794,
+        1198,
+        34,
+        34
+      ],
+      "tail": {
+        "to": [
+          810,
+          1215
+        ]
+      }
+    }
+  ]
+}

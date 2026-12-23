@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "半月后，孙夫人\n托言甘露寺散心，\n倚栏望江，\n举身投江。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙夫人",
+      "text": "此水来自\n西川，去而\n不返，恰似\n我命！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        761,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "侍女",
+      "text": "夫人——！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "侍女",
+      "text": "江水汹涌，\n捞不着了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1414,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

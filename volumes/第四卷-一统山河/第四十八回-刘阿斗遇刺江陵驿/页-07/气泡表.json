@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德得报流涕，令庞\n士元代书：可葬景升\n墓畔；见王孙刘谌缟\n素跪拜，抱之痛哭。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "此子英年，\n弃我先逝！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "刺客难防，\n非卿之罪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "王妃",
+      "text": "世子入土，\n惟愿安息。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 501,
+      "y": 1001,
+      "face": [
+        716,
+        1020,
+        40,
+        52
+      ],
+      "tail": {
+        "to": [
+          736,
+          1046
+        ]
+      }
+    }
+  ]
+}

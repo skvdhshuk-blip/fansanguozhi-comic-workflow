@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿飞书濮阳求救；\n曹彰李典以山东让吴，陆逊\n劝吕蒙受之；吕蒙渡河接守\n濮阳，曹彰北蹂马超后路。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "陆逊",
+      "text": "战于境外，\n不可战于\n境内！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 617,
+      "y": 31,
+      "face": [
+        842,
+        278,
+        73,
+        66
+      ],
+      "tail": {
+        "to": [
+          879,
+          311
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "山东让吴，\n令其受敌；\n某自北蹑\n马超之后！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 144,
+      "y": 163,
+      "face": [
+        80,
+        402,
+        94,
+        134
+      ],
+      "tail": {
+        "to": [
+          127,
+          469
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "山东之事，\n蒙自任之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

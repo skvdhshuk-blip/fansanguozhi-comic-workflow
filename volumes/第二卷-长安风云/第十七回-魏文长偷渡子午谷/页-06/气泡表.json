@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "钟会据散关挑战，\n马超三日不出；\n王平献计，夜袭\n魏营背后。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "钟会",
+      "text": "马超必从\n小路袭营，\n正好擒他！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "钟会中计，\n营寨已破！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        121,
+        831,
+        39,
+        46
+      ],
+      "tail": {
+        "to": [
+          141,
+          854
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "夺了散关，\n迎接王平！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 890,
+      "y": 1006,
+      "face": [
+        787,
+        930,
+        63,
+        59
+      ],
+      "tail": {
+        "to": [
+          819,
+          960
+        ]
+      }
+    }
+  ]
+}

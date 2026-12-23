@@ -1,0 +1,821 @@
+{
+  "no": 15,
+  "folder": "第十五回-吴蜀仇雠阿瞒称帝",
+  "title": "吴蜀仇雠阿瞒称帝",
+  "summary": "吴蜀对峙，曹操闻讯大笑，筑受禅台逼禅称帝，大封群臣；华歆弑山阳公，孙权称臣；曹植弃位出亡，留书直谏，曹操览之长叹。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "许昌 · 荆扬自斗",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌魏宫大殿 · 许昌南郊受禅台工地",
+      "setting_en": "Cao Cao's great council hall in Xuchang in winter, then the vast construction site of the Shouchan Terrace south of the city: warm lamplight against cold daylight, bare earth, timber scaffolds, drifting dust, pale low sun, grand and plotting mood.",
+      "leave": "pale wall at the top-left and upper-right of panel 1, pale ground at the lower-left of panel 2, and pale dust at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, medium-wide establishing shot inside the great council hall of the Wei palace in Xuchang: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits behind a long low table spread with a map and scrolls, throwing his head back and clapping his palms together in a hearty laugh, his sharp face full of cold delight; at the left, Liu Ye, a clever Wei court advisor in his thirties with a refined narrow face, quick eyes and a neat mustache, wearing a dark plum official's robe and a black cap stands with folded sleeves reporting with a small satisfied smile; between them a kneeling scout in dark armor with dust on his shoulders presents a dispatch tube; red pillars, bronze lamps and hanging curtains frame the hall, cold winter daylight from a high lattice window; the upper-left corner is an open pale wall away from the faces, and the upper-right corner is an open pale wall away from the lord's face. Triumphant, scheming mood."
+        },
+        {
+          "pos": "bottom left, medium action shot",
+          "desc": "Bottom-left panel, medium shot at the construction site south of Xuchang: at the left-center, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre stands on a low mound of yellow earth, one arm flung out toward the rising terrace, his broad dark face flushed and his mouth open in a shout; behind him at the right, rows of laborers in ragged padded clothes haul baskets of earth on shoulder poles and drag heavy timber logs, overseers with whips walking between them; wooden scaffolds, ramps and half-built earthen steps rise in the background, clouds of dust drift across the pale low winter sun; the lower-left corner is an open pale ground away from the general's face. Urgent, driven labor."
+        },
+        {
+          "pos": "bottom right, wide construction shot",
+          "desc": "Bottom-right panel, wide shot of the Shouchan Terrace rising south of Xuchang: on a vast churned field the great square stepped earthen altar climbs skyward inside a web of timber scaffolds and ramps, thousands of tiny laborers hauling earth and timber across the site, carts and baskets everywhere; at the right-lower side, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre stands on a mound with his sabre in hand shouting at a line of overseers; rows of Wei sentries with plain solid crimson banners (empty cloth, no writing) ring the site, the grey wall of Xuchang and a pale low sun in the dusty distance; the bottom-right corner is an open pale dusty ground away from the general's face. Grandiose, relentless toil."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "细作报吴蜀交恶，\n曹操抚掌大笑；\n即令曹洪于南郊，\n昼夜筑受禅台。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "荆扬自逗，\n孤无虑矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "昼夜赶工，\n十日成台！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "违一日者，\n军法从事！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "许昌 · 逼诏禅位",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌汉宫 · 受禅台",
+      "setting_en": "The Han imperial hall in Xuchang and the towering Shouchan Terrace south of the city on the day of abdication: cold bright winter light, a half-rolled silk edict, crimson stairs lined with plain banners, serried officials, heavy and treacherous solemnity.",
+      "leave": "pale wall at the top-left and mid-left of panel 1, pale wall at the upper-right of panel 2, and pale sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, tense medium shot",
+          "desc": "Top-left panel, tense medium shot inside the Han imperial hall: at the left-center, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels sits on the throne shrinking back against the cushion, his pale face trembling and his anxious eyes fixed on the scroll before him, one thin hand gripping the armrest; at the right, Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap leans forward with both hands presenting a long rolled silk scroll, his smooth face cold and insistent, a tall black cap on his head; crimson pillars and a hanging curtain line the hall, cold winter light cuts across the floor, an overturned brush lies beside a jade inkstone; the upper-left corner is an open pale wall away from the faces, and the mid-left side is an open pale wall away from the emperor's face. Cold coercion, helpless despair."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up of Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap at the right-center of the frame, holding out a long silk scroll and a fine brush toward the left with a cold insistent smile, his narrow eyes gleaming; behind him crimson pillars, a tall bronze lamp and a hanging curtain, cold daylight from a high lattice window touching his dark purple robe; the upper-right corner is an open pale wall away from his face. Smooth, merciless pressure."
+        },
+        {
+          "pos": "bottom, wide ceremony shot",
+          "desc": "Bottom wide panel, wide shot at the great Shouchan Terrace during the abdication ceremony: at the right-center on the high terrace, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands with both arms raised toward the cold bright sky, his dark crown and black-and-gold robe stern and triumphant; below him the wide crimson stairs and timber platforms are crowded with rows of ministers in dark and crimson robes bowing deeply with raised jade tablets, guards lining the steps with plain solid crimson banners (empty cloth, no writing); at the left-center, the deposed young Han emperor in a plain dark blue court robe, his crown gone, stands with bowed head among the front rank of officials; the lower-right corner is an open pale sky away from the figures. Grandiose, cold triumph."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "华歆索得禅位诏，\n择吉日，曹操登\n受禅台称帝；\n献帝退就臣列。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "天命已移，\n请陛下速书\n禅位诏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "献帝",
+          "style": "round",
+          "text": "朕愿禅位，\n以保宗庙。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "大魏受命，\n改元开国！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "许昌 · 大魏新朝",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌大魏皇宫正殿",
+      "setting_en": "The imperial throne hall of the new Wei dynasty in Xuchang on a cold bright winter day: crimson curtains, a raised throne, rows of officials in dark and crimson robes with jade tablets, cold shafts of light, grand and cold mood of a new reign.",
+      "leave": "pale wall at the top-left and upper-left of panel 1, pale wall at the lower-left of panel 3, and pale floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot",
+          "desc": "Top-left panel, medium-wide shot inside the imperial throne hall of the new Wei dynasty: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits enthroned in an ornate black-and-gold imperial robe and a tall dark crown, both hands resting on the carved armrests, his sharp face set in cold triumph as he looks out over the hall; behind him hang heavy crimson curtains and a tall plain solid crimson banner (empty cloth, no writing), while the backs of rows of bowing officials in dark robes fill the foreground; bronze lamps burn along the steps, cold daylight slants through high windows; the upper-left corner is an open pale wall away from the faces, and the upper-left side above the officials is an open pale wall away from the throne. Cold, absolute authority."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot in the throne hall: the deposed young Han emperor, a thin pale man in his twenties in a plain dark blue court robe with no crown, steps down from the dais and stands with bowed head among the front rank of ministers; beside him two officials in dark crimson robes glance at him sidelong with cool expressions, their jade tablets held upright; behind them rows of silent officials and crimson pillars, cold winter light falling across the polished floor. Quiet humiliation."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot in the throne hall: at the left-center, Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap bows slightly with both hands receiving a sealed crimson scroll and a jade seal box, his smooth face beaming with sleek satisfaction; beside him stands Sima Yi, a sinister strategist-general in his thirties with a pale narrow face, hooded hawk eyes and a thin mustache, wearing a black robe over dark armor and a tall black cap, his pale narrow face composed and his hooded hawk eyes lowered, holding a jade tablet; behind them rows of newly enfeoffed officials in dark robes and armored generals in steel helmets hold seals and tablets, bronze lamps and red pillars receding into the hall; the lower-left corner is an open pale wall away from the faces. Rewarded service."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot in the throne hall: at the right-lower side, Cao Pi, a narrow-faced prince in his thirties with cold calculating eyes, a thin mustache and neatly bound black hair, wearing a dark purple-black princely robe and a tall black crown stands beside a low table holding a crimson scroll and a jade seal box, bowing his head slightly, his narrow face calm and cold with calculating eyes and a thin mustache; behind him red pillars and two bowing officials, a tall bronze lamp casting warm light on his dark purple-black princely robe and tall black crown; the bottom-right corner is an open pale floor away from his face. Composed, calculating ambition."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操封建安为\n山阳公，大封群臣：\n曹丕为太子，\n司马懿为丞相。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "国号大魏，\n大赦天下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "臣等叩谢\n陛下隆恩！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "曹丕",
+          "style": "round",
+          "text": "儿臣领旨，\n永固大魏。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "山阳道 · 斩草除根",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌宫廊 · 山阳道驿馆 · 许昌魏宫",
+      "setting_en": "A shadowed corridor of the Wei palace at dusk, a lonely post station on the Shanyang road at night, then the Wei court hall at lamplit night: cold blues, guttering amber lantern light and a knife flash, grim treachery and cold hypocrisy.",
+      "leave": "pale wall at the top-left and lower-left of panel 1, pale curtain at the upper-right of panel 2, and pale floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, dramatic medium-wide shot at a lonely post station on the Shanyang road at night: at the left-center, a hooded assassin in dark clothes grips a curved blade and steps forward, his face half in shadow, a second hooded figure slipping in behind him; at the right, the deposed young Han emperor in a plain dark blue court robe and his pale young wife in a simple grey dress shrink back against a wooden pillar, one arm thrown up to shield her, a paper lantern knocked to the ground guttering beside their feet; a modest covered carriage waits in the yard beyond the open door, cold moonlight and lamplight fighting across the courtyard; the upper-left corner is an open dark wall away from the faces, and the lower-left corner is an open pale ground away from the assassin's face."
+        },
+        {
+          "pos": "right top, tense medium shot",
+          "desc": "Right-top panel, tense medium shot in a shadowed corridor of the Wei palace at dusk: at the right-center, Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap leans close to two hooded men in dark clothes, one hand pressing a small heavy pouch and a bronze token into theirs, his smooth face cold and his narrow eyes glinting with a thin smile; the two hooded figures bow their heads, knives hidden under their sleeves; crimson pillars and a dark lattice door behind them, cold dusk light spilling across the floor; the upper-right corner is an open dark curtain away from his face. Quiet, deadly order."
+        },
+        {
+          "pos": "right bottom, medium shot",
+          "desc": "Right-bottom panel, medium shot inside the Wei court hall at lamplit night: at the right-lower side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits on the throne with his head slightly bowed, one wide sleeve raised to the corner of his eye in feigned sorrow while his sharp eyes stay cold and dry; before him at the left, a minister in a dark red robe bows low with a memorial scroll held up in both hands, and two rows of officials stand with bowed heads; crimson pillars, bronze lamps and a tall hanging curtain fill the hall; the bottom-right corner is an open pale floor away from the emperor's face. Cold hypocrisy."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "华歆阴遣刺客，\n随山阳公夫妇至山阳，\n乘间双双刺死；\n地方官只奏急病。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "斩草除根，\n莫留后患！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "刺客",
+          "style": "round",
+          "text": "山阳公，\n莫怪我等！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "山阳公薨，\n辍朝三日，\n以礼祭吊。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "建业 · 称臣纳贡",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌魏宫 · 建业吴宫",
+      "setting_en": "The Wei palace hall in Xuchang and the Wu palace hall in Jianye in late winter: tribute chests of pearls and silk, crimson pillars and bronze lamps, cold daylight through lattice windows, guarded calculation and quiet submission.",
+      "leave": "pale wall at the top-left and upper-left of panel 1, pale floor at the lower-left of panel 2, and pale curtain at the top-right and pale floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Top-left panel, medium two-shot inside the Wei palace hall in Xuchang: at the left-center, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, kneels on the floor with both hands raised, presenting a lacquer tray of bright pearls and rolled silk, his head upright at about the middle height of the panel, turned to the right toward Cao Cao with his white-haired clean-shaven face clearly visible in profile; behind him two attendants hold open tribute chests heaped with pearls and brocade; at the right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits on the throne looking down with a faint satisfied smile, one hand resting on the armrest; crimson pillars, bronze lamps and a hanging curtain frame the hall, cold winter light through the lattice windows; the upper-left corner is an open pale wall away from the envoy's face. Careful tribute."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot in the Wei palace hall: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword holds out a sealed edict scroll and a small bronze seal box toward the left; at the left-center, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, kneels lower with both hands raised to receive them, his forehead nearly touching the floor, two Wei officials standing behind the throne with folded sleeves; tribute chests of pearls and silk sit open on the floor between them, bronze lamps glow, cold light from the high windows; the lower-left corner is an open pale floor away from the faces. Guarded submission."
+        },
+        {
+          "pos": "right, tall main panel",
+          "desc": "Right tall panel, one continuous medium-wide shot full height inside the Wu palace hall in Jianye, the hall and pale wall unbroken from the throne down to the pale floor: high in the upper-right, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits on his throne holding the Wei edict scroll loosely in one hand, his square face composed and his bright eyes glinting with hidden calculation; below him in the lower third of the tall panel, his head about three-quarters of the way down the panel at the right, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap kneels facing left, his face fully visible in clear profile, a small bronze seal box and a crimson scroll raised in both hands, reporting eagerly, his white-haired head low with empty pale wall above it; at the left, rows of Wu officials and generals in dark robes and armor stand in two lines, some with red tassels on their helmets and seals in their hands; crimson pillars, bronze lamps and a tall lattice window showing the grey river sky behind. A plain solid crimson banner (empty cloth, no writing) stands beside the throne. The top-right corner is an open pale curtain away from the lord's face, and the bottom-right corner below him is open pale floor. Careful ambition, masked submission."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙权闻操称帝，\n遣张宏入许称臣；\n操令行大司马事，\n江南诸将各加封。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "操既称帝，\n孤且称臣，\n再图后计。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "张宏",
+          "style": "round",
+          "text": "江东称臣，\n岁岁纳贡。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "张宏",
+          "style": "round",
+          "text": "江南诸将，\n各加封爵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "东阿 · 弃位潜逃",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "东阿王府门前 · 许昌魏宫书房",
+      "setting_en": "The gate of the Prince of Dong'e's mansion at cold dawn with thin snow, then the lamplit study of Cao Cao in Xuchang at night: an abandoned silver crown, a long silk letter on a low desk, warm lamp glow against deep slate shadows, startled and sorrowful mood.",
+      "leave": "pale dawn sky at the top-left and top-right of panel 1, pale wall at the lower-left of panel 2, and pale floor at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, wide departure shot",
+          "desc": "Top strip panel, dramatic wide shot at the gate of the Prince of Dong'e's mansion at cold dawn: at the right-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe stands beside a saddled dark horse just outside the open gate, a plain cloth bundle slung over his shoulder, one hand on the reins as he looks back at the mansion with grief and resolve, his white-and-blue robe stirring in the cold wind, loose black hair under his silver crown; inside the courtyard at the left, servants in grey robes run about in alarm across the thin snow; grey tiles and bare winter trees fade into slate-blue dawn light, warm lamplight still glowing in one window; the upper-left corner is an open pale dawn sky away from the roof, and the upper-right corner is an open pale dawn sky above the rider's face. Sorrowful, sudden departure."
+        },
+        {
+          "pos": "middle strip, medium shot",
+          "desc": "Middle strip panel, medium shot inside the Prince of Dong'e's hall at dawn: at the left-center, an old steward in a grey robe lifts an unrolled long silk letter high in both trembling hands, his face pale with shock and his mouth open; behind him at the right, an abandoned silver crown rests on an empty high seat before a painted screen, a tea cup overturned on the rush mat below, while two young maids stand frozen in the doorway; cold dawn light slants through the open door across the empty floor; the lower-left corner is an open pale wall away from the steward's face. Sudden panic."
+        },
+        {
+          "pos": "bottom strip, tense medium shot",
+          "desc": "Bottom strip panel, tense medium shot in the lamplit study of the Wei palace at night: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits behind a low desk holding a long silk letter open between his hands, his piercing eyes wide and his thick brows drawn tight in shock; a bronze lamp on the desk throws warm amber light across his sharp face, a jade inkstone and a sheathed sword beside the letter, rich scroll shelves and a tall bronze burner fading into deep slate-blue shadow; the bottom-left corner is an open dark floor away from his face. Startled anger."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "东阿王曹植\n弃位潜逃，无人知\n所向；府中从人\n呈上遗书一缄。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "臣本书生，\n深惧祸患，\n就此去矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "老仆",
+          "style": "round",
+          "text": "王爷留书，\n连夜走了！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "植儿走了？\n快取书来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "许昌 · 灯下览书",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌魏宫书房 · 深夜 · 东去官道",
+      "setting_en": "Cao Cao's lamplit study in Xuchang at deep night, intercut with a cold moonlit road where Cao Zhi journeys alone: dark shelves of scrolls, warm amber lamp glow, deep slate-blue shadows, a long silk letter spread on the desk, bitter and ominous mood.",
+      "leave": "pale wall at the top-left of panel 1, pale wall at the top-right of panel 2, pale mist at the lower-left of panel 3, and pale wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel, medium shot in the lamplit study at deep night: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits behind a low desk unrolling a long silk letter across the desk with both hands, his jaw tight and his narrow eyes fixed on the pale silk; a bronze lamp, a jade inkstone and a sheathed sword sit beside the letter, dark shelves of scrolls and a tall bronze burner fading into deep slate-blue shadow; the upper-left corner is an open pale wall away from his face. Tense, foreboding quiet."
+        },
+        {
+          "pos": "top right, intense close-up",
+          "desc": "Top-right panel, intense close-up of Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword at the right-center of the frame, his narrow eyes narrowing as they move across the letter, his thick brows drawing together and his jaw set hard, the warm lamp light cutting sharply across his cheek and beard; behind him dark scroll shelves dissolve into deep shadow, a faint cold draft stirs a hanging tassel; the upper-right corner is an open dark wall away from his face. Cold, rising suspicion."
+        },
+        {
+          "pos": "bottom left, medium-wide shot",
+          "desc": "Bottom-left panel, medium-wide shot on a cold moonlit road at night: at the left-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe stands beside his dark horse on a low ridge, one hand on the reins, turning his pale sensitive face back toward the distant scattered lights of a great city on the horizon, his loose black hair and white-and-blue princely robe blown by the night wind, his silver crown dim under a cold white moon; bare winter trees and frost-covered reeds line the winding road, thin mist lying in the hollows; the lower-left corner is an open pale mist area away from his face. Lonely, resolute exile."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot in the study at deep night: at the right-lower side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword has risen to his feet behind the desk, one hand braced flat on the scattered scrolls and the other gripping the long silk letter, his sharp face dark with anger and unease; the bronze lamp flame gutters beside him, casting a long wavering shadow of his tall crown across the wall, dark scroll shelves and a hanging cloak behind; the bottom-right corner is an open pale floor away from his face. Grim, unsettled anger."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操灯下启视遗书，\n读至孙权反复、\n孙刘交恶一段，\n不禁眉头紧锁。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "主者以为\n孙刘交恶，\n为我之利？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "孙权反复，\n朝可附曹，\n暮亦可附\n荆益！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "何其昧于\n百世之计！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "许昌 · 书陈蜀患",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌魏宫书房 · 东去山道",
+      "setting_en": "Cao Cao's lamplit study in Xuchang at deep night and a cold dawn mountain road east of the city: a long silk letter and a spread map, guttering lamp, lone rider in white-and-blue robes, deep slate shadows, mounting alarm.",
+      "leave": "pale wall at the top-left and mid-left of panel 1, pale dawn sky at the upper-right of panel 2, and pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Top-left panel, medium two-shot in the lamplit study at deep night: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands behind the low desk with the long silk letter in one hand, the other hand pressed flat on a large map spread across the table, his sharp face tense as his finger rests on the western hills of the map; the bronze lamp, a jade inkstone and the sheathed sword lie beside the map, dark scroll shelves behind; the upper-left corner is an open pale wall away from his face, and the mid-left side is an open pale wall away from the desk. Growing alarm."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot on a cold mountain road at grey dawn: at the right-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe has paused beside his horse on a high pass, one hand on the saddle, looking back toward the north with melancholy resolve, his white-and-blue robe and loose black hair stirred by the wind, his silver crown pale in the early light; behind him steep dark ridges fade into layers of cold dawn mist, bare pines leaning over the narrow road; the upper-right corner is an open pale dawn sky away from his face. Solitary, steadfast exile."
+        },
+        {
+          "pos": "bottom, wide shot",
+          "desc": "Bottom wide panel, wide shot inside the study at deep night: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands before a large map of the western provinces spread on a tall wooden frame, the long silk letter crushed in one hand and the other hand pressed against the map, his tall dark crown casting a huge wavering shadow on the wall; the bronze lamp on the desk behind him throws warm amber light across the map and his black-and-gold robe; a sheathed sword and scattered scrolls in the foreground, cold blue night beyond the lattice window; the lower-right corner is an open pale wall away from his face. Mounting dread."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "书中又言：刘备\n据西川、谋南郑，\n马超响应；关张\n窥伺，关中危矣。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "刘备枭雄，\n据西川，谋\n南郑！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "有诸葛亮\n之谋，赵云\n黄忠之勇！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "南郑若失，\n关中三面\n受敌！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "许昌 · 书末长叹",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌魏宫书房 · 深夜 · 东去江岸",
+      "setting_en": "Cao Cao's lamplit study in Xuchang at deep night and a cold misty eastbound road at dawn: a long silk letter slipping from a hand, guttering oil lamp, lone rider in white-and-blue robes, deep slate shadows, heavy-hearted mood.",
+      "leave": "pale wall at the top-left of panel 1, pale dawn sky at the top-right of panel 2, pale mist at the lower-left of panel 3, and pale floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel, medium shot in the lamplit study at deep night: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands beside the low desk holding the long silk letter loosely in one hand, his sharp face heavy with doubt and gloom, his narrow eyes staring past the paper at the dark lattice window; a bronze lamp burns low beside the sheathed sword and the jade inkstone, the tall shadow of his crown stretching across the wall of scroll shelves; the upper-left corner is an open pale wall away from his face. Heavy, brooding silence."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up of Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe at the right-center of the frame, standing beside his horse on a misty road at dawn, his pale sensitive face calm and resolute, loose black hair and the collar of his white-and-blue robe lifted by the river wind; behind him cold grey reeds, a broad misty river and a faint distant ferry fade into the pale dawn; the upper-right corner is an open pale dawn sky away from his face. Calm, fearless resolve."
+        },
+        {
+          "pos": "bottom left, wide shot",
+          "desc": "Bottom-left panel, wide shot on a misty river road at dawn: at the left-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe rides his dark horse away along the reeds toward the pale eastern horizon, his white-and-blue robe and loose black hair streaming behind him in the river wind, his silver crown catching the cold light; the broad grey river lies at the right, a small wooden ferry moored among tall reeds, distant low hills fading into dawn mist; the lower-left corner is an open pale mist area away from the rider's face. Desolate, unbroken resolve."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot in the dim study at deep night: at the right-lower side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword lets the long silk letter slip from his fingers onto the low desk and turns half away, one hand pressed to his brow, his sharp face heavy with a long sigh of grief and regret; the oil lamp gutters beside the parchment, casting his tall crown's shadow wavering across the wall; dark scroll shelves, a hanging cloak and a lattice window showing a cold black winter night; the bottom-right corner is an open pale floor away from his face. Lonely, heavy-hearted mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "遗书末言：吴不能\n制荆襄，我独承\n关陇汉中之祸；\n操览书，长叹回宫。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "华歆可弑\n故主，安知\n不施于我？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "必欲求索，\n惟蹈东海\n而死耳！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "植儿，你竟\n舍朕而去！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    }
+  ]
+}

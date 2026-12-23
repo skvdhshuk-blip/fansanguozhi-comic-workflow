@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "陆逊赴援濮阳，留\n孙韶守合肥；廖化\n放火诱敌，孙韶怒\n而出城，赵云夺城。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙韶",
+      "text": "骂阵匹夫，\n吃我一枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 883,
+      "y": 48,
+      "face": [
+        897,
+        301,
+        68,
+        70
+      ],
+      "tail": {
+        "to": [
+          931,
+          336
+        ]
+      }
+    },
+    {
+      "speaker": "廖化",
+      "text": "孙韶小子，\n可敢再追？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 110,
+      "y": 904,
+      "face": [
+        101,
+        1152,
+        66,
+        62
+      ],
+      "tail": {
+        "to": [
+          134,
+          1183
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "孙韶休走！\n合肥已入\n我手！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

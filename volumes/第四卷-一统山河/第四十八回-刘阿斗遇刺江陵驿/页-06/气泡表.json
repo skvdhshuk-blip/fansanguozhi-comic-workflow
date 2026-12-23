@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "三刺客直言为徐盛门\n客，只求为故主报仇，\n并无党羽；王妃叹其\n节义，命斩之足矣。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刺客",
+      "text": "为报故主，\n死又何惧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 905,
+      "y": 13,
+      "face": [
+        776,
+        125,
+        76,
+        82
+      ],
+      "tail": {
+        "to": [
+          814,
+          166
+        ]
+      }
+    },
+    {
+      "speaker": "王妃",
+      "text": "节义之士，\n杀之已足！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 318,
+      "y": 775,
+      "face": [
+        103,
+        870,
+        67,
+        84
+      ],
+      "tail": {
+        "to": [
+          136,
+          912
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "依礼葬之，\n勿加号令！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 905,
+      "y": 889,
+      "face": [
+        923,
+        1053,
+        25,
+        30
+      ],
+      "tail": {
+        "to": [
+          936,
+          1068
+        ]
+      }
+    }
+  ]
+}

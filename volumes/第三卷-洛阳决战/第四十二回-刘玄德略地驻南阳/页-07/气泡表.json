@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云入临颖，见街衢泥\n潦，急令决堰、赈济灾民；\n重赏黄武，尽发曹兵余粮，\n进屯许昌，与李典对垒。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "开仓赈济，\n好生救护\n灾民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 318,
+      "y": 286,
+      "face": [
+        211,
+        480,
+        104,
+        115
+      ],
+      "tail": {
+        "to": [
+          264,
+          537
+        ]
+      }
+    },
+    {
+      "speaker": "百姓",
+      "text": "赵将军活\n我百姓也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 318,
+      "y": 894,
+      "face": [
+        405,
+        645,
+        84,
+        105
+      ],
+      "tail": {
+        "to": [
+          447,
+          699
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "进屯许昌\n直逼李典！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 758,
+      "y": 1075,
+      "face": [
+        606,
+        958,
+        87,
+        107
+      ],
+      "tail": {
+        "to": [
+          650,
+          1011
+        ]
+      }
+    }
+  ]
+}

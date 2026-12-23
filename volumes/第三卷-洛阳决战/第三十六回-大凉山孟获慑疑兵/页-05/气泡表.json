@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "法正述黄夫人少时\n制木牛流马之奇；\n蛮人信鬼，黄夫人\n深通奇门遁甲。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "同为国事，\n岂敢惮劳，\n妾今夜便行",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        922,
+        192,
+        60,
+        77
+      ],
+      "tail": {
+        "to": [
+          952,
+          231
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "请世子修书\n与吕凯固守\n勿战待妾至",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 338,
+      "y": 790,
+      "face": [
+        150,
+        890,
+        68,
+        91
+      ],
+      "tail": {
+        "to": [
+          184,
+          936
+        ]
+      }
+    },
+    {
+      "speaker": "锦城公主",
+      "text": "婆婆竟遣\n纸鸢传书，\n真神人也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 791,
+      "y": 1320,
+      "face": [
+        890,
+        1068,
+        79,
+        95
+      ],
+      "tail": {
+        "to": [
+          930,
+          1115
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "汉营鼓角齐鸣，张飞、\n黄忠两路卷地而来；\n吕蒙取酒对蒋钦、\n孙峻，慨然自誓必死。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "二位将军，\n知今日为蒙\n之死日乎？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 420,
+      "face": [
+        100,
+        280,
+        64,
+        72
+      ],
+      "tail": {
+        "to": [
+          132,
+          316
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "蒙自督兵，\n十战九败；\n今日唯以死\n报吴王！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1100,
+      "face": [
+        132,
+        948,
+        76,
+        80
+      ],
+      "tail": {
+        "to": [
+          170,
+          988
+        ]
+      }
+    },
+    {
+      "speaker": "蒋钦",
+      "text": "同为吴臣！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 824,
+      "y": 1423,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

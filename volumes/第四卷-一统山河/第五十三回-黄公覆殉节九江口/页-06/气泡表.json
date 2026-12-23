@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "元直攻小岘，程普据\n险相持月余；马超\n收江北，元直令其\n由六合入乌江抄后。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "程普",
+      "text": "三方皆敌，\n后路全虚，\n若不速退，\n更无归路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 514,
+      "y": 18,
+      "face": [
+        698,
+        225,
+        68,
+        77
+      ],
+      "tail": {
+        "to": [
+          732,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "程普将退，\n何必攻坚\n以伤士卒！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 242,
+      "y": 211,
+      "face": [
+        78,
+        456,
+        118,
+        110
+      ],
+      "tail": {
+        "to": [
+          137,
+          511
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "无分昼夜，\n火速追赶！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 546,
+      "y": 1127,
+      "face": [
+        730,
+        978,
+        80,
+        72
+      ],
+      "tail": {
+        "to": [
+          770,
+          1014
+        ]
+      }
+    }
+  ]
+}

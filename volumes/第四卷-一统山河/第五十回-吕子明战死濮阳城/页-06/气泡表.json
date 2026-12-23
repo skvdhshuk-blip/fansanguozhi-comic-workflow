@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄忠斩蒋钦，张翼\n斩孙峻；徐庶分兵\n袭司马懿，崔颀夺\n濮阳，吴兵覆没。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "吕蒙已亡，\n蒋钦看刀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "张翼追敌，\n崔颀夺城，\n张黄二将\n袭司马懿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "崔颀",
+      "text": "濮阳已得！\n休放吴兵\n逃回兖州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 850,
+      "y": 1080,
+      "face": [
+        794,
+        936,
+        26,
+        34
+      ],
+      "tail": {
+        "to": [
+          807,
+          953
+        ]
+      }
+    }
+  ]
+}

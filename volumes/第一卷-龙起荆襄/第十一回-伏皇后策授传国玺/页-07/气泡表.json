@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "噩耗传至建业，\n孙权捶胸痛哭；\n军民上下，\n无不哀悼。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙权",
+      "text": "公瑾一亡，\n孤失股肱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        761,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "小乔",
+      "text": "孤儿在抱，\n妾且忍死\n抚之。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "都督新丧，\n举朝挂孝。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1414,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

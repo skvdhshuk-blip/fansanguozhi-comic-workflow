@@ -1,0 +1,821 @@
+{
+  "no": 10,
+  "folder": "第十回-马孟起间道入四川",
+  "title": "马孟起间道入四川",
+  "summary": "马超间道入蜀，射马收李严；赵云会师成都，刘璋开城，赵马联姻；曹操带剑逼宫，管宁愤而蹈海。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "成都 · 刘璋聚议",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都府堂与荆州军营外 · 午后至夜",
+      "setting_en": "The governor's hall in Chengdu in the afternoon and a torch-lit road outside the Jingzhou camp at night, late Han dynasty: soft autumn daylight through latticed windows, silk hangings and bronze lamps inside, then cold night smoke and torches, anxious atmosphere.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 1, open pale wall at the lower-left of panel 2, and open dark night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot in the hall",
+          "desc": "Top wide panel, medium-wide establishing shot inside the governor's hall of Chengdu: at the right-center, Liu Zhang, a weak plump Han governor in his forties with a soft pale face, timid eyes and a short mustache, wearing a luxurious pale gold governor's robe and a black crown, sits on a low seat behind a low table, wringing his hands with a panicked face; at the left-center, a stout middle-aged Shu advisor in a dark green official's robe and a black cap steps forward with a rolled map in one hand; around them a cluster of Shu officials and generals in dark red and dark green robes whisper and shake their heads; tall latticed windows cast soft autumn daylight across the polished floor, silk hangings, bronze lamps and a tall screen fill the background; the upper-left corner and the upper-right area of this panel are open pale wall away from the faces. Anxious, helpless mood."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot inside the hall: at the center, the stout middle-aged Shu advisor in a dark green official's robe and a black cap raises one hand with a confident gesture and points at a map on the low table with the other, his face shrewd and persuasive; beside him at the right a gray-bearded Shu general in dark red armor listens with knitted brows; behind them a bronze lamp, a stack of bamboo scrolls and a tall window with autumn trees outside; the lower-left corner of this panel is open pale wall away from the faces. Earnest, plotting mood."
+        },
+        {
+          "pos": "bottom right, night shot on a road",
+          "desc": "Bottom-right panel, night shot on a dark road outside a torch-lit military camp: at the center, a thin middle-aged Shu official in a dark grey robe and a black cap, his hands bound behind his back, stands rigid and silent with his chin lifted and his lips pressed tight; before him at the right, Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre, sits on a dark warhorse, his sabre half drawn and his bold eyes cold; two Jingzhou soldiers with torches and spears flank the prisoner; camp palisades, watchtowers, plain solid green banners (plain cloth, no writing) and deep blue night shadows; torch flames and drifting smoke; the lower-right corner of this panel is open dark night sky away from the faces. Cold, tense confrontation."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刘璋闻张任败死、\n严颜归降，荆州兵\n逼近成都，忙聚\n文武商议。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘璋",
+          "style": "round",
+          "text": "张任败死，\n严颜投降，\n如之奈何！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "孟达",
+          "style": "round",
+          "text": "深沟高垒，\n再向汉中\n求救！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "魏延",
+          "style": "round",
+          "text": "不肯开口，\n留你何用！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "绵竹 · 李严闻警",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "绵竹城头与府堂 · 黄昏",
+      "setting_en": "The grey walls and governor's hall of Mianzhu at cold dusk, late Han dynasty: autumn wind over the battlements, a tall window showing distant hills and dust on the road, bronze lamps inside, cold grey-blue palette with warm amber lamp glow, urgent atmosphere.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the lower-left of panel 1, open pale sky at the upper-right of panel 2, and open pale dusty road at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, tall medium-wide shot in the map room of Mianzhu: at the center stands a Shu general in his forties with a weathered square face, heavy brows and a short beard, wearing dark red Shu armor and a steel helmet, one hand on his sword hilt, his face anxious; at the right stands Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, leaning over a low table spread with a map and pointing at a route, his face grim; behind them a tall window shows grey city battlements, autumn trees and a pale dusk sky, while a bronze lamp glows on the table beside a tea set and rolled dispatches; pale plain wall, heavy beams; the top-left corner and the lower-left side of this panel are open pale wall away from the faces. Alarmed council."
+        },
+        {
+          "pos": "right top, medium close-up",
+          "desc": "Right-top panel, medium close-up of Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, holding a rolled dispatch in one hand and looking up with a stern, alarmed face, his mouth open as he reports; behind him the tall window of the map room shows the grey battlements of Mianzhu and a rising column of dust on the distant road; the upper-right area of this panel is open pale sky away from his face. Urgent alarm."
+        },
+        {
+          "pos": "right bottom, medium shot at the gate",
+          "desc": "Right-bottom panel, medium shot at the open gate of Mianzhu at dusk: at the center-lower, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, rides a dark bay warhorse through the gate, his sabre raised in command, five thousand Shu soldiers with spears and plain solid dark-red banners (plain cloth, no writing) marching out behind him; above the gate, a gray-bearded civil official in a black cap watches from the parapet; the stone gate tower, autumn trees, a pale dusty road and a cold amber dusk sky; the lower-right corner of this panel is open pale dusty road away from the rider. Grim determination."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王累越营被斩；\n吴懿至绵竹，\n流星马飞报：\n马超兵近三十里。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "探马飞报，\n马超离城\n只三十里！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "吴懿",
+          "style": "round",
+          "text": "荆州兵未到\n如何是好！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "打开城门，\n某亲领五千\n迎敌！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "绵竹 · 马岱鏖战",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "绵竹城下 · 白昼",
+      "setting_en": "The dusty plain before the walls of Mianzhu in cold autumn daylight, late Han dynasty: white-armored Xiliang riders and dark red Shu soldiers clashing beneath grey battlements, low hills, pale sky, cold grey-blue palette with warm dust and restrained dark red accents, fierce evenly matched atmosphere.",
+      "leave": "open pale wall at the top-left of panel 1, open pale dusty plain at the middle-left of panel 1, open pale autumn sky at the upper-right of panel 2, and open pale dusty ground at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, duel action shot",
+          "desc": "Top-left panel, medium-wide duel shot on the plain before Mianzhu: at the center-lower, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre, leans from his dark chestnut warhorse and sweeps his sabre in a bright arc; opposite him at the left, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, braces on a grey warhorse and meets the blow with his own great sabre; sparks fly where the blades lock, dust swirls, hooves tear up clods of earth; behind Ma Dai white-armored riders with plain solid white banners (plain cloth, no writing) watch in tense silence; behind the Shu general the grey walls of Mianzhu and plain solid dark-red banners (plain cloth, no writing); the top-left corner and the middle-left side of this panel are open pale dusty plain away from the faces. Fierce, evenly matched combat."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot on a low rise beside the field: at the center, Wang Ping, a steady Shu general in his thirties with a square sun-browned face and a short beard, wearing dark iron armor and a plain steel helmet, wielding a long sabre, sits on a grey horse and raises a bronze gong mallet in one hand, striking a hanging bronze gong with the other as he calls the retreat, his eyes fixed on the duel; beside him at the left a Xiliang standard-bearer holds a plain solid white banner (plain cloth, no writing); behind them the distant grey walls of Mianzhu, autumn fields and a pale sky; the upper-right area of this panel is open pale autumn sky away from his face. Cautious, admiring mood."
+        },
+        {
+          "pos": "bottom, wide morning shot",
+          "desc": "Bottom wide panel, wide shot on the plain before Mianzhu the next morning: at the center-right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, sits on his white warhorse, a horn bow in his left hand and a bright smile on his fierce face as he explains his plan to the two officers beside him; at the center-left, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre, and Wang Ping, a steady Shu general in his thirties with a square sun-browned face and a short beard, wearing dark iron armor and a plain steel helmet, wielding a long sabre, listen closely; behind them the main Xiliang host spreads across the plain with plain solid white banners (plain cloth, no writing) and supply wagons, facing the grey walls of Mianzhu; golden morning light on the dust, pale sky; the lower-right corner of this panel is open pale dusty ground away from the faces. Confident, cunning mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马岱与李严鏖战\n百余合，不分胜负；\n王平鸣金收军，\n盛赞李严骁勇。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王平",
+          "style": "round",
+          "text": "将军且退，\n鸣金收兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "李严刀法\n不弱，再战\n一百合！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "今日诈败，\n待我射他\n战马！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "绵竹 · 射马擒将",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "绵竹城下与西凉营中 · 白昼",
+      "setting_en": "The plain before Mianzhu and a white command tent at noon, late Han dynasty: wheeling horses and flying dust outside the walls, then a canvas tent with wine jars and a low table, cold grey-blue tones with warm amber light and dark red accents, swift then generous atmosphere.",
+      "leave": "open pale sky at the top-left of panel 1, open pale dusty sky at the upper-right of panel 2, open pale dusty ground at the lower-left of panel 3, and open pale tent canvas at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, action shot",
+          "desc": "Top-left panel, medium-wide action shot on the plain before Mianzhu: at the center, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre, backs his chestnut warhorse step by step, parrying with a watchful eye; at the right, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, spurs his grey warhorse forward, pressing the attack eagerly; on the grey wall of Mianzhu at the upper-left, a thin civil official in a black cap leans over the parapet waving his arms in urgent warning; dust, autumn grass, pale daylight; the top-left corner of this panel is open pale sky away from the faces. Calculated retreat, hot pursuit."
+        },
+        {
+          "pos": "top right, low-angle shooting shot",
+          "desc": "Top-right panel, dramatic low-angle shot on the dusty plain: at the center-right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, sits firm on his white warhorse, a horn bow drawn to the full in his left hand, a silver-tipped arrow streaking diagonally from the bow toward the left; beyond the dust at the left, the Shu general's grey warhorse shrieks and rears upright, a silver arrow lodged in its eye, flinging the armored rider, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, backward through the air; dust, sweeping motion, golden rim light on silver armor, a pale blue autumn sky; the upper-right area of this panel is open pale dusty sky away from his face. Explosive, decisive strike."
+        },
+        {
+          "pos": "bottom left, action shot",
+          "desc": "Bottom-left panel, dynamic action shot on the ground before Mianzhu: at the center, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, tumbles through the air and lands hard in the dust, his helmet rolling away, his face dazed with shock; at the left and lower-left, eager Xiliang soldiers in dark lamellar armor thrust hooked poles and coiled lassos toward him, two of them already snagging his belt and arm; behind them his riderless grey warhorse with the arrow in its eye bolts away across the plain, scattering a heap of broken Shu spears and a fallen plain solid red banner (plain cloth, no writing); dust, flying clods, pale daylight; the lower-left corner of this panel is open pale dusty ground away from the faces. Swift capture."
+        },
+        {
+          "pos": "bottom right, warm interior shot",
+          "desc": "Bottom-right panel, warm medium shot inside a white canvas command tent: at the center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, bends forward with a warm open smile, having just cut the ropes from the wrists of the burly Shu general seated before him; the Shu general, now in a dark red under-robe with his armor set aside, looks up in astonishment, rubbing his wrists; beside them a sturdy Xiliang officer pours wine from a bronze jar into two cups on a low table set with roast meat; the tent flap shows firelight, guards and a plain solid white banner (plain cloth, no writing); the lower-right corner of this panel is open pale tent canvas away from the faces. Generous, disarming mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超定计，马岱\n诈败诱敌；一箭\n射中李严战马，\n挠钩套索擒之。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "看我一箭！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "李严",
+          "style": "shout",
+          "text": "不好，\n马眼中箭！",
+          "size": 28,
+          "max_w": 195,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "将军武艺\n高强，超愿\n共图大事！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "绵竹 · 义释李严",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "西凉大帐与绵竹城门 · 白昼",
+      "setting_en": "A white command tent and the open gate of Mianzhu in warm afternoon light, late Han dynasty: wine jars and bronze cups on a low table inside, then a city gate welcoming white-armored cavalry, warm amber light against cool shadows, generous, triumphant atmosphere.",
+      "leave": "open pale tent canvas at the top-left of panel 1, open pale tent canvas at the middle-left of panel 1, open pale tent canvas at the upper-right of panel 2, and open pale dusty road at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the tent",
+          "desc": "Top-left panel, medium shot inside the white command tent: at the center-lower, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, stands holding a bronze wine cup in both hands, leaning forward with a warm earnest face as he offers it; at the upper-left, the burly Shu general in his forties, now in a dark red under-robe with his armor and helmet set aside on a stool, sits in the seat of honor with a startled face, the cut ropes lying at his feet; behind Ma Chao a sturdy Xiliang officer and Wang Ping, a steady Shu general in his thirties with a square sun-browned face and a short beard, wearing dark iron armor and a plain steel helmet, wielding a long sabre, stand smiling; on the low table a wine jar, roast meat and bronze dishes, the tent flap showing afternoon light; the top-left corner and the middle-left side of this panel are open pale tent canvas away from the faces. Earnest, respectful mood."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up of the seated Shu general: a burly Shu general in his forties with a square jaw, thick brows and a short beard, now in a dark red under-robe with his hair bound in a simple topknot, sits with his wrists red where the ropes were cut, looking up with wide astonished eyes and his mouth open in a question, one hand half raised; behind him the pale canvas wall of the tent and a hanging fur cloak, warm amber lamplight; the upper-right area of this panel is open pale tent canvas away from his face. Astonished, guarded mood."
+        },
+        {
+          "pos": "bottom, wide gate shot",
+          "desc": "Bottom wide panel, wide shot at the open gate of Mianzhu in warm afternoon light: at the right-center, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, now in his armor again and mounted on a chestnut horse, rides before the gate with his sabre sheathed, one hand raised toward the two officials who hurry out to meet him; at the left-center, a thin Shu civil official in a black cap and a gray-bearded Shu general in dark red armor stand before the open gate, listening with startled faces; behind them the gateway is crowded with white-armored Xiliang cavalry entering the city, plain solid white banners (plain cloth, no writing) raised over the wall, and the gateway is crowned by a bare undecorated timber lintel of plain dark wood; grey battlements, autumn trees, drifting dust, warm gold light and cool blue shadows; the lower-right corner of this panel is open pale dusty road away from the horses. Quiet, momentous turning point."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超亲解绳索，\n延李严上座；\n李严感其诚意，\n慨然归降。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "败军之将，\n何以不杀？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "将军若肯\n共图大事，\n超愿力保\n季玉全家！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "马将军已许\n保全主公，\n开城吧！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "成都 · 女将催锋",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都北门与南城下 · 白昼",
+      "setting_en": "The plain outside the north gate of Chengdu and the road below its south wall in clear autumn daylight, late Han dynasty: grey walls, white-armored riders and dark red Shu troops, red autumn maples, bright pale gold light with cool blue shadows, spirited victorious atmosphere.",
+      "leave": "open pale sky at the top-left of panel 1, open pale sky at the upper-right of panel 2, open pale dusty ground at the lower-left of panel 3, and open pale sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot before the gate",
+          "desc": "Top-left panel, medium-wide shot outside the north gate of Chengdu: at the center, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing a white-trimmed tunic under silver-white light armor, wielding a long spear, sits on a pale horse and levels her spear toward the enemy, her chin lifted and her eyes shining with eagerness; before her at the left, a young Shu nobleman-general in dark red armor on a brown horse leads ten thousand Shu soldiers out of the gate in dense ranks with plain solid dark-red banners (plain cloth, no writing); grey battlements, red autumn maples, pale gold daylight, dust; the upper-left area of this panel is open pale sky away from the faces. Eager, defiant mood."
+        },
+        {
+          "pos": "top right, duel action shot",
+          "desc": "Top-right panel, action shot on the plain below Chengdu: at the center, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing a white-trimmed tunic under silver-white light armor on her pale horse drives her long spear at the young Shu nobleman-general, who parries awkwardly on his brown horse and turns to flee, wheeling around the city wall; at the right, a Shu general in dark red armor on a black horse waves his troops forward to cover the retreat; behind them Shu soldiers in dark red armor with plain solid dark-red banners (plain cloth, no writing) surge forward along the wall, while at the left edge a white-armored Xiliang rider charges in; dust, drifting red maple foliage, pale sky, bright daylight; the upper-right corner of this panel is open pale sky away from the faces. Swift, swirling combat."
+        },
+        {
+          "pos": "bottom left, action shot",
+          "desc": "Bottom-left panel, action shot on the dusty plain: at the center-right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, leans from his white warhorse, throws aside his spear, and seizes the Shu general's armor straps with one hand to haul him bodily across the saddle; the Shu general kicks and struggles in the air, his sabre flying from his hand; behind them white-armored cavalry and fleeing Shu soldiers scatter across the plain; dust, red maple foliage, pale gold daylight; the lower-left corner of this panel is open pale dusty ground away from the faces. Decisive capture."
+        },
+        {
+          "pos": "bottom right, medium shot below the south wall",
+          "desc": "Bottom-right panel, medium shot below the south wall of Chengdu: at the center, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing a white-trimmed tunic under silver-white light armor stands triumphant on the ground, her long spear held upright, one foot on the fallen young Shu nobleman-general who lies groaning at her feet; facing her at the left, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear, sits on a white warhorse and raises one hand in a courteous greeting, a slight smile on his noble face; behind him Jingzhou soldiers with plain solid green banners (plain cloth, no writing) file along the wall; grey battlements, red maples, pale sky; the lower-right corner of this panel is open pale sky above the red maples away from the faces. Surprised, courteous encounter."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马云騄出阵刺退刘瑰，\n马超生擒黄权；\n云騄追至南城，\n恰遇赵云。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马云騄",
+          "style": "round",
+          "text": "憋了多日，\n今日正好\n立功！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "黄权，\n还不下马！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "来者可是\n马大小姐？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "成都 · 玄德入城",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都城外刘备大营与中军大帐、成都北门 · 白昼",
+      "setting_en": "The gate of Liu Bei's camp outside Chengdu, the banquet tent and the open north gate of Chengdu in warm autumn daylight, late Han dynasty: green banners, wine tables, grey walls and autumn maples, warm amber light and cool blue shadows, joyful, magnanimous atmosphere.",
+      "leave": "open pale sky at the top-left of panel 1, open pale sky at the upper-left of panel 1, open pale sky at the top-right of panel 3, and open pale tent floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot at the camp gate",
+          "desc": "Top-left panel, medium shot before the gate of a Jingzhou camp: at the center-left, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth, steps forward with both hands extended to clasp the hands of the young warrior before him; at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, bows slightly as his hand is taken, his eyes bright with emotion; behind Liu Bei at the left stands Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear; behind them a white-robed strategist with a feather fan, a white-haired old general in dark iron armor and rows of Jingzhou soldiers with plain solid green banners (plain cloth, no writing) stand under a pale autumn sky; the top-left corner and the upper-left side of this panel are open pale sky away from the faces. Joyful, solemn welcome."
+        },
+        {
+          "pos": "bottom left, wide shot at the city gate",
+          "desc": "Bottom-left panel, wide shot at the open north gate of Chengdu: at the center, Liu Zhang, a weak plump Han governor in his forties with a soft pale face, timid eyes and a short mustache, wearing a luxurious pale gold governor's robe and a black crown, now with a plain cloth band wrapped over his brow in sign of submission, bows and holds out a square lacquer box with both hands, inside which rests a square jade seal carved with dragons and no lettering; before him at the right, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth, dismounts and takes his hands with a compassionate look, and a white-robed strategist with a feather fan smiles gently beside him; on both sides of the stone road Jingzhou soldiers stand in silent, orderly ranks with plain solid green banners (plain cloth, no writing); grey battlements, red autumn maples, bright gold autumn daylight and crisp blue shadows; the lower-left corner of this panel is open pale stone road away from the faces. Solemn, merciful mood."
+        },
+        {
+          "pos": "right, tall main panel",
+          "desc": "Right tall panel, tall medium-wide shot inside a banquet tent: at the upper-right sits Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, now with his helmet set aside on the table and a bronze wine cup raised, his face earnest; at the lower-right foreground sits Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear, raising his own cup toward him with a warm smile; at the left, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan, sits opposite them with a gentle smile, while a white-haired old general and a burly general in a crimson cloak sit further back; on the low table lie roast meat and wine jars, and the upper-right background opens to pale autumn sky beyond the tent flap; the top-right corner and the lower-right corner of this panel are open pale sky and tent floor away from the faces. Warm, hopeful fellowship."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "玄德出营迎接马超，\n携手入帐，许以\n共报父仇；刘璋\n开城纳降。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "超愿随皇叔\n共扶汉室！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "川事平定，\n必与将军\n共报父仇！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "马将军，\n请饮此杯！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "成都 · 赵马联姻",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都府堂与喜堂 · 白昼至夜",
+      "setting_en": "The governor's hall and a wedding hall hung with red silk in Chengdu from day into lantern-lit night, late Han dynasty: rows of plain red lanterns, red wedding candles, wine jars and bronze cups, warm golden light with muted crimson accents, festive joyful atmosphere.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the lower-left of panel 3, and open warm red floor at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot in the hall",
+          "desc": "Top-left panel, medium-wide shot inside the governor's hall of Chengdu: at the center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth, sits on the high seat and raises one hand in bestowal; before him at the left and right stand rows of newly appointed officers in ceremonial robes and armor with cupped hands, among them Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, a white-haired old general and a gray-bearded general, while Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands at the right holding an open scroll; bright autumn daylight through tall windows, bronze lamps, a tall screen, a table with wine cups; the top-left corner of this panel is open pale wall away from the faces. Ceremonious, joyful mood."
+        },
+        {
+          "pos": "top right, ceremonial shot",
+          "desc": "Top-right panel, ceremonial medium shot: at the center-upper, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth, sits as chief witness behind a low table with a bronze wine cup raised, a warm smile on his face; beside him at the left Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan, smiles and raises his cup; at the right a shrewd Shu advisor in a dark green scholar's robe and a black cap, the matchmaker on the bride's side, bows with a smile; red silk ribbons hang from the dark beams and rows of plain red lanterns without any lettering glow softly; the upper-right area of this panel is open pale wall away from the faces. Joyful, dignified mood."
+        },
+        {
+          "pos": "bottom left, festive shot",
+          "desc": "Bottom-left panel, festive medium shot at the wedding table: at the center, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre, laughs heartily and thrusts a brimming bronze wine cup toward the right; beside him Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre, grins and lifts a whole wine jar, while the burly Shu general in a dark red robe laughs with his own cup; across the table at the right, a young general in a red silk wedding sash over bright silver-white armor and a white cloak and a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a gold hairpin, wearing a red-and-white wedding dress raise their cups in return, both blushing; red wedding candles, trays of fruit, silk hangings, floating petals, warm golden light; the lower-left corner of this panel is open pale wall away from the faces. Boisterous, warm mood."
+        },
+        {
+          "pos": "bottom right, festive interior shot",
+          "desc": "Bottom-right panel, festive medium shot inside the bridal hall at night: at the center-lower, the young general in a red silk wedding sash over bright silver-white armor and a white cloak and the fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a gold hairpin, wearing a red-and-white wedding dress and a short cloak sit side by side on a low couch, both flushed with wine and laughing, bronze cups in their hands; behind them at the left stands Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, looking down at the couple with a warm brotherly smile; rows of plain red lanterns without any lettering, red silk ribbons, a table of fruit and wine jars, warm golden candlelight filling the hall; the lower-right corner of this panel is open warm red floor away from the faces. Tender, merry mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "玄德自领益州牧，\n大封功臣；又主婚\n将马云騄许配赵云，\n两家结好。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "愿尔夫妻\n同心，共扶\n汉室！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "新郎新娘，\n再饮三杯！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "从今后，\n西凉荆州\n成一家人！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "许都逼宫 · 东海蹈海",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都宫殿与东海之滨 · 夜至晨",
+      "setting_en": "The imperial palace of Xuchang under flickering lamps at night, an autumn vegetable garden by the East Sea at grey dawn, and the cold seashore where grey-blue waves break; deep crimson curtains and dark pillars, pale blue-grey robes, wind-bent mulberry trees, tragic and exalted atmosphere.",
+      "leave": "open dark curtain at the top-left of panel 1, open dark curtain at the top-right of panel 1, open pale grey sky at the lower-left of panel 2, and open pale grey-gold sky at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, tense interior shot",
+          "desc": "Top strip panel, tense medium-wide shot inside the imperial palace of Xuchang under flickering bronze lamps: at the right-center stands Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword, legs planted apart with one hand on the hilt of his drawn sword, his cold eyes fixed on the throne; at the left, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels, shrinks back on the low throne with one trembling hand raised; half hidden behind the throne, Empress Fu, a fragile dignified empress in her twenties with a pale oval face, sorrowful eyes and black hair in an elaborate court coiffure with golden pins, wearing a deep crimson imperial robe with phoenix embroidery, clutches the emperor's sleeve in terror; dark red curtains and tall dark pillars, a bronze incense burner, a cold strip of moonlight across the tiles, strong contrast of warm lamp glow and cold blue shadows; the top-left corner and the top-right area of this panel are open dark crimson curtain away from the faces. Suffocating, threatening mood."
+        },
+        {
+          "pos": "middle strip, quiet outdoor shot",
+          "desc": "Middle strip panel, quiet medium shot in an autumn vegetable garden by the East Sea coast at grey dawn: at the right-center, an elderly scholar with a lean refined face, a long white beard and a grey cloth cap, wearing a loose pale blue-grey robe, stands among rows of green vegetable sprouts and flings a wooden hoe down onto the soil, his face grave and indignant; beside him at the left, a sturdy middle-aged scholar in a brown robe and a dark cloth cap holds a basket of greens; at the far left, two weathered old fishermen lean over a low bamboo fence and whisper, one pointing toward the west; beyond the garden a line of wind-bent mulberry trees, a grey-blue sea with whitecaps and a cold pale sky; dry grass and sea spray blow in sharp gusts; the lower-left side of this panel is open pale grey sky away from the faces. Foreboding, sorrowful mood."
+        },
+        {
+          "pos": "bottom strip, wide tragic seascape",
+          "desc": "Bottom strip panel, sweeping wide shot of the East Sea shore at cold dawn: at the center, the white-bearded elderly scholar in the loose pale blue-grey robe walks steadily forward into the surging grey-blue waves, his robe and sleeves whipping in the sea wind, his face calm and resolute, white spray bursting around his knees; on the shore at the left, the sturdy middle-aged scholar in the brown robe wades knee-deep after him with his arms outstretched in anguish, a bamboo scroll clutched in one hand; far behind them a small thatched cottage and a line of wind-bent mulberry trees stand on a low cliff; huge cold grey-green waves curl across the foreground with white foam, a pale white sun hangs low in a vast grey-gold sky, seagulls wheel in the distance, wind-driven streaks of foam; the bottom-left corner of this panel is open pale grey-gold sky away from the faces. Tragic, exalted mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操闻刘备得益州，\n带剑入宫逼帝；\n管宁在东海闻讯，\n愤而蹈海全节。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "shout",
+          "text": "先取陛下\n之头，后斩\n刘备之首！",
+          "size": 28,
+          "max_w": 195,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "管宁",
+          "style": "round",
+          "text": "强臣震主，\n三纲绝矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "管宁",
+          "style": "round",
+          "text": "纵复汉室，\n其下功利，\n岂奉天子！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    }
+  ]
+}

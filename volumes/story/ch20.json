@@ -1,0 +1,837 @@
+{
+  "no": 20,
+  "folder": "第二十回-急援兵贾诩明联吴",
+  "title": "急援兵贾诩明联吴",
+  "summary": "贾诩赴建业说孙权袭荆州；吕蒙定计，令潘璋陈武白衣扮商船溯江暗袭巴陵，自率水师接应。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "晋城 · 困局遣使",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "晋城行宫与城门 · 阴云入夜",
+      "setting_en": "The command hall of Jincheng at dusk and its gate at night: a broad map table, northern mountain passes beyond an open terrace, lantern light and cold grey clouds, a mood of encirclement and a desperate counter-plot.",
+      "leave": "open pale grey sky at the top-left of panel 1, open pale grey sky at the upper-right of panel 1, open pale hall wall at the lower-left of panel 2, and open pale night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide council shot",
+          "desc": "Top wide panel, wide shot inside the command hall of a northern city at dusk: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands over a broad map table with both hands planted on the wood, his sharp dark face troubled, his narrow piercing eyes fixed on the northern passes; at the left, Jia Xu, a thin cunning strategist in his forties with a narrow calm face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap in a dark grey robe points at the map while several advisors listen in silence; tall red pillars, hanging lamps and a bronze brazier frame the hall; beyond the open terrace, grey mountains and distant watchtowers mark where plain red banners (plain solid red cloth, no writing) fly on the lost heights. The top-left corner of this panel is open pale grey sky away from the faces. The upper-right area above his shoulder is open pale grey sky. Heavy pressure."
+        },
+        {
+          "pos": "bottom left, counsel shot",
+          "desc": "Bottom-left panel, medium shot inside the hall: at the left-center, Jia Xu, a thin cunning strategist in his forties with a narrow calm face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap leans forward with one finger raised, his narrow calm face sly and intent as he lays out his plan; behind him a tall carved screen and a rack of bamboo scrolls, lamplight glinting on his dark grey robe; the lower-left area of this panel is open pale hall wall away from his face. Cold, clever counsel."
+        },
+        {
+          "pos": "bottom right, night departure shot",
+          "desc": "Bottom-right panel, night shot at the city gate: at the lower-right, Jia Xu, a thin cunning strategist in his forties with a narrow calm face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap sits on a horse with a sealed scroll in his hand, bowing slightly to a group of lantern-bearing officials. Behind him a small escort of Wei riders waits in the dark, their plain dark banners (plain solid black cloth, no writing) folded against the cold wind. The gate tower looms above, torchlight flickering on the frosty road. The lower-right corner below him is open pale night sky away from his face. Swift departure."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孔明荡定并州，\n曹兵西扼潼关、\n北阻上党，进退\n失据。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "上党已失，\n腹心之患\n日深！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "贾诩",
+          "style": "round",
+          "text": "入吴说孙权\n乘隙取荆州",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "贾诩",
+          "style": "round",
+          "text": "臣星夜南下\n不辱使命！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "建业 · 说吴出兵",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫大殿与江畔宫阶 · 日暮",
+      "setting_en": "The grand palace hall of Jianye on the south bank of the Yangtze and its river steps at dusk: crimson pillars, river light through lattice windows, a Wei envoy and a young Wu lord, a mood of wary calculation ripening into resolve.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the mid-left of panel 1, open pale hall wall at the upper-right of panel 2, and open pale dusk river sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, audience shot",
+          "desc": "Top-left panel, medium-wide audience shot in a grand palace hall on the south bank of the Yangtze: at the left-center, Jia Xu, a thin cunning strategist in his forties with a narrow calm face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap bows slightly with a sealed scroll in both hands, his narrow calm face composed as he speaks; at the right, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits on a carved dais in a dark red lord's robe with a jade belt, one hand resting on his sword, listening with bright ambitious eyes; crimson pillars, bronze incense burners and tall lattice windows full of river light frame the hall. The top-left corner of this panel is open pale hall wall away from their faces. The mid-left side is open pale hall wall away from the envoy's face. Careful diplomacy."
+        },
+        {
+          "pos": "top right, ambitious close-up",
+          "desc": "Top-right panel, medium close-up: at the right-center, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword leans forward with a bold smile, his short dark beard and bright ambitious eyes sharp in the lamplight, one hand gripping the hilt of his sword; behind him a tall lacquer screen and a window showing the broad grey river. The upper-right corner of this panel is open pale hall wall away from his face. Decisive ambition."
+        },
+        {
+          "pos": "bottom, wide farewell shot",
+          "desc": "Bottom wide panel, wide shot on the stone steps of a river-side palace at dusk: at center-right, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword stands with one hand lifted in farewell while rows of Wu officials and guards line the steps. At the left, the Wei envoy's carriage and outriders roll away along the river embankment, and plain red banners (plain solid red cloth, no writing) hang from the gate towers. The lower-right side of this panel is open pale dusk river sky away from his face. A pact sealed."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "贾诩星夜驰抵建业，\n说孙权乘隙取荆州，\n以解西北之围。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "孤不并荆州\n荆州将并孤",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "贾诩",
+          "style": "round",
+          "text": "军情如火，\n迟则无及！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "江东早晚\n即当出兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "建业 · 廷议授书",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫朝堂与赴夏口水路 · 日入夜",
+      "setting_en": "The Wu court hall in Jianye in daylight, the foot of the dais and a moonlit river road to Xiakou: raised arms, a sealed letter and bronze tally, galloping riders, a mood of unanimous resolve and urgent orders.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the upper-right of panel 2, open pale night sky at the lower-left of panel 3, and open pale wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, court assembly shot",
+          "desc": "Top-left panel, medium-wide shot in the Wu court hall: at the left-center, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword stands before a long map table with one arm raised, addressing a crowd of civil officials and generals who fill the hall, most of them nodding in agreement while a few older officials stand silent at the side; crimson pillars, bronze lamps and a hanging river map fill the background; the top-left corner of this panel is open pale hall wall away from his face. United resolve."
+        },
+        {
+          "pos": "top right, sealed order shot",
+          "desc": "Top-right panel, medium shot at the foot of the dais: two generals kneel to receive a sealed letter and a bronze tally from the hands of a court attendant, one general in dark red-brown armor and the other in dark iron armor, their faces grave and eager; behind them rows of officials watch in silence. The upper-right corner of this panel is open pale hall wall away from their faces. Orders given."
+        },
+        {
+          "pos": "bottom left, night ride shot",
+          "desc": "Bottom-left panel, night ride shot on a river road. At the left-center, a young general in dark red-brown armor spurs his horse through the moonlight, a sealed letter held against his chest, his square face set with urgency. Behind him a stocky officer rides close with a small escort of riders, and plain dark banners (plain solid cloth, no writing) stream above the column. The lower-left area of this panel is open pale night sky away from his face. Urgent mission."
+        },
+        {
+          "pos": "bottom right, Xiakou reading shot",
+          "desc": "Bottom-right panel, medium shot inside the naval hall at Xiakou at night: at the lower-right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre sits at a low table reading a sealed letter by candlelight, his sharp tanned face narrowing with interest as he lifts one hand to summon an attendant; a map of the Yangtze, a bronze lamp and a cup of cold tea lie on the table; the lower-right corner below him is open pale wall away from his face. A plan stirring."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙权召集群臣，\n决意助曹袭荆；\n遣陈武潘璋持书\n赴夏口。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "若不助曹，\n江东亦危！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "陈武",
+          "style": "round",
+          "text": "末将领命\n星夜赴夏口",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "速请徐盛\n过江议事！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "夏口 · 吕蒙定计",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "夏口江防议事厅 · 暮",
+      "setting_en": "A river fortress hall at Xiakou overlooking the grey Yangtze at dusk: a spread river map, warships and mist beyond tall windows, two Wu commanders weighing a daring plan, a mood of cold calculation.",
+      "leave": "open pale river sky at the top-left of panel 1, open pale hall wall at the lower-left of panel 1, open pale river sky at the upper-right of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall planning shot",
+          "desc": "Left tall panel, medium-wide shot in a river fortress hall overlooking the grey Yangtze: at the left-center, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre leans over a spread map with both hands planted on the table, his sharp tanned face intent; at the right, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd stands with arms folded, studying the river line marked on the map; tall windows show Wu warships and river mist, and a bronze lamp and bamboo scrolls lie on the map table. The top-left corner of this panel is open pale river sky away from their faces. The lower-left area is open pale hall wall away from their faces. Grave planning."
+        },
+        {
+          "pos": "right top, doubtful question shot",
+          "desc": "Right-top panel, medium close-up: at the upper-right, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd frowns with one hand on his halberd, his square face doubtful as he asks his question; behind him a lattice window frames warships and the broad river; the upper-right corner of this panel is open pale river sky away from his face. Honest doubt."
+        },
+        {
+          "pos": "right bottom, cunning plan shot",
+          "desc": "Right-bottom panel, medium close-up. At the lower-right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre taps a marked point on the map with a slender bamboo pointer, his wolf-like eyes bright and cold as he unfolds his plan. On a bench behind him rests a folded white robe beside a coil of rope, lamplight carving deep shadows across his sharp tanned face. The lower-right corner below him is open pale wall away from his face. A cunning design."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕蒙召徐盛过江\n密议：荆州守备\n甚严，何从用兵？",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "荆州守备严\n如何用兵？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "避坚攻瑕，\n水师扮商船\n沿江而上！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "暗袭巴陵\n断其右臂！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "夏口 · 徐盛献策",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "夏口江防议事厅 · 夜",
+      "setting_en": "The Xiakou naval hall at night: a river chart under bronze lamplight, dark wooden walls, two commanders arguing strategy face to face, a mood of cautious wisdom yielding to a firmer will.",
+      "leave": "open pale wall at the top-left of panel 1, open pale river sky at the upper-right of panel 2, open pale wall at the lower-left of panel 3, and open dark timber wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, earnest warning shot",
+          "desc": "Top-left panel, medium two-shot in the Xiakou naval hall: at the left-center, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd leans forward with one open palm raised, his square face earnest as he warns his commander; at the right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre stands with arms folded, listening with a faint sharp smile; a low map table with a river chart and a bronze lamp sits between them, and dark wooden walls and a window full of grey river light close the room. The top-left corner of this panel is open pale wall away from their faces. Frank counsel."
+        },
+        {
+          "pos": "top right, warning close-up",
+          "desc": "Top-right panel, medium close-up: at the right-center, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd raises one hand as he speaks, his brow furrowed with worry, his square face lit by the river glare; behind him a lattice window shows patrolling boats and mist over the water; the upper-right corner of this panel is open pale river sky away from his face. Earnest warning."
+        },
+        {
+          "pos": "bottom left, firm reply shot",
+          "desc": "Bottom-left panel, medium shot: at the left-center, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre taps a marked point on the map with a bamboo pointer, calm and decided, his wolf-like eyes glinting; candlelight, a smooth undecorated bronze tiger tally and a folded cloth map lie on the table, and a rack of spears stands against the dark wooden panels behind. The lower-left area of this panel is open pale wall away from his face. Cool resolve."
+        },
+        {
+          "pos": "bottom right, loyal acceptance shot",
+          "desc": "Bottom-right panel, medium shot: at the lower-right, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd cups his fists with a resigned but firm expression while another man's hand rests on his shoulder from the left; a low table with a smooth undecorated bronze tiger tally and a map sits beside them, warm lamplight against dark walls. The lower-right corner of this panel is open dark timber wall away from his face. Loyal acceptance."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "徐盛忧荆州有备，\n献策虚张袭江陵；\n吕蒙定意先取\n巴陵，盛愿守夏口。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "子龙游弋\n江湖，若其\n有备必危！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "彼兵大集，\n胜负未知；\n乘隙袭之！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "将军决意\n盛愿守夏口",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "夏口 · 分道部署",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "夏口议事厅、江夏城楼与江畔船坞 · 晨",
+      "setting_en": "The Xiakou hall, the gate of Jiangxia and a river dock before dawn: a river map, a new commander taking over, white-robed men boarding merchant junks, columns marching along the far bank, a mood of many threads set in motion.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the mid-left of panel 1, open pale river sky at the upper-right of panel 2, and open pale dawn river sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, orders shot",
+          "desc": "Top-left panel, medium shot inside the Xiakou naval hall: at the left-center, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre stands behind a table spread with a river map, one hand raised as he gives orders to two officers before him, one in a white robe and one in dark armor; the officers cup their fists, eager and tense; bronze lamps, tally sticks and a folded white cloth sit on the table. The top-left corner of this panel is open pale wall away from their faces. The mid-left side is open pale wall away from his face. Crisp orders."
+        },
+        {
+          "pos": "top right, Gan Ning arrival shot",
+          "desc": "Top-right panel, medium shot at the gate of Jiangxia fortress: at the right-center, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow rides in on a lean dark horse with his long sabre at his belt and a bow on his back, grinning broadly as he takes over the watch. Behind him a column of Wu marines in dark leather-and-iron armor marches through the gate, and plain red banners (plain solid cloth, no writing) hang from the wall. The upper-right corner of this panel is open pale river sky away from his face. Wild confidence."
+        },
+        {
+          "pos": "bottom, wide harbor departure shot",
+          "desc": "Bottom wide panel, wide shot at a river harbor before dawn: at center-right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre stands on a raised wooden dock with one arm lifted, directing two hundred white-robed men as they board low merchant junks, while rows of Wu warships wait at anchor behind them. On the far bank a column of land troops with spears and plain red banners (plain solid cloth, no writing) winds toward the hills. The lower-right area of this panel is open pale dawn river sky away from his face. Two wings moving."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕蒙飞檄召甘宁\n守江夏，令潘璋\n陈武各领三百\n白衣，驾商船。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "兴霸来守\n江夏，将军\n放心！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.8217,
+            0.1953
+          ],
+          "face": [
+            0.689,
+            0.0645,
+            0.08,
+            0.085
+          ],
+          "tail_to": [
+            0.729,
+            0.107
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "白衣摇橹，\n暗藏刀兵！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.0138,
+            0.1758
+          ],
+          "face": [
+            0.1691,
+            0.0905,
+            0.0726,
+            0.0645
+          ],
+          "tail_to": [
+            0.2054,
+            0.1227
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "舟师接应\n陆兵出羊楼",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "xy": [
+            0.7,
+            0.585
+          ],
+          "face": [
+            0.575,
+            0.645,
+            0.045,
+            0.045
+          ],
+          "tail_to": [
+            0.6,
+            0.665
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "大江 · 白衣发船",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "大江隐秘船坞与夏口城头 · 拂晓",
+      "setting_en": "A hidden river harbor before dawn and the rampart of Xiakou fortress: merchant junks with pale sails slipping into the mist, white-robed rowers hiding short blades, beacon firewood stacked on the wall, a mood of quiet treachery.",
+      "leave": "open pale grey morning sky at the top-left of panel 1, open pale grey sky at the upper-right of panel 1, open pale river surface at the lower-left of panel 2, and open pale river sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide harbor departure shot",
+          "desc": "Top wide panel, wide shot at a hidden river harbor before dawn: dozens of merchant junks with plain solid cloth sails (no writing) glide out into the misty Yangtze, their decks crowded with white-robed men working the oars; at the right-center, Pan Zhang, a lean bold Wu officer in his thirties with a sharp face and bright steady eyes, wearing a plain white robe, wielding a short blade, stands at the bow of the lead junk, calm and alert, one hand resting on a coil of rope; dark hills, reeds and grey mist surround the harbor. The top-left corner of this panel is open pale grey morning sky away from his face. The upper-right area above the mast is open pale grey sky. Silent departure."
+        },
+        {
+          "pos": "bottom left, hidden weapons shot",
+          "desc": "Bottom-left panel, close shot on the deck of a merchant junk: at the left-center, a sturdy Wu officer in a plain white robe crouches beside a cargo basket, pulling a short blade from under coils of rope, his face tense; other white-robed men row quietly around him, and fish baskets and clay jars crowd the deck. The lower-left area of this panel is open pale river surface away from his face. Hidden weapons."
+        },
+        {
+          "pos": "bottom right, watchful wall shot",
+          "desc": "Bottom-right panel, medium shot on the rampart of Xiakou fortress at dawn: at the lower-right, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd watches the misty river upstream with one hand lifted, his square face grave; behind him soldiers stack beacon firewood on a stone platform and a watch boat pushes off from the dock, grey water and distant sails blurring under a pale sky. The lower-right corner below him is open pale river sky away from his face. Watchful defence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "潘璋陈武各领\n三百白衣，驾着\n商船溯江而上；\n吕蒙水师随后。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "潘璋",
+          "style": "round",
+          "text": "挂起商帆，\n悄然而去！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.70221,
+            0.16536,
+            0.02574,
+            0.02604
+          ],
+          "tail_to": [
+            0.71507,
+            0.17839
+          ],
+          "xy": [
+            0.82169,
+            0.19531
+          ]
+        },
+        {
+          "speaker": "陈武",
+          "style": "round",
+          "text": "都换白衣，\n莫露刀兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "添设烟墩，\n严查水路！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "江上 · 暗潮渐近",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "长江水道与夏口城头 · 暮夜",
+      "setting_en": "The grey Yangtze before Baling at dusk and the wall of Xiakou at night: white-robed crews on merchant junks, a long line of sails in the mist, a distant unwarned city, a mood of silent approach and uneasy watch.",
+      "leave": "open pale river mist at the top-left of panel 1, open pale river mist at the lower-left of panel 1, open pale river sky at the upper-right of panel 2, and open dark night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall silent approach shot",
+          "desc": "Left tall panel, tall vertical shot on the wide grey Yangtze at dusk: at the left-center, Pan Zhang, a lean bold Wu officer in his thirties with a sharp face and bright steady eyes, wearing a plain white robe, wielding a short blade, stands at the bow of a merchant junk with one hand on a coil of rope that hides a short blade, his eyes fixed ahead; behind him dozens of merchant junks with white-robed crews row upriver in a long line, their plain solid cloth sails (no writing) catching the pale light; far ahead the low walls and sparse watchtowers of Baling emerge from the mist, with no warships on the water, and reeds and low hills line both banks. The top-left corner and the lower-left area of this panel are open pale river mist away from his face. Silent approach."
+        },
+        {
+          "pos": "right top, cold satisfaction shot",
+          "desc": "Right-top panel, medium close-up on a Wu flagship's raised deck. At the upper-right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre looks ahead with his long sabre held loosely behind his back, his wolf-like eyes calm and bright. Beside him a signalman raises a small signal baton, and behind them five hundred warships with plain dark sails follow in long ranks. The upper-right corner of this panel is open pale river sky away from his face. Cold satisfaction."
+        },
+        {
+          "pos": "right bottom, uneasy watch shot",
+          "desc": "Right-bottom panel, night shot on the wall of Xiakou fortress: at the lower-right, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd stands beside a stacked beacon pyre, looking toward the dark river where patrol boats drift with hooded lanterns; cold wind tugs at his cloak, and far off a faint line of pale sails glimmers in the mist. The lower-right corner below him is open dark night sky away from his face. Uneasy watch."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "商船队扮作商旅，\n沿江西上；吕蒙\n战船五百、水师\n三千随后接应。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "白衣在前，\n舟师随后；\n巴陵可取！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "潘璋",
+          "style": "round",
+          "text": "巴陵在望，\n无人察觉！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "荆州若醒，\n此计危矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "巴陵 · 黑云压城",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "巴陵城外江面与渡口 · 暮",
+      "setting_en": "The river before Baling at dusk under thickening black storm clouds: white-robed crews uncovering blades, merchant junks crowding the landing, dark warships looming out of the mist, a mood of hidden daggers and imminent storm.",
+      "leave": "open dark storm sky at the top-left of panel 1, open dark storm sky at the upper-right of panel 2, open pale river surf at the lower-left of panel 3, and open pale river mist at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, daggers revealed shot",
+          "desc": "Top-left panel, close shot on a merchant junk's deck at dusk: at the left-center, Pan Zhang, a lean bold Wu officer in his thirties with a sharp face and bright steady eyes, wearing a plain white robe, wielding a short blade, kicks open a hatch and pulls out a short blade, his face hard; around him white-robed men drag leather shields and short spears from fish baskets and coiled rope, and stacked jars and baskets crowd the deck. River wind flaps a plain solid cloth awning (no writing) overhead. The top-left corner of this panel is open dark storm sky away from his face. Daggers revealed."
+        },
+        {
+          "pos": "top right, looming armada shot",
+          "desc": "Top-right panel, wide shot on the river at dusk: five hundred Wu warships emerge from the mist behind the merchant fleet in long dark ranks, oars rising and falling together while a cold wind fills their sails like spreading black clouds; at the right edge, the lanterns of Baling's watchtowers flicker far ahead. The upper-right corner of this panel is open dark storm sky away from the ships. Looming armada."
+        },
+        {
+          "pos": "bottom left, surprise landing shot",
+          "desc": "Bottom-left panel, medium action shot at the Baling landing: at the left-center, Pan Zhang, a lean bold Wu officer in his thirties with a sharp face and bright steady eyes, wearing a plain white robe, wielding a short blade, leaps ashore with a short blade, followed by dozens of white-robed men charging up the wooden pier; ahead, a sleepy gate guard turns in alarm beneath the city wall, and river water surges around the pilings. The lower-left area of this panel is open pale river surf away from his face. Surprise landing."
+        },
+        {
+          "pos": "bottom right, storm about to break shot",
+          "desc": "Bottom-right panel, wide high-angle shot over Baling at dusk: at the lower-right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre stands on the prow of his flagship with his long sabre raised, his sharp tanned face lit by the last red glow as he looks toward the low city walls ahead. Behind him merchant junks and warships crowd the river, and plain dark red banners (plain solid cloth, no writing) snap in the wind under thick black clouds. The lower-right corner below him is open pale river mist away from his face. Storm about to break."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "白衣摇橹，暗藏\n刀兵；黑云压城，\n巴陵危在旦夕！",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "潘璋",
+          "style": "round",
+          "text": "到了巴陵，\n便取城池！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "潘璋",
+          "style": "round",
+          "text": "白衣卸去，\n直取城门！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.17463,
+            0.58398,
+            0.02482,
+            0.02474
+          ],
+          "tail_to": [
+            0.18658,
+            0.59635
+          ],
+          "xy": [
+            0.02206,
+            0.67057
+          ]
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "巴陵，已在\n掌握！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    }
+  ]
+}

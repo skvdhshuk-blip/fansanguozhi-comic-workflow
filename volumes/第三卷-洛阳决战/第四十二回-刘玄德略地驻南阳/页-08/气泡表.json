@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超割断襄陵许昌交通，\n徐晃困守半月，粮尽援绝，\n决意弃城北走新郑；马超\n沿路掘坑设伏，以待其出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐晃",
+      "text": "粮尽援绝，\n弃城北走，\n再图后举！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 407,
+      "y": 30,
+      "face": [
+        597,
+        170,
+        84,
+        109
+      ],
+      "tail": {
+        "to": [
+          640,
+          224
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "沿路掘坑，\n覆以残草，\n伏兵两翼！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 271,
+      "y": 640,
+      "face": [
+        177,
+        809,
+        80,
+        114
+      ],
+      "tail": {
+        "to": [
+          218,
+          866
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "赵云近在\n许昌，出救\n恐失根本！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 600,
+      "y": 783,
+      "face": [
+        837,
+        966,
+        92,
+        125
+      ],
+      "tail": {
+        "to": [
+          884,
+          1028
+        ]
+      }
+    }
+  ]
+}

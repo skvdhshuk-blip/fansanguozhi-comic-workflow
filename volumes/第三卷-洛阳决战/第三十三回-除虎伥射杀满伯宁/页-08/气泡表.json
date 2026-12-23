@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛诞允以全军归汉，\n但不袭同屯；诸葛瞻作\n书，诞赞此吾家千里驹；\n马超得书，分兵夜渡洛。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "函告马将军\n以全叔父\n高义！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 331,
+      "y": 290,
+      "face": [
+        342,
+        582,
+        102,
+        100
+      ],
+      "tail": {
+        "to": [
+          393,
+          632
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛诞",
+      "text": "全军归汉可\n袭同屯各军\n则不为也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 25,
+      "y": 581,
+      "face": [
+        132,
+        388,
+        92,
+        117
+      ],
+      "tail": {
+        "to": [
+          178,
+          447
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "天相汉室，\n驸马得全，\n速渡洛水！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 908,
+      "y": 783,
+      "face": [
+        765,
+        888,
+        62,
+        88
+      ],
+      "tail": {
+        "to": [
+          796,
+          932
+        ]
+      }
+    }
+  ]
+}

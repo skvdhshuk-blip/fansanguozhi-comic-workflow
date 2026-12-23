@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张昭率众开城迎降，\n张飞马超姜维入城，\n令下秋毫无犯；徐庶\n入府，器物尽送洛阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张飞",
+      "text": "元直有令，\n秋毫无犯！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "府中器物，\n尽送洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 100,
+      "y": 790,
+      "face": [
+        150,
+        994,
+        64,
+        84
+      ],
+      "tail": {
+        "to": [
+          182,
+          1036
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "晚节不终，\n何面目\n见桓王！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 755,
+      "y": 890,
+      "face": [
+        639,
+        914,
+        71,
+        97
+      ],
+      "tail": {
+        "to": [
+          674,
+          962
+        ]
+      }
+    }
+  ]
+}

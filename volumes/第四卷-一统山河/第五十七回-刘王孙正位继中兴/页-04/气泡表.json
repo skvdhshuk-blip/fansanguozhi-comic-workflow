@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰回阴山，追之不及；\n得王平手书，反复观览，\n怒气渐平，绕帐夜啸，\n声如鹤唳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李典",
+      "text": "十年生聚，\n北度阴山，\n再图报复！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 740,
+      "y": 60,
+      "face": [
+        630,
+        202,
+        58,
+        68
+      ],
+      "tail": {
+        "to": [
+          659,
+          236
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "国仇未报，\n欲进长城\n且不可得！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 326,
+      "y": 270,
+      "face": [
+        226,
+        404,
+        84,
+        104
+      ],
+      "tail": {
+        "to": [
+          268,
+          456
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "天祐汉室，\n未可与争！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 720,
+      "y": 800,
+      "face": [
+        596,
+        850,
+        80,
+        98
+      ],
+      "tail": {
+        "to": [
+          636,
+          899
+        ]
+      }
+    }
+  ]
+}

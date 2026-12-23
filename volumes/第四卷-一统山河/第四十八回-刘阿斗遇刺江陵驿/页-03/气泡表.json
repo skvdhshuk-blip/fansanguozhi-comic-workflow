@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛瞻一家乘舟东下，\n半月抵江陵驿；是夜\n瞻心神不宁，佩剑巡\n视，母亲黄夫人诫之。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "锦城公主",
+      "text": "婆婆神卜，\n可往问之。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 496,
+      "y": 55,
+      "face": [
+        570,
+        272,
+        72,
+        64
+      ],
+      "tail": {
+        "to": [
+          606,
+          304
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "心神不宁，\n必有缘故。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "天意难回，\n谨慎免祸！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 580,
+      "y": 1097,
+      "face": [
+        572,
+        950,
+        64,
+        90
+      ],
+      "tail": {
+        "to": [
+          604,
+          995
+        ]
+      }
+    }
+  ]
+}

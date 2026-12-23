@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延自责左翼不能\n越渑池一步；李严\n言须除许褚；姜维\n定下诱敌伏弩之计。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "渑池天险，\n许褚人豪；\n先除此人！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 340,
+      "face": [
+        879,
+        190,
+        94,
+        122
+      ],
+      "tail": {
+        "to": [
+          926,
+          250
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "许褚猛鸷，\n如何除之？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 378,
+      "y": 36,
+      "face": [
+        230,
+        185,
+        94,
+        107
+      ],
+      "tail": {
+        "to": [
+          277,
+          240
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "李将军诱\n许褚入谷，\n伏弩齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 226,
+      "y": 795,
+      "face": [
+        494,
+        902,
+        73,
+        89
+      ],
+      "tail": {
+        "to": [
+          531,
+          947
+        ]
+      }
+    }
+  ]
+}

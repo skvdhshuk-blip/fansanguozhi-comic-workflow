@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄夫人令二千五百\n彩绘壮士掠阵，\n蛮兵箭不能伤；\n王伉掠其粮草，孟获败走。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孟获",
+      "text": "管他神鬼，\n倾营出战，\n擒此妖兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "王伉",
+      "text": "蛮兵败退，\n取尽辎重！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 208,
+      "y": 780,
+      "face": [
+        122,
+        1012,
+        62,
+        66
+      ],
+      "tail": {
+        "to": [
+          153,
+          1045
+        ]
+      }
+    },
+    {
+      "speaker": "孟获",
+      "text": "且退三连海\n保命要紧，\n再作区处！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "虞汜兄弟抵桂阳境，\n遣细作入城侦探：\n只见市井熙攘，守军\n闲散，马谡游赏荷池。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马谡",
+      "text": "示敌以闲，\n诱其深入。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 890,
+      "y": 82,
+      "face": [
+        824,
+        319,
+        77,
+        86
+      ],
+      "tail": {
+        "to": [
+          864,
+          362
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "果如父言，\n速撤兵回\n番禺！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1044,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          277,
+          1113
+        ]
+      }
+    },
+    {
+      "speaker": "虞昺",
+      "text": "全师而出，\n不战而退，\n何以复命？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿见曹丕曹休首\n级，知己无退路；延津\n诸将同声誓死，懿决\n意全力先破黄忠。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张郃",
+      "text": "誓随都督，\n死守此城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 654,
+      "y": 112,
+      "face": [
+        704,
+        256,
+        86,
+        94
+      ],
+      "tail": {
+        "to": [
+          747,
+          303
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "愿与此城，\n同存同亡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 170,
+      "y": 232,
+      "face": [
+        148,
+        376,
+        70,
+        80
+      ],
+      "tail": {
+        "to": [
+          183,
+          416
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "全军突出，\n直扑黄忠！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 628,
+      "y": 752,
+      "face": [
+        590,
+        900,
+        88,
+        84
+      ],
+      "tail": {
+        "to": [
+          634,
+          942
+        ]
+      }
+    }
+  ]
+}

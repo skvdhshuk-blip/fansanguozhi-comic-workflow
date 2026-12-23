@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "锦城公主窥破纸鸢，\n缠住婆婆同往；\n黄夫人星冠霞帔，\n驾雷车腾空赴越隽。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "锦城公主",
+      "text": "如此神车，\n借往宜阳\n探望夫君！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 758,
+      "y": 17,
+      "face": [
+        886,
+        278,
+        50,
+        67
+      ],
+      "tail": {
+        "to": [
+          911,
+          312
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "速敛私心，\n勿误大事！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 279,
+      "y": 307,
+      "face": [
+        210,
+        545,
+        45,
+        67
+      ],
+      "tail": {
+        "to": [
+          232,
+          579
+        ]
+      }
+    },
+    {
+      "speaker": "吕凯",
+      "text": "来者莫非\n诸葛夫人？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 798,
+      "y": 790,
+      "face": [
+        848,
+        1045,
+        68,
+        72
+      ],
+      "tail": {
+        "to": [
+          882,
+          1081
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孙亮大恸，跃入海中；\n陆逊周泰凌统诸葛瑾\n顾雍等相率投海，宫\n眷将卒四五万人俱尽。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙亮",
+      "text": "天既亡我，\n何累生民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 50,
+      "face": [
+        181,
+        170,
+        34,
+        44
+      ],
+      "tail": {
+        "to": [
+          198,
+          192
+        ]
+      }
+    },
+    {
+      "speaker": "廖化",
+      "text": "收拢生还者\n打捞浮尸！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 30,
+      "y": 786,
+      "face": [
+        188,
+        927,
+        32,
+        40
+      ],
+      "tail": {
+        "to": [
+          210,
+          950
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛恪",
+      "text": "奉元帅令，\n以王礼葬\n故主！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 890,
+      "face": [
+        805,
+        960,
+        44,
+        40
+      ],
+      "tail": {
+        "to": [
+          827,
+          980
+        ]
+      }
+    }
+  ]
+}

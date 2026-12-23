@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙遣二万人还兖州，\n自率四万留濮阳；\n夷灶破釜，烧营出战，\n吴兵尽唱挽歌冲阵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "夷灶破釜，\n烧营出战！\n有进无退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 730,
+      "y": 300,
+      "face": [
+        592,
+        228,
+        70,
+        76
+      ],
+      "tail": {
+        "to": [
+          627,
+          266
+        ]
+      }
+    },
+    {
+      "speaker": "蒋钦",
+      "text": "愿从都督，\n决一死战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 80,
+      "y": 900,
+      "face": [
+        165,
+        1028,
+        86,
+        76
+      ],
+      "tail": {
+        "to": [
+          208,
+          1066
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "吴军已成\n致死之势，\n弓弩齐射！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

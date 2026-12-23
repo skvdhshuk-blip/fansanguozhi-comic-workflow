@@ -1,0 +1,829 @@
+{
+  "no": 28,
+  "folder": "第二十八回-张文远反攻围方城",
+  "title": "张文远反攻围方城",
+  "summary": "孔明预判张辽必反攻方城，庞统将计就计撤关张诱敌；马超轻骑夜袭郏鄏，关羽救至，张辽夜退。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "阌乡 · 孔明料敌",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阌乡汉军大营与宜阳军府 · 冬夜",
+      "setting_en": "A lamp-lit command tent in the Han camp at Wenxiang and a cold stone garrison hall at Yiyang in winter: campaign maps, bronze lamps, frost on bare hills and a pale moon, a mood of careful foresight and swift response.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the upper-right of panel 1, open pale tent wall at the lower-left of panel 2, and open pale night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide command shot",
+          "desc": "Top wide panel, medium-wide shot inside a lamp-lit command tent at night: at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan leans over a long table spread with a campaign map, holding a sealed letter in one hand while his feather fan rests in the other, his calm brow slightly furrowed; an inkstone, bamboo scrolls and a bronze lamp cast warm light across the map, and a plain red Shu banner (plain solid red cloth, no writing) hangs by the tent flap, stirring in the cold wind; the upper-right corner of this panel is open pale tent wall away from his face. Careful foresight."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot inside the same command tent: at the left-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan sits at the table writing a swift reply with a brush, his face calm and decisive; a kneeling messenger in dark armor waits with cupped fists at the edge of the lamplight; stacked scrolls, a bronze lamp and a small bronze tiger tally sit on the dark wood; the lower-left corner of this panel is open pale tent wall away from his face. Swift, exact command."
+        },
+        {
+          "pos": "bottom right, medium shot in a garrison hall",
+          "desc": "Bottom-right panel, medium shot inside a cold stone garrison hall at Yiyang at night: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands by a table holding a letter, his fierce eyes bright with eagerness; behind him a young Shu officer in pale armor studies a map, and torchlight from the courtyard shows riders tightening saddle girths; the lower-right corner of this panel is open pale night sky away from his face. Immediate resolve."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孔明接马超手书，\n知叶县新易张辽，\n料其必反攻方城，\n急书回示。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "张辽老将，\n持重敢战，\n必攻方城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "速函翼德，\n撤黄崔回护\n方城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "元帅所料，\n正合我意，\n即刻发兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "叶县 · 张辽起兵",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "叶县魏军军府、方城城头与南阳道 · 日",
+      "setting_en": "A grim Wei military hall at Ye County, the thin-held ramparts of Fangcheng and a dusty road in pale winter daylight: maps, spear racks, sparse banners and a vast advancing column, a mood of cold opportunity and swift attack.",
+      "leave": "open pale wall at the upper-left of panel 1, open pale sky at the upper-right of panel 2, open pale wall at the lower-left of panel 3, and open pale dusty sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel, medium shot inside a Wei military hall at Ye County: at the left-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd stands beside a wooden map table, one hand resting on the shaft of his halberd, his stern square face bright with cold satisfaction as a kneeling scout reports; maps, bamboo slips and a bronze lamp lie on the table, rows of dark spears along the wall behind; the upper-left corner of this panel is open pale wall away from his face. Cold delight."
+        },
+        {
+          "pos": "top right, wide shot on the ramparts",
+          "desc": "Top-right panel, wide shot on the ramparts of a small walled town in pale winter daylight: at the right-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd leans on the battlements with his serpent halberd, his round eyes glaring toward the horizon where two dusty columns of marching troops fade among bare hills; only a thin line of Shu soldiers guards the wall, plain red Shu banners (plain solid red cloth, no writing) snapping in the wind; the upper-right corner of this panel is open pale sky away from his face. Thinly held town."
+        },
+        {
+          "pos": "bottom left, medium two-shot",
+          "desc": "Bottom-left panel, medium shot inside the Wei hall: at the left-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd leans over the map table with one finger pressed on a marked town, his eyes cold and steady; beside him at the right, Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak nods with one hand on his sword; a bronze lamp, a tiger tally and bamboo slips lie across the map; the lower-left corner of this panel is open pale wall away from their faces. Shared resolve for the attack."
+        },
+        {
+          "pos": "bottom right, wide march shot",
+          "desc": "Bottom-right panel, wide march shot on a dusty road heading toward Fangcheng at dusk: at the right foreground, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd rides a dark warhorse with his halberd lifted, while Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak spurs his mount beside him; behind them a vast column of Wei cavalry and infantry with spears, ladders and plain dark banners (plain solid dark cloth, no writing) winds toward the hills, dust rising under the pale sky; the lower-right corner of this panel is open pale dusty sky away from his face. Swift, thunderous advance."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张辽接任叶县，细作\n报方城兵少；遂与曹仁\n起兵五万，星驰电掣\n来攻方城。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "关张已出，\n方城只余\n张飞一人！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "方城兵少，\n并力围攻，\n震动南阳！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "星驰电掣，\n直取方城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "方城 · 庞统定计",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "方城守府与伊阳道上 · 黄昏",
+      "setting_en": "The narrow stone hall of Fangcheng's garrison at dusk and a winding road near Yiyang in the fading light: rolled maps, a secret letter, hurrying messengers and columns of cavalry, a mood of a counter-plot swiftly set in motion.",
+      "leave": "open pale hall wall at the mid-left of panel 1, open pale dusk sky at the upper-right of panel 2, and open pale dusk sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium two-shot inside the stone hall of Fangcheng at dusk: at the left-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap holds up a letter with a shrewd smile, one finger raised as he speaks; beside him at the right, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd leans on his serpent halberd with a fierce grin, his eyes eager; a lamp-lit table with a map, a bronze seal and rolled scrolls stands behind them, and a narrow arrow slit shows a red dusk sky; the mid-left area of this panel is open pale hall wall away from their faces. Crafty confidence."
+        },
+        {
+          "pos": "right top, medium shot at a camp",
+          "desc": "Right-top panel, medium shot at a hillside camp at dusk: at the right-center, a young Shu general in dark red armor with a short beard reads a sealed order by torchlight, his eyes narrowing with understanding as he passes it to his companion; behind them soldiers quietly strike tents and lead horses into line, plain red Shu banners (plain solid red cloth, no writing) lowered in the twilight; the upper-right corner of this panel is open pale dusk sky away from his face. Silent, hurried withdrawal."
+        },
+        {
+          "pos": "right bottom, medium shot outside a camp",
+          "desc": "Right-bottom panel, medium shot outside a camp at Yiyang in the evening: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands holding a newly opened letter, his lion-shaped silver helmet and white plume catching the last amber light as he turns to give a sharp order; a young vanguard officer in dark armor with a long spear waits eagerly beside him, while Xiliang riders check their saddles behind; the lower-right corner of this panel is open pale dusk sky away from his face. Ready for a swift raid."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超书至，黄武崔颀奉令\n回城；庞统大喜，密令\n关兴张苞撤兵诱敌，\n请马超轻骑袭郏鄏。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "关兴",
+          "style": "round",
+          "text": "军师密令：\n连夜拔营，\n诱敌来追！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "将计就计，\n撤关张诱敌\n轻骑袭郏鄏",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "轻骑五千，\n随我夜袭\n郏鄏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "方城 · 张飞拒曹仁",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "方城外营与城下旷野 · 黄昏",
+      "setting_en": "The outer camp and earthen ramparts of Fangcheng at dusk: dust, horse lines, burning outer houses, massed spears and dark banners, a mood of ferocious clash and disciplined withdrawal.",
+      "leave": "open pale dusk sky at the upper-left of panel 1, open pale dusk sky at the upper-right of panel 2, open pale dust at the lower-left of panel 3, and open pale sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot before a camp gate",
+          "desc": "Top-left panel, wide shot before the wooden gate of a military camp at dusk: dark Wei columns under plain dark banners (plain solid dark cloth, no writing) spread across the plain and raise palisades opposite the camp; at the right-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands at the gate with his serpent halberd in hand, his round eyes blazing as he roars toward the enemy; the upper-left corner of this panel is open pale dusk sky away from the figures. Boiling anger."
+        },
+        {
+          "pos": "top right, medium shot on the plain",
+          "desc": "Top-right panel, medium shot on a dusty plain before the camp: at the right-center, Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak sits on a dark warhorse with his sabre raised, his broad face twisted in a mocking shout; behind him Wei cavalry line the ridge with spears and plain dark banners (plain solid dark cloth, no writing); the upper-right corner of this panel is open pale dusk sky away from his face. Arrogant challenge."
+        },
+        {
+          "pos": "bottom left, medium duel shot",
+          "desc": "Bottom-left panel, medium action shot on the battlefield: at the left-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd drives his dark warhorse forward with his serpent halberd sweeping in a wide arc, his black beard flying; at the right, Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak parries with his sabre, sparks flying from the clash; behind them soldiers of both armies shout amid thick dust; the lower-left corner of this panel is open pale dust away from their faces. Thunderous duel."
+        },
+        {
+          "pos": "bottom right, wide shot at a burning town gate",
+          "desc": "Bottom-right panel, wide shot at the town gate of Fangcheng at dusk: at the right-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap raises his hand to sound the gong as the outer camp and empty houses outside the wall burst into roaring flames, his face grim and composed; Shu soldiers file back through the gate in good order while, on the left plain, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd points his halberd and waves the Wei host toward the wall through smoke; the lower-right corner of this panel is open pale sky away from the faces. Controlled retreat."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹兵压营，张飞出战；\n曹仁纵马来斗，\n战四十余合，张辽抢城；\n庞统鸣金，焚寨入城。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹仁",
+          "style": "round",
+          "text": "张飞小子，\n今日拼个\n你死我活！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "曹仁匹夫！\n纳命来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "鸣金收兵，\n弃寨入城，\n固守待援！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "方城 · 围城阻援",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "方城城下与南阳道上 · 日",
+      "setting_en": "The besieged wall of Fangcheng in cold dusk light and the road from Nanyang: scaling ladders, arrow storms, smoke, then a Wei blocking line across the road, a mood of grinding siege and racing rescue.",
+      "leave": "open pale smoke at the mid-left of panel 1, open pale sky at the upper-right of panel 2, and open pale road sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide command shot",
+          "desc": "Top-left panel, medium-wide shot on a raised earth platform before a besieged town at dusk: at the left-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd stands with his halberd planted, his cool eyes fixed on the wall as he raises one hand to signal the assault; below the platform Wei soldiers haul scaling ladders and push siege shields toward the ramparts while volleys of arrows arc overhead; the mid-left area of this panel is open pale smoke away from his face. Ice-cold command."
+        },
+        {
+          "pos": "top right, wide assault shot",
+          "desc": "Top-right panel, medium-wide shot below the walls of a besieged town in cold dusk light: at the right-center, Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak waves his sabre on a dark warhorse as Wei soldiers swarm forward with scaling ladders, while arrows and stones rain from the ramparts and smoke rises from burning sheds; the upper-right corner of this panel is open pale sky away from his face. Relentless assault."
+        },
+        {
+          "pos": "bottom, wide rescue march",
+          "desc": "Bottom wide panel, wide shot on a dusty road winding from Nanyang toward Fangcheng: at the right-center, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade rides a tall red-brown warhorse at the head of ten thousand Shu soldiers, his great crescent blade carried upright and his long beard flowing in the wind; plain red Shu banners (plain solid red cloth, no writing) rise above spears and bow cases as dust trails behind the column, bare winter fields and distant hills under a heavy sky; the lower-right corner of this panel is open pale road sky away from his face. Urgent rescue march."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张辽围城三日不下，\n令曹仁督兵攻城，\n自领二万挡住南阳\n来路，迎击救兵。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹仁",
+          "style": "round",
+          "text": "三日不下，\n今日并力\n破城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "分兵二万，\n南阳路上\n候云长！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.3125,
+            0.1367
+          ],
+          "face": [
+            0.1544,
+            0.0977,
+            0.0414,
+            0.0423
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "方城告急，\n关某提兵\n一万来救！",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.7,
+            0.585
+          ],
+          "face": [
+            0.511,
+            0.6055,
+            0.0662,
+            0.0404
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "方城 · 阵前叙旧",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "方城数里外旷野 · 日暮",
+      "setting_en": "An open plain before the Wei blocking line near Fangcheng at sunset: two armies arrayed in long ranks, banners drooping in the wind, a mood of old friendship weighed against loyalty.",
+      "leave": "open pale dust at the mid-left of panel 1, open pale sky at the upper-right of panel 2, and open pale dusk sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium-wide two-shot on a dusty plain at sunset: at the left-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd sits on a dark warhorse with his halberd lowered across the saddle, his stern face grave and respectful; facing him at the right, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade sits on his tall red-brown warhorse with the great crescent blade upright, his long beard stirring in the wind; between them lie trampled earth and a few fallen arrows, while rows of Wei and Shu soldiers watch in tense silence under plain dark and plain red banners (plain solid cloth, no writing); the mid-left area of this panel is open pale dust away from their faces. Old friends on opposite sides."
+        },
+        {
+          "pos": "right top, medium close-up",
+          "desc": "Right-top panel, medium close-up: at the right-center, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade leans slightly forward in the saddle, his phoenix eyes narrowed with sorrow and reproach, his long black beard lifting in the evening breeze; behind him a blurred line of Shu spearmen and plain red banners (plain solid red cloth, no writing); the upper-right corner of this panel is open pale sky away from his face. Reproachful sorrow."
+        },
+        {
+          "pos": "right bottom, medium action shot",
+          "desc": "Right-bottom panel, medium action shot at dusk: at the right-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd presses his halberd against the descending great crescent blade of the red-faced Shu general, their horses shoulder to shoulder and dust rising around them, his square face set with stubborn resolve; behind them the front ranks of both armies clash amid drifting dust; the lower-right corner of this panel is open pale dusk sky away from his face. Reluctant but unyielding."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "云长兵至，张辽列阵相迎；\n两军阵前叙旧，十载相知，\n各为其主，战六十余合，\n约明日再战。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "文远！十载\n相知，何忍\n兵戎相见！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "各为其主，\n先公谊而\n后私情。",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.0303,
+            0.125
+          ],
+          "face": [
+            0.1103,
+            0.2767,
+            0.0515,
+            0.0573
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "君侯，明日\n再战如何？",
+          "size": 26,
+          "max_w": 170,
+          "xy": [
+            0.745,
+            0.505
+          ],
+          "face": [
+            0.625,
+            0.5534,
+            0.057,
+            0.0534
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "方城 · 张辽夜退",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "方城魏营、城头与守府 · 夜至黎明",
+      "setting_en": "The Wei camp at Fangcheng at night and the town wall at cold dawn: torchlight, empty earthworks, frost and thin mist, a mood of silent withdrawal and hard-won relief.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the upper-right of panel 1, open pale dawn sky at the lower-left of panel 2, and open pale hall wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide command shot in a tent",
+          "desc": "Top wide panel, medium-wide shot inside a torch-lit Wei tent at night: at the right-center, Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd stands over a low table with a map, one hand raised as he gives quiet orders, his stern face lit by a bronze lamp; across the table, Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak leans in with a grim nod; two officers with plumed helmets listen at the tent flap, torches flaring outside; the upper-right corner of this panel is open pale tent wall away from his face. Calm decision to vanish."
+        },
+        {
+          "pos": "bottom left, medium shot on a town wall",
+          "desc": "Bottom-left panel, medium shot on the wall of Fangcheng at cold dawn: at the left-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap grips the parapet and gazes at the empty plain, his shrewd face filled with admiration and regret; beside him at the right, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd leans forward with his halberd clenched, his brows lowered in anger as he stares at the deserted enemy camp; thin mist drifts over frost-white ground and abandoned palisades under a paling grey sky; the lower-left corner of this panel is open pale dawn sky away from their faces. Admiration and caution."
+        },
+        {
+          "pos": "bottom right, medium-wide shot in a garrison hall",
+          "desc": "Bottom-right panel, medium-wide shot inside the garrison hall of Fangcheng in the morning: at the right-center, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands with one hand resting on his great crescent blade, speaking gravely; before him, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd and Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap listen with cupped fists, a cold meal and a lamp on the table, and a narrow window showing the grey morning sky; the lower-right corner of this panel is open pale hall wall away from his face. Measured strategy."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张辽回营，料难敌夹击，\n乘夜全师而退，沿途设伏；\n天明城下无人，庞统叹其\n进如狂风、退如急电。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "内外夹攻，\n我军必败，\n乘夜退兵！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.53676,
+            0.09635,
+            0.05699,
+            0.05729
+          ],
+          "tail_to": [
+            0.5625,
+            0.14453
+          ],
+          "xy": [
+            0.64338,
+            0.02604
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "进如狂风，\n退如急电，\n真将才也！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.12408,
+            0.45573,
+            0.07169,
+            0.0638
+          ],
+          "tail_to": [
+            0.16176,
+            0.51758
+          ],
+          "xy": [
+            0.02206,
+            0.5612
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "且勿追赶，\n只牵制曹军\n于方城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "郏鄏 · 文鸯赚城",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "郏鄏城外道与城门 · 黄昏至夜",
+      "setting_en": "A dusty road leading to the walled town of Jiaru at dusk and its gate at night: feigned disorder, abandoned gear, firelight on the walls, a mood of deceit and sudden night assault.",
+      "leave": "open pale dusk sky at the upper-left of panel 1, open pale dusk sky at the upper-right of panel 2, open pale dusk sky at the lower-left of panel 3, and open dark night sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot on a road",
+          "desc": "Top-left panel, wide shot on a dusty road in fading afternoon light: Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, and another young Shu general wheel their horses and fall back in apparent disorder, their soldiers scattering cloaks, bundles and small gear along the road; behind them a long column of Wei cavalry gallops forward under plain dark banners (plain solid dark cloth, no writing), the front riders slowing to snatch up dropped bundles; the upper-left corner of this panel is open pale dusk sky away from the faces. Feigned rout."
+        },
+        {
+          "pos": "top right, medium shot on the road",
+          "desc": "Top-right panel, medium shot on the road: at the right-center, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre drives his dark warhorse forward with his sabre raised, his broad face flushed with hot temper as he urges the pursuit; beside him a worried staff officer in dark robes points back toward the distant town, vainly trying to warn him; dust and scattered bundles fill the road behind; the upper-right corner of this panel is open pale dusk sky away from his face. Reckless fury."
+        },
+        {
+          "pos": "bottom left, medium shot on a ridge",
+          "desc": "Bottom-left panel, medium shot on a low ridge near a walled town at dusk: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits on his white warhorse holding his silver spear across the saddle, his eyes fixed on the town gate below as he gives a quiet signal with one hand; down the road a column of riders in Wei-style dark armor rides toward the gate with Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, at its head, plain dark banners (plain solid dark cloth, no writing) carried low; the lower-left corner of this panel is open pale dusk sky away from his face. Silent trap closing."
+        },
+        {
+          "pos": "bottom right, dynamic night shot at a gate",
+          "desc": "Bottom-right panel, dynamic night shot at the gate of a walled town: at the right-center, Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, drives his spear through the gate guards, his face fierce, while his riders pour through the opening behind him; torches and a rising orange glow light the gate tower as defenders scramble to close the doors; the lower-right corner of this panel is open dark night sky away from his face. Gate stormed."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹洪中计，追出三十余里；\n马超令文鸯诈作曹兵，\n乘暮直抵郏鄏城下，\n一鼓夺门而入。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "彼军回救，\n虽诈何惧，\n追！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "文鸯先行，\n赚开城门！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "城门已破，\n随我杀入！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.72151,
+            0.70964,
+            0.06434,
+            0.04688
+          ],
+          "tail_to": [
+            0.75184,
+            0.7487
+          ],
+          "xy": [
+            0.8125,
+            0.65365
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "郏鄏 · 截击大胜",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "郏鄏城门与禹县道上 · 夜至晨",
+      "setting_en": "The burning gate of Jiaru at night and the road toward Yu County at dawn: firelight, exhausted Wei columns retreating, two silver spears breaking the march, a mood of sweeping victory and stern command.",
+      "leave": "open pale smoke at the mid-left of panel 1, open pale dawn sky at the upper-right of panel 2, and open pale dawn sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot on a road",
+          "desc": "Top-left panel, medium-wide shot on a dusty road at dawn: at the left-center, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre sits slumped on his dark warhorse with his sabre lowered, his broad face weary and bitter as he looks back; beside him a lean Wei commander in dark armor points ahead toward a distant county wall, rallying battered soldiers who trudge past with torn banners (plain solid dark cloth, no writing); the mid-left area of this panel is open pale smoke away from their faces. Bitter retreat."
+        },
+        {
+          "pos": "top right, dynamic sortie shot",
+          "desc": "Top-right panel, dynamic action shot at the gate of a walled town at dawn: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear bursts out of the gate on his white warhorse with his long silver spear leveled, his white lion cloak streaming; beside him a young vanguard officer in dark armor drives his spear into the flank of a marching Wei column, and behind them Xiliang cavalry pour out of the burning town; sparks and smoke swirl in the orange light as Wei soldiers scatter with overturned carts; the upper-right corner of this panel is open pale dawn sky away from his face. Crushing sortie."
+        },
+        {
+          "pos": "bottom, medium-wide shot in a courtyard",
+          "desc": "Bottom wide panel, medium-wide shot in the courtyard of the captured town in the morning: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands with his silver spear grounded, his face calm but grave as he speaks to two young Shu generals in dark red armor who bow their heads with cupped fists; behind them soldiers rest beside stacked spears and plain red Shu banners (plain solid red cloth, no writing), smoke still rising from the burnt gate tower; the lower-right corner of this panel is open pale dawn sky away from his face. Stern but generous command."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "毋丘俭死战，关张败走；\n马超俟其半过，开城夹击，\n曹军大溃，曹洪退守禹县。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "曹洪休走！\n马超在此！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "折损万余，\n退守禹县，\n再图后举！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.10294,
+            0.09896,
+            0.05699,
+            0.04427
+          ],
+          "tail_to": [
+            0.13051,
+            0.13672
+          ],
+          "xy": [
+            0.02206,
+            0.19531
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "曹洪不敢\n再出禹县，\n好生守城！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    }
+  ]
+}

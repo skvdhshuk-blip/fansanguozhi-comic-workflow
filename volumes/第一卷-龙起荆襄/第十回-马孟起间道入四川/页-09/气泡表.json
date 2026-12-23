@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操闻刘备得益州，\n带剑入宫逼帝；\n管宁在东海闻讯，\n愤而蹈海全节。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "先取陛下\n之头，后斩\n刘备之首！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 824,
+      "y": 18,
+      "face": [
+        761,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "管宁",
+      "text": "强臣震主，\n三纲绝矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        768,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          837
+        ]
+      }
+    },
+    {
+      "speaker": "管宁",
+      "text": "纵复汉室，\n其下功利，\n岂奉天子！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1379,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

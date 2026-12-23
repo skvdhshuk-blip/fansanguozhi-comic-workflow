@@ -1,0 +1,93 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹洪出城救曹仁，\n正遇张飞；庞统\n趁机督军攻三面，\n土囊叠上南城角。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张飞",
+      "text": "曹洪，某候\n你多时了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "土囊齐叠，\n先登者赏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 260,
+      "y": 730,
+      "face": [
+        146,
+        776,
+        34,
+        28
+      ],
+      "tail": {
+        "to": [
+          177,
+          789
+        ],
+        "max_length": 180
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "南门已开，\n杀入方城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 540,
+      "y": 920,
+      "face": [
+        745,
+        1036,
+        51,
+        46
+      ],
+      "tail": {
+        "to": [
+          785,
+          1052
+        ],
+        "max_length": 190
+      }
+    }
+  ]
+}

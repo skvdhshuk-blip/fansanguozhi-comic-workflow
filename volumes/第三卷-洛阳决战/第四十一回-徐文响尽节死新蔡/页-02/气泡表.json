@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云开城冲杀，严寿\n战韩当，廖化战周泰；\n马云騄助战，徐盛亲出，\n连战十余日，不分胜负。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "周泰",
+      "text": "六十余合，\n刀法已乱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马云騄",
+      "text": "廖将军休慌\n云騄来助战",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 160,
+      "y": 781,
+      "face": [
+        160,
+        924,
+        80,
+        95
+      ],
+      "tail": {
+        "to": [
+          199,
+          971
+        ]
+      }
+    },
+    {
+      "speaker": "徐盛",
+      "text": "赵云休走，\n再战百合！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 553,
+      "y": 1205,
+      "face": [
+        658,
+        971,
+        84,
+        99
+      ],
+      "tail": {
+        "to": [
+          699,
+          1021
+        ]
+      }
+    }
+  ]
+}

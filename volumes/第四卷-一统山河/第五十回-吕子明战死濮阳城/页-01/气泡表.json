@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "合肥、齐东捷报频至，\n孔明会诸将议大举\n进攻；徐庶献策：\n先全力破吕蒙。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐庶",
+      "text": "司马懿孤军\n可缓；吕蒙\n后路已断，\n宜先破之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "元直所言，\n正合吾意！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 390,
+      "face": [
+        140,
+        246,
+        70,
+        90
+      ],
+      "tail": {
+        "to": [
+          175,
+          291
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "张飞黄忠\n听令：全军\n并进，先破\n吕蒙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 720,
+      "y": 820,
+      "face": [
+        621,
+        968,
+        66,
+        100
+      ],
+      "tail": {
+        "to": [
+          654,
+          995
+        ]
+      }
+    }
+  ]
+}

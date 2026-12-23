@@ -1,0 +1,857 @@
+{
+  "no": 35,
+  "folder": "第三十五回-犯桂阳虞翻夜撤师",
+  "title": "犯桂阳虞翻夜撤师",
+  "summary": "虞翻奉命犯桂阳，卜知马谡有备，遣子探山无功，连夜撤师；马谡遣向充截敌归路；蒋琬掘坑设伏接龙桥，大破士燮，收复零陵。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "番禺 · 虞翻卜卦",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺郡衙后堂与萌渚岭山道 · 晨至暮",
+      "setting_en": "The rear hall of the governor's residence in Panyu on the southern coast at morning and a misty mountain road over Mengzhu Ridge at dusk: incense smoke, yarrow stalks, armored Yue soldiers, palm trees and sea mist, a mood of reluctant duty and dark foreboding.",
+      "leave": "open pale shrine wall at the upper-right of panel 1, open pale courtyard floor at the lower-left of panel 2, and open pale dusk mist at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide shot in a rear hall",
+          "desc": "Top wide panel. Wide shot inside a quiet rear hall in Panyu: at the right-center, a lean sharp-eyed Wu governor in his fifties with a grey-streaked beard, wearing a dark red official robe and a black cap, kneels before a bronze incense burner with a bundle of yarrow stalks in his hands, incense smoke curling upward; an unrolled pale silk cloth marked with six simple black divination lines lies on the floor before him, and beyond an open lattice window lie palm trees, tiled roofs and a distant harbor with a departing ship. The upper-right area of this panel is open pale shrine wall away from his face. Divining a doubtful campaign."
+        },
+        {
+          "pos": "bottom left, medium-wide shot in the courtyard",
+          "desc": "Bottom-left panel. Medium-wide shot in the courtyard of the governor's residence at morning: at the left-center, the lean Wu governor in a dark red robe and black cap stands before four young commanders in dark armor, each holding a spear, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, while behind them ranks of Yue soldiers in rattan and dark leather armor with round shields fill the courtyard; banana trees and a tiled gate frame the scene. A single plain dark banner (plain solid dark cloth, no writing) hangs beside the gate. The lower-left corner of this panel is open pale courtyard floor away from his face. Four sons, eight thousand men."
+        },
+        {
+          "pos": "bottom right, wide shot on a mountain road",
+          "desc": "Bottom-right panel. Wide shot at dusk on a steep mountain road crossing Mengzhu Ridge: at the lower right, four young Yue commanders in dark armor, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, ride at the head of a long column of soldiers winding up through misty forested hills, their spears and round shields catching the last light; a few plain dark banners (plain solid dark cloth, no writing) droop in the damp air, and deep green ridges fade into the southern haze. The lower-right corner below him is open pale dusk mist away from his face. Into the mountains."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "虞翻谪守番禺，\n政声大著；孙权\n命其出兵攻取\n桂阳，翻虔卜一卦。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "虞翻",
+          "style": "round",
+          "text": "桂阳路远，\n马谡多谋，\n出师必败！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "虞翻",
+          "style": "round",
+          "text": "八千人马，\n四子分领，\n越萌渚岭！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "父命谨慎，\n先遣细作\n入桂阳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.86581,
+            0.78906,
+            0.03309,
+            0.02734
+          ],
+          "tail_to": [
+            0.88235,
+            0.80273
+          ],
+          "xy": [
+            0.82169,
+            0.89779
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "番禺 · 临行诫子",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "番禺郡衙庭院与萌渚岭 · 日暮",
+      "setting_en": "The courtyard of the governor's residence in Panyu and the road over Mengzhu Ridge at dusk: an old governor instructing four armored sons, bowed young commanders, misty southern mountains, a mood of solemn warning and filial obedience.",
+      "leave": "open pale hall wall at the upper-left of panel 1, open pale courtyard wall at the upper-right of panel 2, open pale courtyard floor at the lower-left of panel 3, and open pale dusk sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel. Medium shot in the courtyard of the governor's residence at Panyu: at the left-center, the lean sharp-eyed Wu governor in a dark red official robe and black cap raises one hand as he instructs his four sons; the four young commanders in dark armor and leather helmets, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, stand in a row at the right, listening with grave faces; a banana tree and a carved gate post frame the courtyard. The upper-left corner of this panel is open pale hall wall away from his face. A father's hard-won warning."
+        },
+        {
+          "pos": "top right, medium shot of four sons",
+          "desc": "Top-right panel. Medium shot of the four young Yue commanders: they bow together with cupped fists, their dark armor dusty and their faces determined; the eldest at the center-right is Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, and behind them eight thousand Yue soldiers stand in loose ranks with spears and round shields under plain dark banners (plain solid dark cloth, no writing). The upper-right corner of this panel is open pale courtyard wall away from their faces. Obedient and uneasy."
+        },
+        {
+          "pos": "bottom left, medium shot at the gate",
+          "desc": "Bottom-left panel. Medium shot at the courtyard gate at dusk: at the left-center, the lean governor points toward the dark southern mountains beyond the gate as he speaks, his face stern; his four sons listen around him, and a groom holds the bridle of a shaggy mountain horse behind. The lower-left corner of this panel is open pale courtyard floor away from his face. Caution before ambition."
+        },
+        {
+          "pos": "bottom right, wide shot on the ridge road",
+          "desc": "Bottom-right panel. Wide shot at dusk on the mountain road below Mengzhu Ridge: at the lower right, the four young commanders, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, ride at the head of a column of Yue troops filing up a narrow trail between dark ferns and tall pines; mist gathers in the valleys, and a few plain dark banners (plain solid dark cloth, no writing) hang limp in the damp air. The lower-right corner below him is open pale dusk sky away from his face. Into the wild south."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "虞翻谕四子：\n马谡多谋，千里袭人\n必败；先遣细作探\n桂阳虚实，再定进退。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "虞翻",
+          "style": "round",
+          "text": "桂阳有备，\n方可一战；\n无备是诱我",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "虞翻",
+          "style": "round",
+          "text": "蛮峒若动，\n便可乘夜\n撤兵回师，\n勿争旦夕！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.15257,
+            0.64193,
+            0.05147,
+            0.06771
+          ],
+          "tail_to": [
+            0.18015,
+            0.67383
+          ],
+          "xy": [
+            0.02206,
+            0.50651
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "谨遵父命，\n先探虚实，\n再图进兵！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.84467,
+            0.76042,
+            0.03676,
+            0.03125
+          ],
+          "tail_to": [
+            0.86213,
+            0.77799
+          ],
+          "xy": [
+            0.82169,
+            0.86589
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "桂阳 · 马谡设伏",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "桂阳郡衙、城门与都庞山隘 · 晨",
+      "setting_en": "The governor's hall in Guiyang, its city gate and the forested pass of Dupang in daylight: maps, quiet orders, soldiers slipping into mountain forests, hidden crossbows, a mood of feigned calm and patient ambush.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale cliff sky at the upper-right of panel 3, open pale hall wall at the upper-left of panel 1, and open pale forest shade at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel. Medium shot inside the governor's hall in Guiyang: at the left-center, Ma Su, a clever young Shu advisor in his thirties with a clear fair face, bright quick eyes, a clean-shaven face and black hair in a topknot with a black cap, wearing a dark blue scholar's robe, leans over a wall map with one finger on a mountain pass, his eyes calm and shrewd as he gives orders; two young officers in dark armor bow before him. The top-left corner of this panel is open pale hall wall away from his face. The upper-left side is open pale hall wall. Quiet confidence."
+        },
+        {
+          "pos": "bottom left, wide shot at the city gate",
+          "desc": "Bottom-left panel. Wide shot at the city gate of Guiyang in the morning: at the left-center, two tall young officers in dark armor and steel helmets ride side by side at the head of two columns of three thousand soldiers each, moving toward the eastern hills; the high earthen wall and gate tower rise behind them, and plain red banners (plain solid red cloth, no writing) lift above the marching ranks. The lower-left corner of this panel is open pale dawn road away from their faces. Quiet deployment."
+        },
+        {
+          "pos": "right, tall shot of a forested pass",
+          "desc": "Right tall panel. Tall vertical shot of a deep forested mountain pass near Dupang Ridge in daylight: on the high cliff top at the right, a stocky young Shu officer in dark armor, his steel helmet covered with foliage and a short bow in his hand, crouches behind a rock and points down at the narrow road far below; among the pines near the bottom right, another young officer with a heavy crossbow signals to hidden soldiers lying among ferns and boulders, their armor covered with branches; the winding road at the bottom is quiet and bare of any column. Through the trees a few plain red banners (plain solid red cloth, no writing) hang still. The upper-right corner of this tall panel is open pale cliff sky away from the faces. The lower-right side among the dark foliage is open pale forest shade. Ambush waiting in silence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马谡探知吴兵犯境，\n暗备城守而不张皇，\n令糜威向充各领\n三千，先据都庞萌渚。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "糜威",
+          "style": "round",
+          "text": "藏兵山谷，\n待其深入，\n截其归路！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "马谡",
+          "style": "round",
+          "text": "吴兵若来，\n诱其深入；\n吾自当其前",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "向充",
+          "style": "round",
+          "text": "但听号令，\n据险夹击！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "边境 · 细作探虚实",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "桂阳边境吴营与桂阳城龙潭 · 日",
+      "setting_en": "A field tent on the Guiyang border, the bustling streets of Guiyang and a lotus pond outside the city in bright daylight: a scout reporting, calm townsfolk, a scholar boating among lotuses with wine, a mood of suspicion and deliberate ease.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale pond water at the upper-right of panel 2, open pale tent wall at the lower-left of panel 3, and open pale tent wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot in a field tent",
+          "desc": "Top-left panel. Medium shot inside a field tent on the Guiyang border: four young Yue commanders in dark armor and leather helmets, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, gather around a low map table, leaning in as a disguised scout in a coarse brown tunic kneels and reports; a hanging lantern, spears and round shields lean against the tent wall, and the tent flap shows a strip of green hills outside. The top-left corner of this panel is open pale tent wall away from their faces. Suspicious quiet."
+        },
+        {
+          "pos": "top right, medium-wide shot in sunlit Guiyang",
+          "desc": "Top-right panel. Medium-wide shot in sunlit Guiyang: at the upper right, Ma Su, a clever young Shu advisor in his thirties with a clear fair face, bright quick eyes, a clean-shaven face and black hair in a topknot with a black cap, wearing a dark blue scholar's robe, sits in a small pleasure boat on a lotus pond beside the city wall, raising a wine cup and laughing among broad lotus pads; beyond the pond at the left, a busy market street is crowded with townsfolk carrying baskets and a few soldiers strolling unhurriedly through the stalls; willows, white walls and tiled roofs shimmer in the warm light. The upper-right edge of this panel is open pale pond water away from his face. Deliberate ease."
+        },
+        {
+          "pos": "bottom left, medium shot in the border tent",
+          "desc": "Bottom-left panel. Medium shot back in the border tent: at the left-center, the eldest, Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, turns to his three brothers with a determined gesture, his face convinced; the others stand around the map table, one frowning; the lantern throws warm light on the tent wall. The lower-left corner of this panel is open pale tent wall away from his face. The father's warning confirmed."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Bottom-right panel. Medium close-up: at the lower right, the youngest commander, a hot-eyed young man in dark iron armor, grips his spear and jabs a finger toward the tent flap, his face flushed with frustration; the other brothers stand blurred behind him. The lower-right corner below him is open pale tent wall away from his face. Rash pride."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "虞汜兄弟抵桂阳境，\n遣细作入城侦探：\n只见市井熙攘，守军\n闲散，马谡游赏荷池。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马谡",
+          "style": "round",
+          "text": "示敌以闲，\n诱其深入。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.75827,
+            0.20833,
+            0.07169,
+            0.05599
+          ],
+          "tail_to": [
+            0.79412,
+            0.23568
+          ],
+          "xy": [
+            0.81801,
+            0.05339
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "果如父言，\n速撤兵回\n番禺！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "虞昺",
+          "style": "round",
+          "text": "全师而出，\n不战而退，\n何以复命？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "桂阳境 · 议搜山",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "桂阳边境吴营与山口林道 · 日暮",
+      "setting_en": "A tense council around a map table in a field tent on the Guiyang border and the edge of a dark forest at dusk: armored brothers arguing, disguised scouts slipping into the trees, a mood of doubt and cautious probing.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the upper-right of panel 2, open pale wall at the mid-left of panel 1, and open pale dusk forest at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the border tent",
+          "desc": "Top-left panel. Medium shot inside the border tent at dusk: at the left-center, the hot-eyed youngest commander in dark iron armor lowers his head with a reluctant frown, one hand loosening on his spear; his three brothers, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, stand around the map table behind him; a lantern, horn cups and a sheathed sword rest on the table, and the tent wall glows warm. The top-left corner of this panel is open pale tent wall away from his face. The mid-left side is open pale wall. Reluctant caution."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel. Medium close-up: at the right-center, Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, lifts one finger as he counts off his reasons, his face cool and firm; a lantern glows against the tent wall behind him. The upper-right corner of this panel is open pale tent wall away from his face. Hard-won caution."
+        },
+        {
+          "pos": "bottom, wide shot at the forest edge",
+          "desc": "Bottom wide panel. Wide shot at dusk on the edge of the forested hills: at the right-center, Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, points toward a dark mountain path while thirty scouts in coarse country clothes slip past him into the trees with baskets and axes, their faces watchful; behind them the Yue camp fires and plain dark banners (plain solid dark cloth, no writing) stand against the violet dusk. The lower-right area of this panel is open pale dusk forest away from his face. Probing the silence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "虞汜力主先探虚实：\n若马谡有备，必是\n诱兵，山中恐藏伏；\n众兄弟议定搜山三日。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "马谡有谋，\n此必诱我；\n山中恐有\n伏兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "虞昺",
+          "style": "round",
+          "text": "便依四兄，\n先搜三日\n再进！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.34467,
+            0.15625,
+            0.04412,
+            0.04688
+          ],
+          "tail_to": [
+            0.36673,
+            0.17969
+          ],
+          "xy": [
+            0.31801,
+            0.02865
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "三十精卒，\n扮作乡民，\n入山探虚实",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.58456,
+            0.69271,
+            0.0386,
+            0.04036
+          ],
+          "tail_to": [
+            0.60386,
+            0.71289
+          ],
+          "xy": [
+            0.58824,
+            0.54036
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "桂阳境 · 夜撤师",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "桂阳边境吴营与回番禺山道 · 黄昏至夜",
+      "setting_en": "A border camp at dusk and a mountain road at night: an exhausted scout gasping out his tale, four young commanders trading looks of dread, a silent withdrawal under starlight, a mood of narrow escape.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the upper-right of panel 2, open pale tent floor at the mid-left of panel 1, and open pale night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall shot in the border camp",
+          "desc": "Left tall panel. Medium-wide shot in the border camp at dusk: at the left-center, Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, lets out a held breath, one hand on his sword hilt; at the right, the hot-eyed youngest commander in dark iron armor bows his head, his face shamed; behind them a ragged scout in a torn brown tunic is helped away by two soldiers, and horses and tents stretch into the dusk. The top-left corner of this panel is open pale tent wall away from the faces. The mid-left side is open pale tent floor. Narrow escape."
+        },
+        {
+          "pos": "right top, tight medium close-up",
+          "desc": "Right-top panel. Tight medium close-up: at the upper-right, the ragged scout kneels on one knee, his face streaked with dirt and his eyes wide with terror as he gasps out his report, one trembling hand raised; dark forest shadows and a strip of dim dusk sky fill the background. The upper-right corner of this panel is open pale tent wall away from his face. Terror in the hills."
+        },
+        {
+          "pos": "right bottom, wide night shot on a ridge road",
+          "desc": "Right-bottom panel. Wide night shot on the mountain road behind the border camp: at the lower right, the four young commanders, the eldest of them Yu Si, a lean young Yue commander in his twenties with a narrow clever face, calm eyes, a clean-shaven face and black hair in a topknot, wearing dark red armor and a leather helmet, wielding a long spear, ride at the head of the Yue column retreating south under cold stars, their torches half-shuttered and their faces grim; the dark ranks wind away along the ridge under plain dark banners (plain solid dark cloth, no writing), and the camp fires dwindle behind them. The lower-right corner below him is open pale night sky away from his face. Silent withdrawal."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三日已满，惟一流卒\n逃回，报称山中\n遍是汉兵；虞汜\n急令连夜撤军回番禺。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "探卒",
+          "style": "round",
+          "text": "山里尽伏兵\n同伴皆被擒\n惟我逃回！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "幸未入险，\n全军而返\n为上！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "虞汜",
+          "style": "round",
+          "text": "连夜撤兵，\n不得声张！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.68842,
+            0.7513,
+            0.0432,
+            0.03776
+          ],
+          "tail_to": [
+            0.70956,
+            0.77018
+          ],
+          "xy": [
+            0.80882,
+            0.67448
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "湘水 · 蒋琬临敌",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "桂阳郡衙、郴州山道与零陵接龙桥 · 日暮至夜",
+      "setting_en": "The governor's hall in Guiyang, a dusty road through the hills and a torchlit bridge before Lingling at night: a surprised scholar receiving news, fast cavalry, a bridge bristling with Wu spears, a mood of swift retribution.",
+      "leave": "open pale hall wall at the upper-left of panel 1, open pale dusk sky at the upper-right of panel 2, open pale tent wall at the lower-left of panel 3, and open pale night riverbank at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel. Medium shot inside the governor's hall in Guiyang: at the left-center, Ma Su, a clever young Shu advisor in his thirties with a clear fair face, bright quick eyes, a clean-shaven face and black hair in a topknot with a black cap, wearing a dark blue scholar's robe, sits behind a desk, one hand just lowered from his chin, his face lit with surprised admiration as he gives orders to two officers bowing at the right; a bronze lamp and bamboo slips lie on the desk, and sunlight falls through a lattice window. The upper-left corner of this panel is open pale hall wall away from his face. Admiring a worthy foe."
+        },
+        {
+          "pos": "top right, wide shot on a hill road",
+          "desc": "Top-right panel. Wide shot at dusk on a dusty road through the hills east of Chenzhou: at the right-center, a husky young Shu officer in dark armor and a steel helmet rides at the head of a fast column of infantry carrying spears and rations, his face urgent; plain red banners (plain solid red cloth, no writing) stream over the ranks, and a pale moon rises above the dark ridge. The upper-right corner of this panel is open pale dusk sky away from his face. Hurrying to cut the enemy's retreat."
+        },
+        {
+          "pos": "bottom left, medium shot in a camp tent",
+          "desc": "Bottom-left panel. Medium shot inside a camp tent on Huangshi Ridge at night: at the left-center, a composed Shu governor in his forties with a short beard, wearing a dark blue official robe and a black cap over light armor, points at a river line on a map as he gives an order to a young officer in dark red armor standing at the right; a tall candle and a bronze lamp light the tent. The lower-left corner of this panel is open pale tent wall away from his face. Cutting the rear road."
+        },
+        {
+          "pos": "bottom right, wide night shot at a bridge",
+          "desc": "Bottom-right panel. Wide night shot at Jielong Bridge outside Lingling: at the lower right, a young Shu vanguard officer in dark red armor and a steel helmet rides up to the north bank and points toward the bridge, where a Wu camp blazes with torches south of the water and Wu soldiers stand thick along the span under plain dark banners (plain solid dark cloth, no writing); the dark river slides past, and the walls of Lingling rise in the distance. The lower-right corner below him is open pale night riverbank away from his face. A bridge barred by spears."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马谡惊虞翻先见，\n令糜威守都庞，\n向充出郴州截士燮\n归路；蒋琬亦下零陵。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马谡",
+          "style": "round",
+          "text": "虞翻知易，\n算我必防，\n故全军而返",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "蒋琬",
+          "style": "round",
+          "text": "蒋珪引兵，\n沿湘直上，\n出黄沙河\n截其后路！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.13235,
+            0.64128,
+            0.09559,
+            0.07812
+          ],
+          "tail_to": [
+            0.19761,
+            0.67708
+          ],
+          "xy": [
+            0.24816,
+            0.51432
+          ]
+        },
+        {
+          "speaker": "周翼",
+          "style": "round",
+          "text": "吴兵凭桥\n拒守，阻我\n前军！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "接龙桥 · 空营掘坑",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "零陵接龙桥与蒋琬空营 · 夜",
+      "setting_en": "Jielong Bridge before Lingling at night and a dark camp behind it: torchlit Wu ranks, a lone Han commander studying the bridge, soldiers digging a long pit, a mood of trap laid and bait taken.",
+      "leave": "open pale night sky at the top-left of panel 1, open pale night sky at the upper-right of panel 1, open pale firelit ground at the lower-left of panel 2, and open pale night darkness at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide night shot at the bridge",
+          "desc": "Top wide panel. Wide night shot at Jielong Bridge outside Lingling: at the right-center, a composed Shu governor in his forties with a short beard, wearing a dark blue robe over light armor and a black cap, sits on a bay horse on the north bank with one hand pointing across the river; across the span, a Wu camp glows with torches and crowded spears beneath plain dark banners (plain solid dark cloth, no writing), while the bridge itself lies narrow and dark between the two banks. The upper-right area of this panel is open pale night sky away from his face. Reading the ground before battle."
+        },
+        {
+          "pos": "bottom left, medium shot inside the Shu camp",
+          "desc": "Bottom-left panel. Medium shot inside the Shu camp near the bridge at night: at the left-center, a young Shu officer in dark red armor and a steel helmet rises with cupped fists, his face determined as he takes the order; at the right, the composed governor in a dark blue robe over light armor points toward the dark hills; behind them soldiers shovel a long shallow pit across the camp ground, torches flaring. The lower-left area of this panel is open pale firelit ground away from his face. A trap within a trap."
+        },
+        {
+          "pos": "bottom right, night shot at the camp gate",
+          "desc": "Bottom-right panel. Night shot at the gate of the Shu camp: at the lower right, two Wu generals in dark armor, a burly bearded man in front and a tall lean officer behind, push through the broken camp gate at the head of a crowd of dare-to-die soldiers and five thousand men, their faces tense and greedy in the torchlight; inside, the camp stands dark and still, with a black pit yawning just beyond the gate. The lower-right corner below him is open pale night darkness away from his face. Into the trap."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "蒋琬亲巡桥北，料吴兵\n当夜劫营；密令周翼\n黄英分袭两翼，营中\n先掘长坑，移兵入山。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "蒋琬",
+          "style": "round",
+          "text": "吴兵远来，\n利在速战，\n今夜必来\n劫我空营！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "周翼",
+          "style": "round",
+          "text": "末将领命，\n三更潜出\n敌后！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.10662,
+            0.66406,
+            0.06434,
+            0.05599
+          ],
+          "tail_to": [
+            0.13879,
+            0.69206
+          ],
+          "xy": [
+            0.10478,
+            0.5026
+          ]
+        },
+        {
+          "speaker": "曹容",
+          "style": "round",
+          "text": "营中无灯，\n莫非中计？\n快退！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "九嶷山 · 士燮授首",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "零陵空营、城东与九嶷山下 · 夜至晨",
+      "setting_en": "A night ambush at an abandoned camp and the foot of Jiuyi Mountain in grey morning light: crossbow bolts, routing troops, a desperate last stand, a mood of collapse and retribution.",
+      "leave": "open pale night darkness at the top-left of panel 1, open pale night smoke at the upper-right of panel 2, open pale night wall at the mid-left of panel 1, and open pale dawn mist at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, night shot at the broken camp",
+          "desc": "Top-left panel. Night shot on the dark road outside the broken Shu camp: at the left-center, a plump aging Wu governor in a dark red official robe over light armor and a black cap spurs a horse east in flight, his face ashen, while a wounded general staggers beside him and Han soldiers sweep through the smoking camp behind; the distant walls of Lingling glow with watchfires under the night sky. The top-left corner of this panel is open pale night darkness away from his face. The mid-left side is open pale night wall. Rout in the dark."
+        },
+        {
+          "pos": "top right, dynamic night ambush shot",
+          "desc": "Top-right panel. Dynamic night shot at the hills flanking the camp: torches flare along both slopes as Han crossbowmen in dark armor rise from the rocks and loose a storm of bolts into the crowded Wu troops below, who stumble and fall back across the pit; a young Shu officer in dark red armor and a steel helmet stands on a boulder at the right with his sword raised, urging the attack. The upper-right corner of this panel is open pale night smoke away from his face. Trap sprung."
+        },
+        {
+          "pos": "bottom, wide shot at the foot of Jiuyi Mountain",
+          "desc": "Bottom wide panel. Wide shot at the foot of Jiuyi Mountain in cold morning light: at the right-center, a husky young Shu officer in dark armor and a steel helmet rides forward at the head of a blocking line of Han troops, his spear leveled, beneath plain red banners (plain solid red cloth, no writing); at the left, the aging Wu governor stands beside his exhausted horse, his men hemmed in by Han cavalry, a young Wu general just struck down by a blade; the governor draws his sword toward his own throat, his face despairing. The right side of this panel is open pale dawn mist away from his face. The last road closed."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "蒋琬诱敌入空营，\n两翼伏兵齐出，\n弩箭如雨；士燮弃营\n东走，至九嶷山下被围。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "黄英",
+          "style": "round",
+          "text": "伏兵四起，\n休教走脱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.78676,
+            0.13021,
+            0.06066,
+            0.04167
+          ],
+          "tail_to": [
+            0.80882,
+            0.15104
+          ],
+          "xy": [
+            0.82169,
+            0.19531
+          ]
+        },
+        {
+          "speaker": "士燮",
+          "style": "round",
+          "text": "援兵已断，\n孤城难守，\n且走苍梧！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.18199,
+            0.16016,
+            0.05699,
+            0.02995
+          ],
+          "tail_to": [
+            0.20956,
+            0.17448
+          ],
+          "xy": [
+            0.29412,
+            0.01172
+          ]
+        },
+        {
+          "speaker": "向充",
+          "style": "round",
+          "text": "士燮休走！\n三将并力\n擒之！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.54412,
+            0.67708,
+            0.05147,
+            0.04427
+          ],
+          "tail_to": [
+            0.56985,
+            0.69922
+          ],
+          "xy": [
+            0.65809,
+            0.53255
+          ]
+        }
+      ]
+    }
+  ]
+}

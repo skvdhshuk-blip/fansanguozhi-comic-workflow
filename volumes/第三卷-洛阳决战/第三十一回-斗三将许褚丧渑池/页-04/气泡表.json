@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日李严斜掠直取\n渑池，许褚弃魏延\n来追；李严且战且退，\n引许褚至邙山谷口。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "许褚！你已\n走到死地，\n还不投降？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "许褚",
+      "text": "败将休走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 322,
+      "y": 508,
+      "face": [
+        152,
+        503,
+        43,
+        48
+      ],
+      "tail": {
+        "to": [
+          174,
+          528
+        ]
+      }
+    },
+    {
+      "speaker": "曹真",
+      "text": "恐有埋伏，\n自领兵出城\n接应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 702,
+      "y": 1137,
+      "face": [
+        760,
+        950,
+        43,
+        64
+      ],
+      "tail": {
+        "to": [
+          782,
+          981
+        ]
+      }
+    }
+  ]
+}

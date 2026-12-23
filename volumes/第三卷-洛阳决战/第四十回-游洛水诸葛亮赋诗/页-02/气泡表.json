@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰徐晃袭取登封，\n关索败走郏鄏；司马懿\n自担失地之罪，归功二将。\n曹操手诏慰勉，令立二营。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "仲达善守，\n任城能军，\n东事已有\n转机！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "一鼓而下，\n登封已取！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 320,
+      "y": 66,
+      "face": [
+        167,
+        259,
+        65,
+        96
+      ],
+      "tail": {
+        "to": [
+          200,
+          307
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "曹彰左营，\n李典右营，\n懿自守城。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "蔡瑁书约蔡中蔡和举事，\n被赵云细作截获；赵云亲入\n其帐搜出密信，立斩二人，\n首级号令船头。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "令兄书信，\n取出与某\n一观！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "通敌之贼，\n留你不得！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "敢动者死！\n飞檄向宠，\n进防沔阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 915,
+      "y": 1050,
+      "face": [
+        834,
+        877,
+        75,
+        67
+      ],
+      "tail": {
+        "to": [
+          885,
+          940
+        ],
+        "max_length": 220
+      }
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "no": 59,
+  "folder": "第五十九回-马孟起衣锦返西凉",
+  "title": "马孟起衣锦返西凉",
+  "summary": "马超奉诏还镇武威，轻骑建业会妹，许昌祭父、惠陵哭陵，满朝饯送，衣锦西归；曹彰阴山见题诗，寻得曹植，兄弟绝塞重逢。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "淮阴 · 马岱传诏",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "淮阴帅府 · 晨",
+      "setting_en": "The main hall of the Huaibei military headquarters in Huaiyin at morning: a lacquered incense table with tall candles, an opened silk edict, rows of armored generals and harsh white daylight through the door, a mood of solemn joy and gratitude.",
+      "leave": "open pale hall wall at the top-left and upper-right of panel 1, open pale hall wall at the lower-left of panel 2, and open pale hall wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide headquarters edict shot",
+          "desc": "Top wide panel, wide establishing shot in the main hall of the Huaibei military headquarters at Huaiyin: at the center, an incense table draped in dark cloth holds two tall candles and an opened silk edict; at the right-center, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre stands beside the table holding the edict high and reading it aloud; before him at the center-left, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels on one knee in full armor with his head bowed and his hands raised to receive the order, his white lion cloak spread on the floor; at the left edge, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, with a dark cloak over his armor, leads a row of officers standing at attention; spears and solid dark standards with no writing line the timber walls, bright morning light pours through the open door. The upper-left corner and the upper-right area of this panel are open pale hall wall away from the faces. An imperial order reaches the frontier army."
+        },
+        {
+          "pos": "bottom left, medium thanksgiving shot",
+          "desc": "Bottom-left panel, medium shot before the incense table: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear bows deeply toward the north with his hands clasped and tears of gratitude in his fierce bright eyes, his silver armor catching the candle glow; behind him the smoking incense burner, the folded silk edict and the tall candles sit on the table, and a pale plaster wall fills the left side of the panel. The lower-left corner of this panel is an open pale hall wall away from his face. A son of Xiliang gives thanks."
+        },
+        {
+          "pos": "bottom right, medium congratulation shot",
+          "desc": "Bottom-right panel, medium shot among the officers: at the right-lower area, Li Yan, a stern Shu general in his forties with a square jaw, heavy brows and a neat short beard, wearing dark iron armor and a plain steel helmet, wielding a great sabre, with a dark cloak over his armor, cups his fists in warm congratulation, his face open and respectful; behind him officers in dark armor raise their clasped hands and smile, while a young standard-bearer holds a solid dark standard with no writing at the left edge; warm lamp light and pale hall walls behind. The lower-right corner of this panel is open pale hall wall away from his face. Loyalty answered with honor."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马岱奉诏至淮阴，宣读诏书\n淮北防务交李严，马超兄弟\n振旅还朝，东道还镇武威；\n一门封王侯者五人。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "圣旨到，\n请武威王\n接旨！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "一门五侯，\n超阖门感戴\n圣恩！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "李严",
+          "style": "round",
+          "text": "恭贺大王\n袭封，严等\n同沾恩泽！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7817096,
+            0.6852214,
+            0.0592831,
+            0.0595703
+          ],
+          "tail_to": [
+            0.8230699,
+            0.7027995
+          ],
+          "xy": [
+            0.7922794,
+            0.7558594
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "建业 · 兄妹重逢",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业赵云府 · 午后",
+      "setting_en": "The gate and inner hall of a Wu-style mansion in Jianye on a bright afternoon: dark timber eaves, potted bamboos, a long banquet table with wine and dishes, sunlight and a mood of warm family reunion.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale courtyard sky at the left-bottom of panel 2, and open pale wall at the top-right and lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left top, medium gate welcome shot",
+          "desc": "Left-top panel, medium shot before the gate of a mansion in Jianye on a bright afternoon: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear leans forward in the saddle with a teasing grin, one hand raised to greet the lady who steps out to welcome him; at the right, his host stands in bright silver-white armor with a white cloak, a slender handsome young general laughing warmly, while a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a golden hairpin, wearing a red-trimmed riding dress bows her head with a shy smile beside him; two Xiliang riders hold the horses behind, potted bamboos and dark timber eaves flank the gate. The top-left corner and the upper-left side of this panel are open pale wall away from the faces. A brother meets his sister again."
+        },
+        {
+          "pos": "left bottom, medium laughing shot",
+          "desc": "Left-bottom panel, medium shot in the sunlit courtyard: Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear claps his hands and laughs heartily, his head thrown back; beside him the fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a golden hairpin, wearing a red-trimmed riding dress laughs behind her wide sleeve while an old servant in a grey robe carries a wine tray past them; grey tiled roofs and bamboo shadow fall across the pale courtyard wall. The left-bottom corner of this panel is an open pale courtyard sky away from the faces. A joke shared like family."
+        },
+        {
+          "pos": "right, tall family banquet shot",
+          "desc": "Right tall panel, medium-wide shot inside the warm lamplit banquet hall: around a long low table laid with wine cups, fish and fruit sit the Xiliang brothers, the host and his wife and a young officer in light silver armor over a blue robe; at the upper-right area, the host in his silver-white armor raises his cup with a merry laugh, and at the lower-right area the young officer in blue lifts his cup with a gentle smile; the fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a golden hairpin, wearing a red-trimmed riding dress pours wine at the left, an old servant kneels by the brazier, red candles burn in bronze stands and lattice windows show the blue evening outside. The top-right and lower-right areas of this panel are open pale wall away from the faces. A reunion sweeter than any banquet."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超马岱轻骑渡江至建业；\n赵云迎接，兄妹相贺；\n家宴款待，姜维亦来称贺；\n欢若一家。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "公主娘娘\n驾到，云这\n厢有礼！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8717831,
+            0.3916016,
+            0.0647978,
+            0.0719401
+          ],
+          "tail_to": [
+            0.8910846,
+            0.4417318
+          ],
+          "xy": [
+            0.7610294,
+            0.2916667
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "妹子如今是\n公主娘娘！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1401654,
+            0.1767578,
+            0.0565257,
+            0.0419922
+          ],
+          "tail_to": [
+            0.167739,
+            0.1975911
+          ],
+          "xy": [
+            0.2150735,
+            0.1119792
+          ]
+        },
+        {
+          "speaker": "姜维",
+          "style": "round",
+          "text": "天水旧部，\n恭贺大王\n衣锦荣归！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8681066,
+            0.5914714,
+            0.0785846,
+            0.0934245
+          ],
+          "tail_to": [
+            0.9067096,
+            0.6383464
+          ],
+          "xy": [
+            0.7169118,
+            0.7213542
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "建业 · 家宴送别",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业内堂与江干 · 夜至晨",
+      "setting_en": "A lamp-lit banquet hall in Jianye at night, a busy riverside street at noon, and the landing stage at the Yangtze river on a pale morning, a mood of warm fellowship and reluctant parting.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the lower-left of panel 3, and open pale river sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium farewell toast shot",
+          "desc": "Top-left panel, medium shot inside a lamplit banquet hall at night: at the left, Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear and Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre sit facing each other with wine cups in hand, their eyes wet and their faces brave; on the table between them lie a wine jug, a plate of fruit and a bronze lamp with a warm flame; behind them a red lattice screen and hanging silk; warm light and deep blue shadows. The top-left corner of this panel is an open pale wall away from the faces. Old comrades feel the parting."
+        },
+        {
+          "pos": "top right, medium praise shot",
+          "desc": "Top-right panel, medium shot at the head of the banquet table: at the right-upper area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear lifts a bronze cup with a confident smile, his white lion cloak thrown back over one shoulder; at the left his brother and a young officer in blue lean in to listen, and an old servant pours wine; red candles and a carved screen glow behind them. The upper-right corner of this panel is an open pale wall away from his face. Trust in the court's new order."
+        },
+        {
+          "pos": "bottom left, medium parting cup shot",
+          "desc": "Bottom-left panel, medium two-shot at the edge of the hall: at the left-center-lower area, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre grips the hand of Jiang Wei, a youthful clever officer in his early twenties with a bright handsome face, clear quick eyes and black hair in a topknot, wearing light silver armor over a blue robe, wielding a spear over a small farewell cup, both men's eyes shining with held-back tears; a bronze wine jug and a folded cloak rest on the low table, and the open door behind them shows a pale dawn sky over the river. The lower-left corner of this panel is an open pale wall away from the faces. Heroes weep at parting."
+        },
+        {
+          "pos": "bottom right, medium riverbank farewell shot",
+          "desc": "Bottom-right panel, medium shot at the Yangtze landing stage on a pale morning: at the right-lower area, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands at the edge of the wooden pier raising one hand in farewell, his white cloak stirring in the river wind; beside him his wife, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a golden hairpin, wearing a red-trimmed riding dress, and a young officer in blue raise their hands as well, while a small boat with two Xiliang riders drifts away at the left edge; reeds, grey water and a pale sky fill the distance. The lower-right corner of this panel is open pale river sky away from his face. A last wave across the water."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "赵云设宴款待，姜维同坐；\n姜维马岱旧交，临别洒泪；\n马超留十日，游遍名胜；\n百姓沿街争睹。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "左辅右弼，\n中朝调度\n得宜！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "天水患难，\n今朝别去，\n各自珍重！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.120864,
+            0.6279297,
+            0.0519301,
+            0.0458984
+          ],
+          "tail_to": [
+            0.136489,
+            0.6598307
+          ],
+          "xy": [
+            0.0110294,
+            0.5299479
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "孟起珍重，\n早报平安！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6971507,
+            0.6077474,
+            0.0647978,
+            0.0608724
+          ],
+          "tail_to": [
+            0.7293199,
+            0.6383464
+          ],
+          "xy": [
+            0.5073529,
+            0.7174479
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "许昌 · 祭父留祀",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌城外马腾墓 · 秋",
+      "setting_en": "A quiet tomb mound outside Xuchang in autumn: an undecorated stone marker, stacks of offerings and wine vessels, pale sky and dry grass, and a newly built guard hut nearby, a mood of filial grief and lasting remembrance.",
+      "leave": "open pale autumn sky at the top-left and lower-left of panel 1, open pale wall at the upper-right of panel 2, and open pale autumn sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall tomb mourning shot",
+          "desc": "Left tall panel, medium-wide shot at a quiet tomb mound outside Xuchang in autumn: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels in the dry grass before an undecorated stone marker with his head bowed and his shoulders shaking with sobs, his white lion cloak pooled around him; beside him at the right, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre kneels with his sleeve pressed to his eyes, also weeping; before the marker a low stone table is laid with a whole roasted ox, wine jars, grain and folded silk; dark pines and a pale grey sky stretch behind the mound, and the top-left corner and the lower-left area of this panel are open pale autumn sky away from the faces. A son reports his homeward journey."
+        },
+        {
+          "pos": "right top, medium comfort shot",
+          "desc": "Right-top panel, medium shot beside a newly built timber hall: at the right-upper area, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist leans forward with a warm earnest face, one hand raised in reassurance; opposite him at the left, a young Xiliang officer in a fur-trimmed helmet bows with clasped hands; behind them a pale wall, a hanging curtain and a low table with tea cups and a folded dispatch, autumn light through the paper window. The upper-right corner of this panel is an open pale wall away from his face. Old friendship, new trust."
+        },
+        {
+          "pos": "right bottom, medium garrison-vow shot",
+          "desc": "Right-bottom panel, medium shot beside the tomb mound: at the right-lower area, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre stands with one hand resting on his sabre, looking toward a young Xiliang officer in a fur-trimmed helmet who kneels with a spear before the grave marker; behind them a row of a thousand soldiers in dark lamellar armor stand in silent ranks beside a newly built timber guard hut, and the pale autumn sky hangs above the pines. The lower-right corner of this panel is open pale autumn sky away from his face. A watch kept for all time."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超马岱至许昌，徐庶郊迎\n祭告父墓，痛哭失声；马岱\n谏留马龙领兵奉祀，徐庶\n为许昌北郊镇将。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "孟起放心，\n老将军墓，\n岁岁祭奠！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "父亲在上，\n孩儿西归，\n特来祭告！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1328125,
+            0.4567057,
+            0.0565257,
+            0.0419922
+          ],
+          "tail_to": [
+            0.160386,
+            0.4775391
+          ],
+          "xy": [
+            0.2867647,
+            0.5598958
+          ]
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "留马龙领兵\n千人，世守\n祭祀。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8157169,
+            0.7613932,
+            0.0307904,
+            0.023763
+          ],
+          "tail_to": [
+            0.8368566,
+            0.7685547
+          ],
+          "xy": [
+            0.6544118,
+            0.6744792
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "洛阳 · 振旅入都",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳城外与朝堂 · 晨至午后",
+      "setting_en": "The western road outside Luoyang crowded with welcoming officers and cheering soldiers, the city gate at noon, a warm private courtyard where a family meets again, and the palace hall where a request is made, all in clear autumn light.",
+      "leave": "open pale sky at the top-left and upper-left of panel 1, open pale sky at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale hall wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide triumphal road shot",
+          "desc": "Top-left panel, medium-wide shot on the western road outside Luoyang in clear autumn light: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides at the head of three thousand Xiliang cavalry with his long silver spear held upright, his white lion cloak flowing, while Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre rides at his side; ahead of them two young generals in dark armor, one with a green sash and one with a red cloak, rein in their horses and wave in welcome; spears, tasselled standards of solid cloth with no writing and dust fill the road, and the grey walls of Luoyang rise in the distance. The top-left corner and the upper-left side of this panel are open pale sky away from the faces. The victors come home."
+        },
+        {
+          "pos": "top right, medium gate welcome shot",
+          "desc": "Top-right panel, medium shot at the gate of Luoyang at noon: at the right, a fair-faced young official in a dark official's robe and a black cap and a grey-haired official in a plum robe stand side by side before the gate tower, both bowing with clasped hands; before them at the left the two Xiliang brothers dismount quickly from their horses and bow in return; guards with halberds and a great grey brick gate tower flank the scene. The top-right corner of this panel is open pale sky away from the faces. An order delivered at the gate."
+        },
+        {
+          "pos": "bottom left, medium family reunion shot",
+          "desc": "Bottom-left panel, medium shot in a warm private courtyard: at the left-center-lower area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands with his helmet set on a low table, holding his young wife by the hands while two boys, one about ten years old and one about seven, cling to his cloak and look up at him with shining eyes; a small courtyard with potted plants, grey tiled eaves, a low table with tea and a pale wall behind. The lower-left corner of this panel is an open pale wall away from the faces. Years apart, a family complete."
+        },
+        {
+          "pos": "bottom right, medium court audience shot",
+          "desc": "Bottom-right panel, medium shot in the palace hall: at the right-lower area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels on the crimson carpet with his hands raised, his face earnest and reverent; before him at the upper left, the young Han emperor in a dark crimson-and-black dragon robe and a tall crown sits on the throne with one hand lifted in consent, while two officials in dark robes stand at the side; crimson pillars and a pale hall wall behind. The lower-right corner of this panel is open pale hall wall away from his face. A request made with reverence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超振旅入都，夫妻重逢；\n朝觐少帝，请祭惠陵；\n少帝命刘理、诸葛瞻、许靖\n同往陪祭。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "振旅入都，\n奏凯还朝！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "渴别多年，\n今日方得\n团圆！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "臣请以太牢\n祭告惠陵！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7991728,
+            0.6565755,
+            0.0418199,
+            0.070638
+          ],
+          "tail_to": [
+            0.8203125,
+            0.6917318
+          ],
+          "xy": [
+            0.5551471,
+            0.7369792
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "惠陵 · 太牢祭先帝",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "惠陵神道与陵寝 · 秋",
+      "setting_en": "The stone avenue and tomb garden of Huiling in autumn: stone figures of men and horses, lions, ancient pines and cypresses, white stone balustrades, a spread of sacrificial offerings, and pale golden afternoon light, a mood of deep mourning.",
+      "leave": "open pale autumn sky at the top-left and mid-left of panel 1, open pale autumn sky at the upper-right of panel 2, and open pale autumn sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, wide spirit-road shot",
+          "desc": "Top-left panel, wide shot on the spirit road of Huiling in autumn: a long stone avenue lined with stone figures of men and horses, stone lions and stone pillars stretches toward the tomb mound; at the left-center-lower area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear and Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre walk at the head of the party with bowed heads, followed by an old official in plum robes and a fair-faced young official in a dark robe; ancient pines and cypresses twist overhead, and pale golden afternoon light falls across the stone figures. The top-left corner and the left side of this panel are open pale autumn sky away from the faces. A silent road to the late emperor."
+        },
+        {
+          "pos": "top right, medium tomb offering shot",
+          "desc": "Top-right panel, medium shot before the tomb mound: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels on the white stone pavement before the offerings with his face lifted in grief and tears streaming down his cheeks, his hands pressed to the ground; before him a long altar table holds three sacrificial beasts, bronze wine vessels and smoking incense burners; white stone balustrades, a lofty tomb mound and ancient pines surround the court, and pale autumn light falls over everything. The upper-right corner of this panel is open pale autumn sky away from his face. Grief long held back pours out."
+        },
+        {
+          "pos": "bottom, wide tomb-garden mourning shot",
+          "desc": "Bottom wide panel, wide shot of the tomb garden of Huiling in the late afternoon: at the center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels before the great mound with his head bowed, Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre and an old official bowing beside him at the left; at the center-right, a fair-faced young official in a dark robe kneels with his head bowed and his eyes wet, all raising their sleeves to wipe their tears; behind them white stone balustrades circle the mound, stone figures stand guard along the avenue, and startled birds rise from the ancient pines into a pale golden sky; incense smoke drifts across the wide courtyard, and the long shadows of the pines stretch over the stone pavement. The lower-right corner of this panel is open pale autumn sky away from the faces. Mountains and rivers answer a hero's weeping."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "惠陵神道，石人石马森列；\n马超以太牢祭告先帝，放声\n痛哭，林鸟悲号，众人陪泪\n礼毕巡视陵园，白日沉西。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "先帝知遇，\n超铭肺腑，\n今日来迟！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "石人如生，\n松柏苍苍，\n天风肃穆！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "追论龙门\n血战，岁月\n如流！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.7182904,
+            0.7457682,
+            0.051011,
+            0.0673828
+          ],
+          "tail_to": [
+            0.7431066,
+            0.7789714
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "西行 · 衣锦还乡",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳城外、金城与武威 · 秋",
+      "setting_en": "Three stages of the westward journey in autumn: the farewell road outside Luoyang crowded with officials and wine cups, the gate of Jincheng where an old warlord comes out to welcome him, and the road outside Wuwei lined with cheering townsfolk, a mood of honor and homecoming.",
+      "leave": "open pale sky at the top-left and top-right of panel 1, open pale sky at the lower-left of panel 2, and open pale sky at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide farewell-road shot",
+          "desc": "Top panel, wide shot on the road outside Luoyang in autumn: rows of officials in court robes and generals in armor crowd both sides of the highway, raising wine cups and clasped hands; at the right-upper area, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands on a low earthen platform holding up a bronze wine cup toward Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear, who sits on his white horse at the center-left and accepts a cup from an attendant; behind them a long column of Xiliang cavalry waits with solid dark standards with no writing, and the grey city wall of Luoyang recedes under a pale autumn sky. The top-left corner and the top-right corner of this panel are open pale sky away from the faces. A court bids farewell to its western hero."
+        },
+        {
+          "pos": "middle, medium Jincheng welcome shot",
+          "desc": "Middle panel, medium shot before the gate of Jincheng in autumn: at the left-center, Han Sui, a wily Xiliang warlord in his fifties with a thin weathered face, narrow eyes and a grey beard, wearing dark fur-trimmed armor and a fur cap steps forward with both hands outstretched and a warm smile on his weathered face; opposite him at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear dismounts and bows deeply with clasped hands, his silver armor bright in the pale sunlight; behind them grey city walls, standards of solid grey cloth with no writing on the battlements and a row of Xiliang riders and old officers; a pale sky and dry autumn grass. The lower-left corner of this panel is an open pale sky away from the faces. An old uncle welcomes the returning hero."
+        },
+        {
+          "pos": "bottom, wide Wuwei homecoming shot",
+          "desc": "Bottom panel, wide shot on the road outside Wuwei in autumn: a joyful crowd of townsfolk, old men leaning on staves, women carrying children and herders in sheepskin coats throng the road for thirty li, waving and bowing and scattering petals and grain; at the left-lower area, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides slowly through them on his warhorse with his long silver spear in hand, his face full of emotion as he looks at the familiar grey walls and the distant snowy ridges; behind him a long column of Xiliang cavalry winds in across the steppe under a pale golden sky. The bottom-left corner of this panel is an open pale sky away from his face. The lion returns in brocade."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "满朝文武饯送洛阳城外；\n韩遂出迎金城，马超抚恤\n程杨二将家属；武威父老\n扶老携幼，郊迎三十里。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "孟起此去，\n安抚军民，\n镇定羌氐！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.6567096,
+            0.0498047,
+            0.0298713,
+            0.0224609
+          ],
+          "tail_to": [
+            0.6714154,
+            0.0608724
+          ]
+        },
+        {
+          "speaker": "韩遂",
+          "style": "round",
+          "text": "贤侄有志\n竟成，衣锦\n还归！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.238511,
+            0.4182943,
+            0.0565257,
+            0.0335286
+          ],
+          "tail_to": [
+            0.2670037,
+            0.4352214
+          ],
+          "xy": [
+            0.0606618,
+            0.5416667
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "缟素兴师，\n今朝衣锦\n还乡！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.1842831,
+            0.6813151,
+            0.0923713,
+            0.0719401
+          ],
+          "tail_to": [
+            0.230239,
+            0.7171224
+          ],
+          "tail_max_length": 240
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "阴山 · 昭君墓悲歌",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阴山昭君墓 · 秋",
+      "setting_en": "The grassy tomb of Lady Zhaojun at the foot of the Yin Mountains on a cold clear autumn day: a green mound, a weathered moss-covered stone stele, dark pines, distant snowy ridges and a hunting party of Wei cavalry, a mood of lonely lament.",
+      "leave": "open pale autumn sky at the top-left of panel 1, open pale sky at the upper-right of panel 2, open pale sky at the lower-left of panel 3, and open pale sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide tomb-rest shot",
+          "desc": "Top-left panel, wide shot at the green tomb mound of Lady Zhaojun at the foot of the Yin Mountains on a cold clear autumn day: the grassy mound rises at the center with a weathered, moss-covered stone stele standing beside it under ancient dark pines; at the right, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, has dismounted from his dark horse and walks toward the mound with a thoughtful face, while a party of Wei cavalry in dark armor rests beside their horses along the dry grass; snowy ridges and a wide pale autumn sky stretch behind. The top-left corner of this panel is an open pale autumn sky away from the faces. A restless prince pauses at an old grave."
+        },
+        {
+          "pos": "top right, medium stele-reading shot",
+          "desc": "Top-right panel, medium shot beside the moss-covered stone stele: at the right-upper area, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, leans close to the worn face of the stele with one hand resting on the stone, his eyes widening in surprise and sorrow; behind him dark pines, a grey-green mound and pale autumn sky. The upper-right corner of this panel is an open pale sky away from his face. An old poem stirs his heart."
+        },
+        {
+          "pos": "bottom left, medium pondering shot",
+          "desc": "Bottom-left panel, medium shot at the foot of the tomb mound: at the left-center-lower area, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, turns from the stele with one hand on his sword hilt, his brow furrowed in thought as he gives an order to a mounted Wei officer; a felt-clad herald and two riders stand ready behind him, the green mound and a twisted pine at the left, and a wide pale sky beyond. The lower-left corner of this panel is an open pale sky away from his face. A trail of ink on stone points to a hidden brother."
+        },
+        {
+          "pos": "bottom right, medium herder-report shot",
+          "desc": "Bottom-right panel, medium shot at the Wei camp beside the tomb: at the right-lower area, a local herder in a felt cap and sheepskin coat bows with one hand pressed to his chest as he reports; before him at the center-left, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, stands with folded arms, listening closely; a shaggy horse and a felt tent stand behind them, with dark pines and the pale autumn sky in the distance. The lower-right corner of this panel is open pale sky away from the faces. A rumor of a silent Han dweller on the northern slope."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹彰度阴山，猎至昭君墓前\n见墓前题诗，吟咏再三知是\n东阿王手笔，急令左右\n四处搜求。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "汉皇厌功臣\n韩彭尽俎醢",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "此必东阿王\n手笔，离此\n不远！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2219669,
+            0.5869141,
+            0.0482537,
+            0.0530599
+          ],
+          "tail_to": [
+            0.245864,
+            0.6136068
+          ]
+        },
+        {
+          "speaker": "胡人",
+          "style": "round",
+          "text": "山北汉人，\n穴居牧马，\n数年不语！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8304228,
+            0.6741536,
+            0.0473346,
+            0.0432943
+          ],
+          "tail_to": [
+            0.8331801,
+            0.6969401
+          ],
+          "xy": [
+            0.7564338,
+            0.8053385
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "阴山北麓 · 兄弟重逢",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阴山北麓 · 秋暮",
+      "setting_en": "The northern slope of the Yin Mountains at autumn dusk: felt tents and sheepfolds on a grassy high slope, a lonely figure in a felt hat and sheepskin coat among his horses, and a newly built cottage beside dark pines under a vast pale sky, a mood of bitter reunion and quiet resignation.",
+      "leave": "open pale sky at the top-left and upper-right of panel 1, open pale sky at the lower-left of panel 2, and open pale sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide reunion on the slope shot",
+          "desc": "Top wide panel, wide shot on a grassy high slope on the northern side of the Yin Mountains at autumn dusk: at the center-right, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe stands beside a small herd of horses in a felt hat and a sheepskin coat, a slender lonely figure with a pale face under the wide pale sky; before him at the right-center-lower area, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, has sprung from his horse and throws his arms around him, his face twisted with weeping; behind them felt tents, sheepfolds and a few attendants with horses dot the slope, dark pines stand at the left and snowy ridges stretch far away. The top-left corner and the upper-right area of this panel are open pale sky away from the faces. Brothers meet at the edge of the world."
+        },
+        {
+          "pos": "bottom left, medium tent-side weeping shot",
+          "desc": "Bottom-left panel, medium shot beside a round felt tent: at the left-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe sits on a folded felt blanket with tears running down his pale face, one hand pressed to his chest; beside him Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, kneels and grips his sleeve, their faces close and both streaked with tears; a small iron brazier glows inside the tent opening, a horse grazes beyond the tent ropes and a pale dusk sky spreads behind. The lower-left corner of this panel is an open pale sky away from the faces. A prince in exile weeps for his lost realm."
+        },
+        {
+          "pos": "bottom right, medium cottage farewell shot",
+          "desc": "Bottom-right panel, medium shot before a newly built timber cottage on the northern slope at dusk: at the right-lower area, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe stands in the doorway in his felt hat and undecorated sheepskin coat, his pale face calm and resolved, one hand resting on the doorpost; before him at the left stand Li Dian, a cautious Wei general in his thirties with a round face and short beard, wearing dark armor and a steel helmet, wielding a spear and two Wei officers who bow with clasped hands, while Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, watches with reddened eyes; dark pines, a winding trail and a vast pale sky surround the lonely cottage. The lower-right corner of this panel is open pale sky away from his face. A scholar chooses the far frontier over the world."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹彰驰赴北麓，兄弟重逢，\n抱头痛哭；曹植不愿入营，\n曹彰乃为筑室阴山北首，\n任其终老。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "四哥！你叫\n兄弟好找！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6217831,
+            0.2464193,
+            0.0372243,
+            0.0341797
+          ],
+          "tail_to": [
+            0.6328125,
+            0.2568359
+          ],
+          "xy": [
+            0.7665441,
+            0.1302083
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "出亡以来，\n早知有此；\n家亡国破，\n尚复何言！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "弟能报仇，\n甚善！兄欲\n长居塞外，\n各行其志。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8377757,
+            0.6826172,
+            0.0482537,
+            0.055013
+          ],
+          "tail_to": [
+            0.8469669,
+            0.7099609
+          ],
+          "xy": [
+            0.7334559,
+            0.749349
+          ]
+        }
+      ]
+    }
+  ]
+}

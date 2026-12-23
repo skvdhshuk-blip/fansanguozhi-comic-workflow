@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超白河大捷，\n散降犒军；移兵\n武关，与马岱\n关索议取卢氏。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "给银一两，\n即遣出境，\n不许逗留！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "明日西行，\n移兵武关，\n以袭卢氏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 818,
+      "face": [
+        89,
+        976,
+        70,
+        97
+      ],
+      "tail": {
+        "to": [
+          125,
+          1025
+        ]
+      }
+    },
+    {
+      "speaker": "关索",
+      "text": "扮作寇盗，\n诱敌出城，\n伏兵夺城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 878,
+      "y": 1105,
+      "face": [
+        789,
+        944,
+        65,
+        79
+      ],
+      "tail": {
+        "to": [
+          822,
+          985
+        ]
+      }
+    }
+  ]
+}

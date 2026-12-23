@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄忠回营请罪，孔明\n自责调度失当；令赵\n云分兵助之，环延津\n筑垒掘沟，长围困之。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "环城筑垒，\n坐困延津！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 720,
+      "y": 60,
+      "face": [
+        930,
+        158,
+        54,
+        60
+      ],
+      "tail": {
+        "to": [
+          957,
+          188
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "老臣轻敌，\n损兵万余！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 204,
+      "y": 174,
+      "face": [
+        152,
+        328,
+        76,
+        80
+      ],
+      "tail": {
+        "to": [
+          190,
+          368
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "长围已合，\n瓮中捉鳖！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 608,
+      "y": 1086,
+      "face": [
+        882,
+        1074,
+        70,
+        88
+      ],
+      "tail": {
+        "to": [
+          917,
+          1118
+        ]
+      }
+    }
+  ]
+}

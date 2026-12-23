@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明屯兵渑池，定计取\n少室、登封；关索诸葛瞻\n乘风纵火，姜维赚开\n登封，马超兵指偃师。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "西北风急，\n放火烧山！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 896,
+      "y": 160,
+      "face": [
+        1007,
+        382,
+        17,
+        21
+      ],
+      "tail": {
+        "to": [
+          1016,
+          393
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "少室火起，\n登封可取；\n直趋偃师！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 340,
+      "face": [
+        55,
+        569,
+        78,
+        96
+      ],
+      "tail": {
+        "to": [
+          96,
+          617
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "三路并进，\n直取偃师！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 476,
+      "y": 883,
+      "face": [
+        723,
+        1011,
+        51,
+        72
+      ],
+      "tail": {
+        "to": [
+          750,
+          1047
+        ]
+      }
+    }
+  ]
+}

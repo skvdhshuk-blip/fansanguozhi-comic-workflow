@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超冲入吴阵，刺曹真\n于马下，吴兵大溃；\n赵马二将并辔入城，\n云亲解徐盛之缚。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "徐盛已擒！\n子龙放心\n杀敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 350,
+      "y": 118,
+      "face": [
+        583,
+        204,
+        72,
+        84
+      ],
+      "tail": {
+        "to": [
+          618,
+          247
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "徐盛既擒，\n曹真已死，\n收兵入城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "解缚相迎，\n愿将军\n共扶汉室！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

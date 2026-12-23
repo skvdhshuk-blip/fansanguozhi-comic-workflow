@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超轻骑入密县，得粮\n运往颖阳；张辽倾兵围\n城，马超突围被困垓心，\n文鸯张翼救出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "轻兵入城，\n取粮运往\n颖阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "左冲右突，\n不得出围！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 16,
+      "y": 780,
+      "face": [
+        184,
+        988,
+        43,
+        41
+      ],
+      "tail": {
+        "to": [
+          206,
+          1008
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "主将休走，\n文鸯来救！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 866,
+      "y": 880,
+      "face": [
+        655,
+        976,
+        68,
+        67
+      ],
+      "tail": {
+        "to": [
+          689,
+          1009
+        ]
+      }
+    }
+  ]
+}

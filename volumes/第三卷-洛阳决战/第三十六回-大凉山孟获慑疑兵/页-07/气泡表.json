@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄夫人乘川马上大凉山，\n吕凯指点三连海、\n冕山与蛮兵粮所；\n夫人见蛮兵，不觉失笑。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "蛮兵喧哗，\n如豚犬耳，\n破之何难！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 369,
+      "y": 252,
+      "face": [
+        670,
+        155,
+        78,
+        105
+      ],
+      "tail": {
+        "to": [
+          709,
+          207
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "太守勿疑，\n照吾计行\n便是！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 189,
+      "y": 813,
+      "face": [
+        90,
+        962,
+        75,
+        91
+      ],
+      "tail": {
+        "to": [
+          128,
+          1008
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "三入三出，\n引蛮出营，\n诱至海边！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

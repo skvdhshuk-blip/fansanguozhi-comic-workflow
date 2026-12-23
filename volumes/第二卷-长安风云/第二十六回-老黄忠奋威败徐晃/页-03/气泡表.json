@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "郑绰赴弘农河筑垒；\n徐晃果出精兵五千\n迎击，黄忠迎头拦住，\n大战五六十合。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "毛玠",
+      "text": "刀法未乱，\n必是诈败！\n快快鸣金！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "虚晃一刀，\n诱他追赶！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 250,
+      "face": [
+        70,
+        418,
+        63,
+        66
+      ],
+      "tail": {
+        "to": [
+          102,
+          450
+        ]
+      }
+    },
+    {
+      "speaker": "徐晃",
+      "text": "左肩中箭！\n速退入城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 700,
+      "face": [
+        795,
+        854,
+        80,
+        95
+      ],
+      "tail": {
+        "to": [
+          834,
+          900
+        ]
+      }
+    }
+  ]
+}

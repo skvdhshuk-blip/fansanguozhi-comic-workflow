@@ -1,0 +1,872 @@
+{
+  "no": 48,
+  "folder": "第四十八回-刘阿斗遇刺江陵驿",
+  "title": "刘阿斗遇刺江陵驿",
+  "summary": "徐盛门客潜赴江陵驿刺杀世子刘禅；诸葛瞻擒凶，玄德含悲葬子；吕蒙甘宁分袭封邱延津，司马懿溃围东走。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "洛阳捷报 · 三客潜行",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳汉宫大殿与南行驿道 · 日暮",
+      "setting_en": "The great hall of Luoyang in warm daylight and a dusty road winding south at dusk: a joyful court reading victory reports and three silent travelers in merchant dress, a mood of triumph shadowed by secret vengeance.",
+      "leave": "open pale hall wall at the top-left and upper-right of panel 1, open pale dusk road dust at the lower-left of panel 2, and open pale evening mist at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide court joy shot",
+          "desc": "Top wide panel. Wide shot inside the great hall of Luoyang in warm daylight: at the right-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth sits on a raised dais in his dark teal robe and tall black headcloth, holding up a sheaf of victory reports with a joyful face while ministers in court robes bow and smile below; tall red-lacquered pillars and rolled bamboo blinds line the hall, and a bronze incense burner sends up a thin thread of smoke. The top-left corner and the upper-right area of this panel are open pale hall wall away from the faces. Joy at the flood of victory news."
+        },
+        {
+          "pos": "bottom left, medium road travelers shot",
+          "desc": "Bottom-left panel. Medium shot on a dusty road at dusk: at the left-center, three lean men in worn brown and grey merchant robes walk south along the road with cloth bundles on their backs and short daggers hidden at their belts, their faces hard and watchful; the leader half-turns and lifts two fingers in a quiet signal; behind them a faded inn banner (plain solid brown cloth, no writing) hangs limp beside the road, and low hills fade into dusk. The lower-left corner of this panel is open pale dusk road dust away from their faces. Three debts of gratitude."
+        },
+        {
+          "pos": "bottom right, medium post-station night shot",
+          "desc": "Bottom-right panel. Medium night shot at the gate of a post station in Jiangling: at the right-center, the three men have split up; one in a groom's short jacket leads a horse out of the lantern-lit station gate, one in a servant's grey coat slips through a side door of a rich courtyard next door, and the third watches from a dark inn window across the lane; white lanterns glow softly and tiled roofs recede into the night. The bottom-right corner of this panel is open pale evening mist away from their faces. Patience in the dark."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刘备在洛阳连得捷报，\n正喜不自胜；徐盛\n三门客却潜赴江陵，\n欲刺世子刘禅报仇。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "捷报频传，\n中原在望！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "门客",
+          "style": "round",
+          "text": "许昌洛阳\n皆不可近，\n径赴江陵！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0886949,
+            0.6500651,
+            0.0574449,
+            0.0485026
+          ],
+          "tail_to": [
+            0.1171875,
+            0.6741536
+          ],
+          "xy": [
+            0.1479779,
+            0.5397135
+          ]
+        },
+        {
+          "speaker": "门客",
+          "style": "round",
+          "text": "沦为驿卒，\n静候宫眷！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.9168199,
+            0.6461589,
+            0.0298713,
+            0.0354818
+          ],
+          "tail_to": [
+            0.9315257,
+            0.663737
+          ],
+          "xy": [
+            0.6985294,
+            0.6842448
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "成都 · 世子授印",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都诸葛府、世子府与城门外大道 · 日",
+      "setting_en": "A warm courtyard in Chengdu, the heir's hall and a city gate road in bright daylight: family reunion, a seal of office, brocade carts and marching guards, a mood of duty, honor and farewell.",
+      "leave": "open pale courtyard wall at the top-left of panel 1, open pale hall wall at the top-right of panel 2, open pale hall floor at the lower-left of panel 3, and open pale road dust at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium family reunion shot",
+          "desc": "Top-left panel. Medium shot in a warm courtyard in Chengdu in daylight: at the left-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, bows with a happy smile to a dignified woman in her late thirties with bright phoenix eyes, wearing a pale grey and blue gown and a simple silver hairpin; beside her a lovely young noblewoman in a pale rose robe with a neat bun clasps her hands and smiles; potted orchids and a carved screen stand beside the courtyard wall. The top-left corner of this panel is open pale courtyard wall away from their faces. A son comes home."
+        },
+        {
+          "pos": "top right, medium heir-question shot",
+          "desc": "Top-right panel. Medium shot inside the heir's hall in daylight: at the left-center near the top, a soft-faced young Shu heir in his early twenties with a pale gentle face, wearing a pale gold princely robe and a small crown, leans forward from his seat with the unrolled scroll in one hand, his eyes bright with eagerness; before him Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, stands with a cupped fist; lacquer tables and standing attendants fill the hall. The top-right corner of this panel is open pale hall wall away from his face. News from the front."
+        },
+        {
+          "pos": "bottom left, medium seal-giving shot",
+          "desc": "Bottom-left panel. Medium shot inside the heir's hall in daylight: at the left-center, Fa Zheng, a shrewd Shu advisor in his thirties with a thin sharp face, narrow eyes and a short mustache, wearing a dark green scholar's robe and a black cap bows deeply with both hands raised to accept a square bronze seal wrapped in red silk from the young heir; the heir leans forward to place it in his hands, his soft face solemn, while an advisor in a dark green robe and two attendants watch. The lower-left corner of this panel is open pale hall floor away from their faces. The weight of a province."
+        },
+        {
+          "pos": "bottom right, wide departure shot",
+          "desc": "Bottom-right panel. Wide shot on the road outside the gate of Chengdu in bright daylight: at the left-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, sits on a horse at the head of a thousand Shu soldiers and a line of covered carts loaded with bolts of brocade and grain sacks; behind the carts a curtained carriage carries the family, and at the far left an advisor in a dark green robe bows in farewell with officials; dust glows in the morning sun. The bottom-right corner of this panel is open pale road dust away from the rider's face. Eastward to Jiangling."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛瞻奉命回成都，\n拜见母亲妻子，入府\n呈上令旨；世子以益\n州牧印绶亲授法正。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘禅",
+          "style": "round",
+          "text": "前敌情形，\n细细说来！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5850184,
+            0.1370443,
+            0.0647978,
+            0.0615234
+          ],
+          "tail_to": [
+            0.6171875,
+            0.1676432
+          ],
+          "xy": [
+            0.7068015,
+            0.03125
+          ]
+        },
+        {
+          "speaker": "法正",
+          "style": "round",
+          "text": "敢竭股肱，\n以报世子！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.136489,
+            0.6240234,
+            0.0703125,
+            0.0602214
+          ],
+          "tail_to": [
+            0.1714154,
+            0.6539714
+          ],
+          "xy": [
+            0.0055147,
+            0.5058594
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "启程东下，\n护送宫眷！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6456801,
+            0.6292318,
+            0.0409007,
+            0.0341797
+          ],
+          "tail_to": [
+            0.6659007,
+            0.6461589
+          ],
+          "xy": [
+            0.7233456,
+            0.5722656
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "江陵驿 · 黄夫人诫子",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江陵驿馆庭院与内室 · 夜",
+      "setting_en": "The lantern-lit courtyard and inner rooms of the Jiangling post station at night: a drawn sword on patrol, a worried young wife and a calm older mother, a mood of quiet dread and restrained foreboding.",
+      "leave": "open pale courtyard wall at the top-left and lower-left of panel 1, open pale lamplit wall at the upper-right of panel 2, and open pale lamplit wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, medium night patrol shot",
+          "desc": "Left tall panel. Medium shot in the lantern-lit courtyard of the Jiangling post station at night: at the left-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, walks slowly past dark doors and pillars with a drawn sword in his hand, his refined face uneasy as he glances over his shoulder; tall lanterns cast long wavering shadows across the paving stones, and a mounted guard's silhouette stands at the far gate. The top-left corner and the lower-left area of this panel are open pale courtyard wall away from his face. Unease before midnight."
+        },
+        {
+          "pos": "top right, medium wife-counsel shot",
+          "desc": "Top-right panel. Medium shot inside a lamplit guest room at night: at the left-center near the top, a lovely young noblewoman in a pale rose robe with her hair loosely tied sits up on the bed, one hand on her husband's sleeve as she speaks earnestly, her face full of concern; Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, stands beside the window, his sword laid on the table, and a single candle flickers between them. The upper-right corner of this panel is open pale lamplit wall away from her face. A wife's counsel."
+        },
+        {
+          "pos": "bottom right, medium mother-warning shot",
+          "desc": "Bottom-right panel. Medium shot inside the dim room of the mother at night: at the left-center, a dignified woman in her late thirties with bright phoenix eyes, wearing a pale grey and blue gown and a simple silver hairpin, looks up at her son with calm, steady eyes and one hand resting gently on his arm; Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, kneels beside her, his face still anxious; a small lamp and a bundle of yarrow stalks rest on a low table. The bottom-right corner of this panel is open pale lamplit wall away from her face. A mother's warning."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛瞻一家乘舟东下，\n半月抵江陵驿；是夜\n瞻心神不宁，佩剑巡\n视，母亲黄夫人诫之。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "锦城公主",
+          "style": "round",
+          "text": "婆婆神卜，\n可往问之。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5243566,
+            0.1774089,
+            0.066636,
+            0.0419922
+          ],
+          "tail_to": [
+            0.5574449,
+            0.1982422
+          ],
+          "xy": [
+            0.4558824,
+            0.0358073
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "心神不宁，\n必有缘故。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "天意难回，\n谨慎免祸！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5261949,
+            0.6188151,
+            0.0592831,
+            0.0589193
+          ],
+          "tail_to": [
+            0.5556066,
+            0.648112
+          ],
+          "xy": [
+            0.5330882,
+            0.7141927
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "三更 · 驿馆遇刺",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江陵驿上房与回廊 · 夜",
+      "setting_en": "The corridors and upper room of the Jiangling post station after midnight: a shout of alarm, three knife-wielding intruders in blue, a flash of swords and a swarm of soldiers with hooks and ropes, a mood of sudden violent chaos.",
+      "leave": "open pale corridor wall at the top-left and upper-left of panel 1, open pale dark courtyard at the top-right of panel 2, open pale smoke and shadow at the lower-left of panel 3, and open pale lantern light at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium corridor alarm shot",
+          "desc": "Top-left panel. Medium action shot in a dark corridor of the post station at midnight: at the center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, bursts out of a doorway with his sword drawn, his refined face tense as he runs toward a glow of lantern light; behind him the door hangs open and a startled servant points down the passage. The top-left corner and the upper-left area of this panel are open pale corridor wall away from his face. Alarm in the night."
+        },
+        {
+          "pos": "top right, medium three-intruders shot",
+          "desc": "Top-right panel. Medium action shot at the upper room of the post station: at the right-center, three lean men in dark blue coats rush out through the doorway with short knives in their hands, their faces hard and desperate; one kicks aside a fallen stool and another snatches up a lantern; inside the room behind them a bed curtain is torn aside and a dark shape lies on the bed. The top-right corner of this panel is open pale dark courtyard away from their faces. Three knives in the dark."
+        },
+        {
+          "pos": "bottom left, medium sword-clash shot",
+          "desc": "Bottom-left panel. Medium action shot in the corridor: at the upper-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, swings his sword to meet a blue-coated assassin's knife in a spray of sparks, his face fierce and focused; around them soldiers with hooked poles, lassos and spears rush in from both ends of the corridor, and another blue-coated man stumbles back against a pillar. The lower-left corner of this panel is open pale smoke and shadow away from their faces. Blades meet."
+        },
+        {
+          "pos": "bottom right, medium capture shot",
+          "desc": "Bottom-right panel. Medium shot in the corridor after the struggle: at the center, two captured assassins in dark blue coats kneel bound with ropes, one bleeding from the shoulder and glaring upward, while soldiers hold them down and Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, stands over them with his sword point lowered; a lantern lies overturned and light flickers along the wall. The bottom-right corner of this panel is open pale lantern light away from their faces. Taken alive."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三更时分，上房忽\n喊有贼；诸葛瞻提剑\n奔出，迎头撞见三青\n衣刺客，挥刀便杀。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "上房有变，\n随我来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "围住刺客，\n休放走脱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1897978,
+            0.6344401,
+            0.0445772,
+            0.0432943
+          ],
+          "tail_to": [
+            0.2118566,
+            0.6559245
+          ],
+          "xy": [
+            0.1691176,
+            0.5065104
+          ]
+        },
+        {
+          "speaker": "刺客",
+          "style": "round",
+          "text": "事败被擒，\n要杀便杀！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8258272,
+            0.7294922,
+            0.0537684,
+            0.0563151
+          ],
+          "tail_to": [
+            0.8524816,
+            0.757487
+          ],
+          "xy": [
+            0.6176471,
+            0.8619792
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "世子遇害 · 王妃托付",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江陵驿世子房中 · 夜",
+      "setting_en": "The heir's chamber in the Jiangling post station at midnight: a blood-soaked bed, weeping women around the dead heir and a sword lowered in grief, a mood of shock, sorrow and grim resolve.",
+      "leave": "open pale chamber wall at the top-left and mid-left of panel 1, open pale lamplit wall at the upper-right of panel 2, and open pale bedchamber floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium doorway shock shot",
+          "desc": "Top-left panel. Medium shot at the doorway of the heir's chamber in the post station at midnight: at the lower-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, steps in with his sword lowered, his refined face frozen in shock; beyond him royal ladies in night robes gather around a bed; a lamp burns unsteadily. The top-left corner and the mid-left area of this panel are open pale chamber wall away from the faces. Too late by a breath."
+        },
+        {
+          "pos": "top right, medium bedside grief shot",
+          "desc": "Top-right panel. Medium shot beside the bed in the heir's chamber: at the center, a soft-faced young heir in a pale gold robe lies still on the bed with a dark bloodstain over his chest and blood soaking the bedding; an older noblewoman in a dark blue court robe kneels beside him, her face streaked with tears as she turns toward the doorway; behind her several young court ladies and a lovely young woman in white weep into their sleeves. The upper-right corner of this panel is open pale lamplit wall away from her face. A cry that cannot wake him."
+        },
+        {
+          "pos": "bottom, wide command-through-tears shot",
+          "desc": "Bottom wide panel. Medium-wide shot inside the heir's chamber at midnight: at the right-center, the older noblewoman in the dark blue court robe stands upright with tear-streaked dignity and one hand pressed to her chest, speaking firmly; before her Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, kneels with his head bowed and his fist on the floor, and at the left two soldiers hold the bound blue-coated assassins at the threshold; the bed and its weeping women lie between them. The lower-right corner of this panel is open pale bedchamber floor away from their faces. A command through tears."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛瞻入世子房中，\n见世子胸口中刀，血\n满床褥；王妃含泪问\n计，命买棺并审刺客。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王妃",
+          "style": "round",
+          "text": "刺客可曾\n拿获？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5840993,
+            0.1598307,
+            0.0556066,
+            0.0445964
+          ],
+          "tail_to": [
+            0.6116728,
+            0.1819661
+          ],
+          "xy": [
+            0.5606618,
+            0.0078125
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "世子遇刺，\n臣之罪也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "王妃",
+          "style": "round",
+          "text": "买棺成殓，\n审问主使！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5409007,
+            0.5354818,
+            0.0500919,
+            0.0472005
+          ],
+          "tail_to": [
+            0.5657169,
+            0.5589193
+          ],
+          "xy": [
+            0.6525735,
+            0.5013021
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "审刺客 · 节义之士",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江陵驿前厅与驿门 · 夜尽天明",
+      "setting_en": "The front hall of the Jiangling post station by lantern light and the station gate at grey dawn: fearless bound assassins, a calm princess and a row of kneeling men facing the blade, a mood of grim honor and quiet execution.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale lamplit wall at the top-right of panel 2, open pale corridor wall at the lower-left of panel 3, and open pale dawn sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide interrogation shot",
+          "desc": "Top-left panel. Wide shot inside the front hall of the post station at night: in the foreground three bound men in dark blue coats kneel in a row before Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, who sits behind a table with a lamp and a sword; soldiers stand along the walls, and one of the kneeling men lifts his chin and speaks boldly. The top-left corner of this panel is open pale hall wall away from their faces. Three prisoners unafraid."
+        },
+        {
+          "pos": "top right, medium assassin-testimony shot",
+          "desc": "Top-right panel. Medium close shot on the lead assassin in the lamplit hall: at the left-center near the top, a lean man in a torn dark blue coat kneels bound with his chin lifted and his eyes blazing with defiance, his mouth open as he speaks without fear; the lamp flame highlights the hard lines of his face, and behind him a comrade nods in silence. The top-right corner of this panel is open pale lamplit wall away from his face. A debt of gratitude."
+        },
+        {
+          "pos": "bottom left, medium princess-mercy shot",
+          "desc": "Bottom-left panel. Medium shot in the corridor outside the heir's chamber at night: at the left-center, the older noblewoman in the dark blue court robe stands calm and sorrowful and raises one hand to decline, her face wet with tears but firm; before her Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, bows with cupped hands, and a soldier waits at the side. The lower-left corner of this panel is open pale corridor wall away from her face. Mercy without cruelty."
+        },
+        {
+          "pos": "bottom right, wide dawn execution shot",
+          "desc": "Bottom-right panel. Wide shot outside the gate of the post station at grey dawn: at the left-center, three bound men in dark blue coats kneel in a row on the frosty ground with their heads held high and their faces calm; soldiers stand behind them with drawn blades, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, watches from the steps, and a thin mist hangs over the empty street. The bottom-right corner of this panel is open pale dawn sky away from their faces. Unbowed to the last."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三刺客直言为徐盛门\n客，只求为故主报仇，\n并无党羽；王妃叹其\n节义，命斩之足矣。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刺客",
+          "style": "round",
+          "text": "为报故主，\n死又何惧！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7136949,
+            0.0817057,
+            0.0703125,
+            0.0537109
+          ],
+          "tail_to": [
+            0.7486213,
+            0.1083984
+          ],
+          "xy": [
+            0.8318015,
+            0.0084635
+          ]
+        },
+        {
+          "speaker": "王妃",
+          "style": "round",
+          "text": "节义之士，\n杀之已足！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0951287,
+            0.5667318,
+            0.0620404,
+            0.055013
+          ],
+          "tail_to": [
+            0.1254596,
+            0.5940755
+          ],
+          "xy": [
+            0.2922794,
+            0.5045573
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "依礼葬之，\n勿加号令！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8488051,
+            0.6858724,
+            0.0234375,
+            0.0198568
+          ],
+          "tail_to": [
+            0.8607537,
+            0.695638
+          ],
+          "xy": [
+            0.8318015,
+            0.578776
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "玄德闻丧 · 葬子立孙",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳汉宫与荆州景升墓畔 · 日",
+      "setting_en": "The great hall of Luoyang in pale daylight and a green hillside by an old governor's tomb in Jingzhou: a weeping grandfather holding a small grandson, a brush writing a gentle edict and a fresh grave, a mood of grief, forgiveness and continuity.",
+      "leave": "open pale hall wall at the top-left and upper-right of panel 1, open pale hall wall at the lower-left of panel 2, and open pale hillside mist at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide grandfather-grief shot",
+          "desc": "Top wide panel. Wide shot inside the great hall of Luoyang in pale daylight: at the right-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth sits on a raised dais with tears streaming down his face, one arm wrapped around a small boy of about nine in plain white mourning clothes who kneels against him with bright bold eyes; before them ministers in court robes bow their heads, and a scroll lies unrolled on a low table. The top-left corner and the upper-right area of this panel are open pale hall wall away from their faces. A grandfather's grief."
+        },
+        {
+          "pos": "bottom left, medium edict-writing shot",
+          "desc": "Bottom-left panel. Medium shot inside a quiet side chamber of the hall: at the left-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap sits at a low desk with a brush in his hand, brushing ink across a long strip of silk with a calm, gentle face; a bronze inkstone and a lamp sit beside him, and an attendant waits at the door. The lower-left corner of this panel is open pale hall wall away from his face. Words that forgive."
+        },
+        {
+          "pos": "bottom right, medium hillside burial shot",
+          "desc": "Bottom-right panel. Medium-wide shot on a green hillside beside an old governor's tomb in Jingzhou in soft daylight: at the right-center, the older noblewoman in a dark blue court robe stands with her hands folded before a fresh earthen grave, her face calm in sorrow; beside her Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, and a row of soldiers bow their heads, white mourning banners (plain solid white cloth, no writing) lift gently in the breeze, and a small boy in white kneels at the grave's foot. The bottom-right corner of this panel is open pale hillside mist away from their faces. Laid to rest beside an old governor's tomb."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "玄德得报流涕，令庞\n士元代书：可葬景升\n墓畔；见王孙刘谌缟\n素跪拜，抱之痛哭。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "此子英年，\n弃我先逝！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "刺客难防，\n非卿之罪！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "王妃",
+          "style": "round",
+          "text": "世子入土，\n惟愿安息。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6585478,
+            0.664388,
+            0.0372243,
+            0.0341797
+          ],
+          "tail_to": [
+            0.6769301,
+            0.6813151
+          ],
+          "xy": [
+            0.4604779,
+            0.6516927
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "吕蒙 · 分兵救亡",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫与吴军大营、分兵大道 · 日",
+      "setting_en": "The Wu court at Jianye and a dusty crossroads outside a Wu camp in daylight: a lord dispatching reinforcements, a commander planning at a map and two long columns marching out, a mood of urgent resolve and cold strategic dread.",
+      "leave": "open pale court wall at the top-left and upper-left of panel 1, and open pale road dust at the upper-right and lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium lord-command shot",
+          "desc": "Top-left panel. Medium shot inside the Wu court at Jianye in daylight: at the lower-center, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits on a raised seat in a dark red robe with a jade belt, leaning forward and raising one hand in command, his square handsome face firm; before him a wild fearless Wu warrior in sleeveless leather-and-iron armor with a red sash bows with a cupped fist, and courtiers stand along the pillars. The top-left corner and the upper-left area of this panel are open pale court wall away from their faces. Reinforcements for the front."
+        },
+        {
+          "pos": "bottom left, medium map-plan shot",
+          "desc": "Bottom-left panel. Medium shot inside a Wu command tent in daylight: at the left-center, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre stands over a table with a wide map, one hand planted on the wood and the other pointing at a river crossing, his sharp tanned face hard with resolve; two Wu officers in dark armor lean in to study the map, and a courier waits at the tent flap. The bottom-left corner of this panel is open pale tent wall away from his face. Two arrows, one gamble."
+        },
+        {
+          "pos": "right tall, tall two-column march shot",
+          "desc": "Right tall panel. Tall wide shot at a dusty crossroads outside a Wu camp in daylight, where the road forks across open ground. At the upper right, Lu Meng, a lean Wu commander in his thirties with a sharp tanned face, wolf-like eyes and a short beard, wearing dark Wu armor and a plain leather helmet, wielding a long sabre rides at the head of a long column of Wu infantry and archers marching toward the left fork, his sharp face set. At the lower right, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow rides at the head of a second long column of Wu soldiers with raised sabres and bows marching up the right fork, his fierce bearded face bright with eagerness. Both columns march under plain solid dark red banners (no writing), and dust rises behind them while tents line the horizon. The upper right and lower right open spaces beside the riders are pale road dust away from their faces. Two columns, one desperate hope."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刺杀世子之讯传遍江\n淮，吕蒙以唇亡齿寒\n激励将士，分兵两路：\n吕蒙袭封邱，甘宁袭马超。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "吕蒙",
+          "style": "round",
+          "text": "分作二军，\n一袭封邱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6714154,
+            0.1904297,
+            0.0537684,
+            0.0432943
+          ],
+          "tail_to": [
+            0.6980699,
+            0.2119141
+          ],
+          "xy": [
+            0.6654412,
+            0.0260417
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "再遣甘宁，\n率兵助战！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "甘宁领命，\n直取马超！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "封邱/延津 · 溃围东走",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "封邱城外与延津城下 · 日",
+      "setting_en": "The plain before Fengqiu in dusty daylight and the gate of Yanjin at dawn: a feigned siege and withdrawal, a wild charge on a camp and a desperate breakout through pits and flames, a mood of chaos, sacrifice and narrow escape.",
+      "leave": "open pale dusty sky at the top-left and mid-left of panel 1, open pale dawn sky at the upper-right of panel 2, and open pale battle smoke at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, wide feigned-siege shot",
+          "desc": "Top-left panel. Wide shot on the plain before Fengqiu in dusty daylight: at the lower-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear gallops forward on his white warhorse at the head of three thousand Shu cavalry, his long silver-tipped spear leveled, his white cloak streaming; beside him rides Ma Yunlu, a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing silver-white riding armor with a red sash, wielding a long silver spear; ahead of them Wu troops in dark armor fall back in good order under plain solid dark red banners (no writing), while a rank of Wu crossbowmen looses a volley of bolts from the right. The top-left corner and the mid-left area of this panel are open pale dusty sky away from their faces. A feint that lures the rescuer."
+        },
+        {
+          "pos": "top right, wide dawn-camp charge shot",
+          "desc": "Top-right panel. Wide action shot at dawn on the edge of Ma Chao's camp before Yanjin: at the center, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow charges in at the head of a wild surge of Wu soldiers, his long sabre raised high and his red sash flying; before him Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear spurs his white warhorse out of the camp gate with his long silver spear leveled, his silver lion helmet bright, while around them Shu and Wu officers clash on foot and horseback in a storm of dust. The upper-right corner of this panel is open pale dawn sky away from their faces. A wild dawn charge."
+        },
+        {
+          "pos": "bottom, wide breakout shot",
+          "desc": "Bottom wide panel. Wide battle shot at the gate of Yanjin at dawn: at the right-center, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands astride the road with his long serpent halberd sweeping in a wide arc, his dark tanned face roaring as Wei and Shu soldiers lock in desperate combat; behind him at the center, Sima Yi, a sinister strategist-general in his thirties with a pale narrow face, hooded hawk eyes and a thin mustache, wearing a black robe over dark armor and a tall black cap and a wan advisor in a dark plum robe are hurried away on horseback by a knot of Wei generals through the dust; at the left, two Wei riders plunge into a covered pit while their comrades pour forward over the filled trench; smoke and torn plain solid dark banners (no writing) choke the air. The lower-right corner of this panel is open pale battle smoke away from their faces. A breakout bought with blood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕蒙围封邱诱赵云来\n救，旋即退兵；甘宁\n倍道闯马超营，延津\n曹兵乘势溃围东走。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "马超休走，\n甘宁来也！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6787684,
+            0.1422526,
+            0.066636,
+            0.0432943
+          ],
+          "tail_to": [
+            0.7118566,
+            0.163737
+          ],
+          "xy": [
+            0.8272059,
+            0.0058594
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "吕蒙休狂，\n赵云来也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "休放走了\n司马懿！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    }
+  ]
+}

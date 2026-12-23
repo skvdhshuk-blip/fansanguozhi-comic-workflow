@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日黎明，徐晃尽起\n襄陵之兵东行；马超马岱\n两翼伏击，晃跌入陷坑，\n步战杀伤百余，力尽自刎。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐晃",
+      "text": "中伏了！\n且战且走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        896,
+        180,
+        84,
+        89
+      ],
+      "tail": {
+        "to": [
+          937,
+          224
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "徐晃落坑，\n挠钩并起！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 18,
+      "y": 780,
+      "face": [
+        80,
+        951,
+        53,
+        69
+      ],
+      "tail": {
+        "to": [
+          107,
+          987
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "援绝力尽，\n血战而亡，\n可敬可叹！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 713,
+      "y": 890,
+      "face": [
+        896,
+        1077,
+        77,
+        119
+      ],
+      "tail": {
+        "to": [
+          935,
+          1138
+        ]
+      }
+    }
+  ]
+}

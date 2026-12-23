@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕凯急报至成都，\n世子刘禅召法正商议；\n法正言吕凯足可御蛮，\n荐孔明夫人黄氏往援。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "法正",
+      "text": "吕凯兵足，\n孟获虽众，\n不难破也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "刘禅",
+      "text": "前军正殷，\n川中后患，\n宜速殄除！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 29,
+      "y": 194,
+      "face": [
+        250,
+        215,
+        79,
+        100
+      ],
+      "tail": {
+        "to": [
+          290,
+          265
+        ]
+      }
+    },
+    {
+      "speaker": "法正",
+      "text": "唯世子亲往\n求之，可退\n蛮兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

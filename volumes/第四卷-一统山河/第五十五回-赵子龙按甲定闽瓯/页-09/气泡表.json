@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "周翼入番禺见虞翻手谕；\n苍梧开门降，蒋珪得桂林，\n日南九真诸郡皆下；蒋琬\n自民间搜出刘璋父子。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "周翼",
+      "text": "虞翻遗命，\n早已料此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 250,
+      "y": 190,
+      "face": [
+        137,
+        280,
+        98,
+        104
+      ],
+      "tail": {
+        "to": [
+          190,
+          350
+        ]
+      }
+    },
+    {
+      "speaker": "蒋珪",
+      "text": "桂林已下，\n直取交趾！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 880,
+      "face": [
+        150,
+        992,
+        64,
+        72
+      ],
+      "tail": {
+        "to": [
+          175,
+          1050
+        ]
+      }
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "九郡荡平，\n飞报洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 1250,
+      "face": [
+        934,
+        1032,
+        83,
+        113
+      ],
+      "tail": {
+        "to": [
+          975,
+          1120
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹丕乘夜出北门赴辽\n东，程昱出城抄姜维\n后路；曹丕得脱，程\n昱回城被魏延生擒。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹丕",
+      "text": "幽州之事，\n尽托程卿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        820,
+        224,
+        54,
+        70
+      ],
+      "tail": {
+        "to": [
+          847,
+          259
+        ]
+      }
+    },
+    {
+      "speaker": "程昱",
+      "text": "陛下速行，\n昱死守此城",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 317,
+      "y": 295,
+      "face": [
+        130,
+        227,
+        68,
+        78
+      ],
+      "tail": {
+        "to": [
+          164,
+          266
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "程昱老儿，\n已被我擒！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        760,
+        884,
+        68,
+        78
+      ],
+      "tail": {
+        "to": [
+          794,
+          923
+        ]
+      }
+    }
+  ]
+}

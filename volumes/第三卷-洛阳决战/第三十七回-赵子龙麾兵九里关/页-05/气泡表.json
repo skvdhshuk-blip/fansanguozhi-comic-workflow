@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云自九里关轻骑\n直袭汝南，又连下\n上蔡郾陵舞阳沈邱，\n进逼临颍，许昌大震。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "轻骑兼程，\n直取汝南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "廖化",
+      "text": "连下上蔡\n郾陵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 216,
+      "y": 812,
+      "face": [
+        175,
+        1029,
+        60,
+        66
+      ],
+      "tail": {
+        "to": [
+          206,
+          1062
+        ]
+      }
+    },
+    {
+      "speaker": "于禁",
+      "text": "汝南已失，\n归路断绝！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 815,
+      "y": 1096,
+      "face": [
+        835,
+        925,
+        36,
+        39
+      ],
+      "tail": {
+        "to": [
+          854,
+          946
+        ]
+      }
+    }
+  ]
+}

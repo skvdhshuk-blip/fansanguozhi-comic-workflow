@@ -1,0 +1,79 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "阌乡克复，张翼\n记首功；黄忠\n督诸军向函谷\n进发。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "穷寇勿追，\n归师勿遏。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "邓艾",
+      "text": "阌乡已失，\n归路已断！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 900,
+      "face": [
+        189,
+        874,
+        62,
+        99
+      ],
+      "tail": {
+        "to": [
+          224,
+          920
+        ]
+      }
+    },
+    {
+      "speaker": "邓艾",
+      "text": "虚设旌旗，\n退入洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云夫妇至新蔡，\n深沟高垒，凭城拒敌；\n徐盛督兵蚁附登城，灰瓶\n滚木如雨，吴兵损千余人。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐盛",
+      "text": "擂鼓攻城，\n先登者赏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 16,
+      "face": [
+        891,
+        183,
+        80,
+        97
+      ],
+      "tail": {
+        "to": [
+          932,
+          232
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "深沟高垒，\n凭城拒敌；\n待其气衰！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 312,
+      "y": 38,
+      "face": [
+        119,
+        241,
+        72,
+        89
+      ],
+      "tail": {
+        "to": [
+          155,
+          287
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "开城出击，\n弓弩齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

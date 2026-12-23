@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰疾风骤雨围住\n邢台，东门南门相\n继被破，文鸯堵门\n死战；幸马超兵至。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李典",
+      "text": "东门已破，\n杀入城中！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 802,
+      "y": 227,
+      "face": [
+        702,
+        356,
+        66,
+        66
+      ],
+      "tail": {
+        "to": [
+          735,
+          389
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "围住邢台，\n休放一个！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 140,
+      "y": 163,
+      "face": [
+        250,
+        372,
+        62,
+        62
+      ],
+      "tail": {
+        "to": [
+          281,
+          403
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "曹彰休走，\n马超来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

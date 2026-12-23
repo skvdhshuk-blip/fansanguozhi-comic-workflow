@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "文鸯张翼至禹县，张翼\n力主不扰百姓，扬兵\n绕城；曹洪追出中伏，\n张翼假马超惊溃曹兵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹洪",
+      "text": "不雪此耻，\n何以为人！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 910,
+      "y": 75,
+      "face": [
+        777,
+        211,
+        48,
+        48
+      ],
+      "tail": {
+        "to": [
+          801,
+          236
+        ]
+      }
+    },
+    {
+      "speaker": "张翼",
+      "text": "吊民伐罪，\n何必残民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 63,
+      "face": [
+        344,
+        277,
+        29,
+        34
+      ],
+      "tail": {
+        "to": [
+          358,
+          294
+        ]
+      }
+    },
+    {
+      "speaker": "张翼",
+      "text": "曹洪休走，\n马超在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 216,
+      "y": 826,
+      "face": [
+        174,
+        1042,
+        34,
+        48
+      ],
+      "tail": {
+        "to": [
+          190,
+          1065
+        ]
+      }
+    }
+  ]
+}

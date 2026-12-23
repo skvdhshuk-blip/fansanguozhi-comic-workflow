@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "姜维领兵直取章邱，\n齐东望风而下；\n吕蒙遣陆逊南还，\n自誓死守濮阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "淮北既失，\n齐东复危，\n大势去矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "伯言速还\n淮南，蒙与\n诸将死守\n此土矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 288,
+      "y": 788,
+      "face": [
+        154,
+        925,
+        58,
+        88
+      ],
+      "tail": {
+        "to": [
+          183,
+          969
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "明日战场，\n有死无生！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

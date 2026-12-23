@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云设宴款待，姜维同坐；\n姜维马岱旧交，临别洒泪；\n马超留十日，游遍名胜；\n百姓沿街争睹。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "左辅右弼，\n中朝调度\n得宜！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "天水患难，\n今朝别去，\n各自珍重！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 12,
+      "y": 814,
+      "face": [
+        131,
+        964,
+        56,
+        70
+      ],
+      "tail": {
+        "to": [
+          148,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "孟起珍重，\n早报平安！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 552,
+      "y": 1102,
+      "face": [
+        758,
+        933,
+        70,
+        93
+      ],
+      "tail": {
+        "to": [
+          793,
+          980
+        ]
+      }
+    }
+  ]
+}

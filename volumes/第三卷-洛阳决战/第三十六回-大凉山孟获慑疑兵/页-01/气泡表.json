@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕范浮海至交趾，\n贺齐遣使携金珠入\n昆明，唆孟获起兵\n犯越隽；孟获大掠而出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孟获",
+      "text": "吴王厚礼，\n某便起兵\n攻越隽！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 888,
+      "y": 36,
+      "face": [
+        695,
+        190,
+        124,
+        134
+      ],
+      "tail": {
+        "to": [
+          755,
+          255
+        ]
+      }
+    },
+    {
+      "speaker": "孟获",
+      "text": "直取越隽，\n杀他个\n措手不及！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "吕凯",
+      "text": "孟获贪利，\n必倾巢来犯\n谨守勿战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 701,
+      "y": 1075,
+      "face": [
+        808,
+        942,
+        84,
+        98
+      ],
+      "tail": {
+        "to": [
+          850,
+          991
+        ]
+      }
+    }
+  ]
+}

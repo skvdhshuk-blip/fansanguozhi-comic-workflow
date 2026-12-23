@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹仁曹洪文聘自黑山\n聚众三五万，闻\n司马懿困东阿，\n兴兵来援，扎于城西。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹洪",
+      "text": "某愿当先，\n杀入汉营\n救都督！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 70,
+      "face": [
+        765,
+        282,
+        46,
+        56
+      ],
+      "tail": {
+        "to": [
+          788,
+          310
+        ]
+      }
+    },
+    {
+      "speaker": "曹仁",
+      "text": "吕蒙战死，\n都督被困，\n火速往救\n东阿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 380,
+      "face": [
+        146,
+        612,
+        46,
+        64
+      ],
+      "tail": {
+        "to": [
+          170,
+          650
+        ]
+      }
+    },
+    {
+      "speaker": "文聘",
+      "text": "汉兵围城\n甚密，不可\n轻进！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 800,
+      "face": [
+        782,
+        900,
+        62,
+        88
+      ],
+      "tail": {
+        "to": [
+          813,
+          940
+        ]
+      }
+    }
+  ]
+}

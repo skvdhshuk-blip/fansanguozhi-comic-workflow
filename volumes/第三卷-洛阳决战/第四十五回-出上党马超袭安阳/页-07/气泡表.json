@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云怒东吴取山东，\n玄德令云长镇许昌为援；\n授赵云都督青兖，自陈留\n渡河出封邱，夹攻司马懿。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "吴不费一矢\n而得山东，\n可恨！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "张翼",
+      "text": "封邱兵少，\n黑夜渡河，\n直抵城下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 285,
+      "y": 799,
+      "face": [
+        150,
+        912,
+        54,
+        66
+      ],
+      "tail": {
+        "to": [
+          177,
+          945
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "全军毕渡，\n直逼封邱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

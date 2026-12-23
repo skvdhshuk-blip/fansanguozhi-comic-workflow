@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "细作报曹兵增援偃师、\n运粮新安；孔明虑马超\n兵孤，飞檄长安发兵；\n云长元直亦防襄阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "飞檄长安，\n发兵二万\n赴宜阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 883,
+      "y": 62,
+      "face": [
+        732,
+        150,
+        104,
+        140
+      ],
+      "tail": {
+        "to": [
+          785,
+          220
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "曹操增兵，\n必窥襄阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 320,
+      "y": 20,
+      "face": [
+        116,
+        182,
+        107,
+        122
+      ],
+      "tail": {
+        "to": [
+          170,
+          242
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "增兵三万，\n足可大战\n曹彰！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 824,
+      "y": 920,
+      "face": [
+        653,
+        1017,
+        62,
+        87
+      ],
+      "tail": {
+        "to": [
+          685,
+          1062
+        ]
+      }
+    }
+  ]
+}

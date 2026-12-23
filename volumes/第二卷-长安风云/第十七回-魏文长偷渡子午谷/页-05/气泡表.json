@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "徐晃退保阌乡，\n孔明入主长安；\n玄德授以雍州，\n马超兵出陈仓。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "潼关已得，\n曹兵不得\n西下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "雍州之事，\n且付吾弟。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 18,
+      "y": 1082,
+      "face": [
+        130,
+        969,
+        62,
+        95
+      ],
+      "tail": {
+        "to": [
+          161,
+          1016
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "钟会据险，\n且先结营\n不战。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹丕兄弟遵遗命，夜葬操\n于漳河北岸；曹丕假父命\n赴幽州，曹彰留守许昌。\n马超截书，关羽箭传三城。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马岱",
+      "text": "乡民哪有\n这般胆色？\n搜他身上！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "老贼已死！\n我兄弟永无\n报仇之日！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 353,
+      "y": 782,
+      "face": [
+        152,
+        948,
+        84,
+        112
+      ],
+      "tail": {
+        "to": [
+          196,
+          1009
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "箭书千份，\n射入三城，\n曹兵尽知！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 744,
+      "y": 936,
+      "face": [
+        650,
+        1065,
+        53,
+        79
+      ],
+      "tail": {
+        "to": [
+          676,
+          1105
+        ]
+      }
+    }
+  ]
+}

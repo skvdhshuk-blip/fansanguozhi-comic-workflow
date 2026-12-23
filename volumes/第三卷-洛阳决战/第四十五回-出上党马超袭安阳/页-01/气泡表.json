@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超率五万众渡孟津，\n会王平于上党；王平献策：\n轻骑出玉峡关袭安阳，别遣\n一军出壶口，直捣邯郸。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "久镇上党，\n特来相会！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 829,
+      "y": 12,
+      "face": [
+        716,
+        128,
+        47,
+        67
+      ],
+      "tail": {
+        "to": [
+          740,
+          162
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "愿领轻骑，\n出玉峡关！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 464,
+      "y": 530,
+      "face": [
+        240,
+        602,
+        72,
+        90
+      ],
+      "tail": {
+        "to": [
+          276,
+          647
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "子均之策，\n正合我意！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

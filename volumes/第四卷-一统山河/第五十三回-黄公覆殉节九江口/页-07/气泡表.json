@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "程普退至乌江，前有\n马超截住，后有张飞\n追到；文鸯一箭射中\n后心，张飞一矛刺翻。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "程普",
+      "text": "前有马超，\n后有张飞，\n进退无路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 281,
+      "y": 32,
+      "face": [
+        482,
+        276,
+        60,
+        74
+      ],
+      "tail": {
+        "to": [
+          512,
+          313
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "程普休走，\n看箭！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 247,
+      "y": 817,
+      "face": [
+        115,
+        999,
+        52,
+        50
+      ],
+      "tail": {
+        "to": [
+          141,
+          1024
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "一矛刺翻，\n程普授首！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 567,
+      "y": 1139,
+      "face": [
+        735,
+        940,
+        88,
+        76
+      ],
+      "tail": {
+        "to": [
+          779,
+          978
+        ]
+      }
+    }
+  ]
+}

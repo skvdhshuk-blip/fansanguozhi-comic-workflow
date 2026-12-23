@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孙英决意远走，传谕\n州县望风迎降；府库\n财物典籍尽载海船，\n合吏民数万浮海。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "虞汜",
+      "text": "吏民数万，\n同舟浮海！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 780,
+      "y": 300,
+      "face": [
+        701,
+        451,
+        53,
+        65
+      ],
+      "tail": {
+        "to": [
+          735,
+          490
+        ]
+      }
+    },
+    {
+      "speaker": "孙英",
+      "text": "府库典籍，\n尽载舟中，\n勿扰百姓！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "孙英",
+      "text": "故土虽舍，\n宗祀不绝！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 1000,
+      "face": [
+        942,
+        1161,
+        92,
+        126
+      ],
+      "tail": {
+        "to": [
+          1000,
+          1230
+        ]
+      }
+    }
+  ]
+}

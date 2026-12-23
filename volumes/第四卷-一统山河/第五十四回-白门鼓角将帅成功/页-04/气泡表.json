@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孙亮哭别祖庙，携神\n主登舟；陆逊整理舟\n楫，文武去留各半；\n诸葛瑾绝裾赴船。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瑾",
+      "text": "受孙氏三世\n厚恩，义同\n生死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孙亮",
+      "text": "卿忠恳至此\n孤负卿矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "孙亮",
+      "text": "子布受先王\n知遇，何图\n一至于此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 790,
+      "y": 1030,
+      "face": [
+        612,
+        928,
+        60,
+        74
+      ],
+      "tail": {
+        "to": [
+          645,
+          965
+        ]
+      }
+    }
+  ]
+}

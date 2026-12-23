@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长与徐庶议，遣关平\n驰书荆州，请玄德移驻\n南阳以壮前敌；玄德得书\n大喜，决意北行。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马谡",
+      "text": "许昌危如\n累卵，谨为\n大王贺！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 650,
+      "y": 30,
+      "face": [
+        594,
+        195,
+        87,
+        117
+      ],
+      "tail": {
+        "to": [
+          638,
+          255
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "老贼亦有\n死日耶！\n天命助汉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "驾幸南阳，\n恢复中原，\n非进不可！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 618,
+      "y": 1043,
+      "face": [
+        901,
+        855,
+        116,
+        140
+      ],
+      "tail": {
+        "to": [
+          959,
+          925
+        ]
+      }
+    }
+  ]
+}

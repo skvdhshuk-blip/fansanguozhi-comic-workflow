@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日平明再战，云騄望见\n吴阵后尘土冲天，知有马队\n来援，自领西凉骑迎击，\n一枪刺死胡车儿。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马云騄",
+      "text": "江东有马队\n来援，某家\n去迎击！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 40,
+      "face": [
+        805,
+        300,
+        62,
+        89
+      ],
+      "tail": {
+        "to": [
+          830,
+          345
+        ]
+      }
+    },
+    {
+      "speaker": "胡车儿",
+      "text": "西凉女子，\n也敢挡我\n胡车儿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 160,
+      "y": 800,
+      "face": [
+        170,
+        975,
+        51,
+        92
+      ],
+      "tail": {
+        "to": [
+          196,
+          1011
+        ]
+      }
+    },
+    {
+      "speaker": "马云騄",
+      "text": "胡车儿，\n看枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 1414,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿痛失爱子，暗\n中落泪；留毋丘俭董\n昭守封邱，自还延津。\n孔明撤围，分军补云。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "撤围纵归，\n分军救援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 820,
+      "y": 15,
+      "face": [
+        662,
+        170,
+        82,
+        98
+      ],
+      "tail": {
+        "to": [
+          703,
+          219
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "收殓三将，\n勿乱军心。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 155,
+      "face": [
+        166,
+        184,
+        66,
+        84
+      ],
+      "tail": {
+        "to": [
+          199,
+          226
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "元直奉云长\n之命来援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 480,
+      "y": 1066,
+      "face": [
+        630,
+        905,
+        56,
+        82
+      ],
+      "tail": {
+        "to": [
+          658,
+          946
+        ]
+      }
+    }
+  ]
+}

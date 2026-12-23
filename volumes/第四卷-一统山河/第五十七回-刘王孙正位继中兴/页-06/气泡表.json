@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长辞大将军，仍以\n大司马兼骠骑，剑履上\n殿；庞统拜丞相，文武\n序官，复建安旧制。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "关羽",
+      "text": "先帝旧官，\n云不敢拜\n大将军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 395,
+      "face": [
+        160,
+        220,
+        75,
+        115
+      ],
+      "tail": {
+        "to": [
+          197,
+          277
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "文武叙官，\n各复旧制！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 790,
+      "face": [
+        78,
+        952,
+        56,
+        84
+      ],
+      "tail": {
+        "to": [
+          106,
+          994
+        ]
+      }
+    },
+    {
+      "speaker": "司马徽",
+      "text": "朝廷厚礼，\n老夫敢不\n出山！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 570,
+      "y": 892,
+      "face": [
+        748,
+        1050,
+        34,
+        44
+      ],
+      "tail": {
+        "to": [
+          765,
+          1072
+        ]
+      }
+    }
+  ]
+}

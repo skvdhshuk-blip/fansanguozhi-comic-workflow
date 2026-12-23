@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿悟汉兵专除满\n宠牵招；遂以张郃徐晃\n为左右军，李典来助，\n自领中军与孔明相持。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "损兵不大，\n只折满宠\n牵招二人。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "若徐晃再\n为所算，\n新安必失！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 310,
+      "y": 26,
+      "face": [
+        167,
+        220,
+        46,
+        52
+      ],
+      "tail": {
+        "to": [
+          190,
+          246
+        ]
+      }
+    },
+    {
+      "speaker": "徐晃",
+      "text": "右军谨守，\n再不为诱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        995,
+        1074,
+        68,
+        67
+      ],
+      "tail": {
+        "to": [
+          1029,
+          1107
+        ]
+      }
+    }
+  ]
+}

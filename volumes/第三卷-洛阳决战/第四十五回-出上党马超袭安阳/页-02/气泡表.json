@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平急行，黄昏抵安阳城下\n乘其未备，急攻西门；李严\n外攻，曹兵自相践踏，逃走\n一空，曹彪无下落。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "王平抢门，\n我来助攻！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "趁其未闭，\n抢门而入！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "曹彪已走，\n抚定居民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 574,
+      "y": 830,
+      "face": [
+        488,
+        986,
+        68,
+        96
+      ],
+      "tail": {
+        "to": [
+          522,
+          1034
+        ]
+      }
+    }
+  ]
+}

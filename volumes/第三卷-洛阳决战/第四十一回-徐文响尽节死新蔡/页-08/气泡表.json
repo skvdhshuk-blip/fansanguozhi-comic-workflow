@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操扶病登朝，见许昌\n城外火光烛天，惊倒于地；\n曹彰赶回退马超，操张目\n视之含笑而逝，年六十六。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "朕命在旦夕\n秘不发丧\n由地道出棺\n葬漳河北岸",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "殓毕密告\n文远仲达\n任城守许昌\n汝赴幽州",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 277,
+      "y": 1148,
+      "face": [
+        82,
+        925,
+        102,
+        107
+      ],
+      "tail": {
+        "to": [
+          132,
+          979
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "马超已退，\n许昌无恙，\n父王安心！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

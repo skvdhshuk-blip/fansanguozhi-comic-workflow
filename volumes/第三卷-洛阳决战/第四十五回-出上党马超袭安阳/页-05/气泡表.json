@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明全师渡河，举酒贺功；\n姜维已取邯郸，马超王平\n往取邢台，魏延出井陉取\n常山；张飞为先锋攻原武。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "河北首功，\n二位当之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        852,
+        186,
+        85,
+        103
+      ],
+      "tail": {
+        "to": [
+          895,
+          238
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "此皆子均\n一人之功！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 207,
+      "y": 782,
+      "face": [
+        102,
+        915,
+        78,
+        93
+      ],
+      "tail": {
+        "to": [
+          141,
+          962
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "取威定霸，\n在此一举！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 738,
+      "y": 883,
+      "face": [
+        978,
+        935,
+        38,
+        50
+      ],
+      "tail": {
+        "to": [
+          997,
+          960
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "忽接汉中王驾崩消息，\n张飞号啕大哭，设位致\n祭，每日率文武哭临。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马谡",
+      "text": "曹彰必乘丧\n内犯，都督\n宜筹御敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 619,
+      "y": 25,
+      "face": [
+        588,
+        170,
+        74,
+        86
+      ],
+      "tail": {
+        "to": [
+          640,
+          230
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "方寸已乱，\n诸事便请\n处分！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 267,
+      "y": 867,
+      "face": [
+        78,
+        1000,
+        74,
+        78
+      ],
+      "tail": {
+        "to": [
+          115,
+          1039
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "幽州付公，\n某自出巡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 773,
+      "y": 1143,
+      "face": [
+        604,
+        985,
+        80,
+        86
+      ],
+      "tail": {
+        "to": [
+          644,
+          1028
+        ]
+      }
+    }
+  ]
+}

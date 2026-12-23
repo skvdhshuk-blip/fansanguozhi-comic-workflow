@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿闻吕蒙已死，\n挥兵急退东阿；\n马超追一程即止，\n孔明遣将分路追击。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "吕蒙已死，\n全军速退\n东阿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 250,
+      "face": [
+        704,
+        130,
+        64,
+        64
+      ],
+      "tail": {
+        "to": [
+          760,
+          185
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "元帅有令，\n不必深入，\n且住一程！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1080,
+      "face": [
+        102,
+        936,
+        58,
+        68
+      ],
+      "tail": {
+        "to": [
+          131,
+          970
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "东吴精锐，\n尽于此役！\n传令各军\n分路追敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

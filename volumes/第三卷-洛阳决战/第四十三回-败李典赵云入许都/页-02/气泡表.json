@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李典坚垒难拔，黄武献计造\n撞车炮石；铁首木牛拖曳，\n竹弓飞石，六七日制成；\n撞车一举，曹垒崩塌。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "撞车既成，\n可破坚垒！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "李典",
+      "text": "垒破了！\n快护营栅！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        107,
+        1145,
+        82,
+        86
+      ],
+      "tail": {
+        "to": [
+          149,
+          1189
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "红旗一展，\n破此坚营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1100,
+      "face": [
+        855,
+        948,
+        60,
+        82
+      ],
+      "tail": {
+        "to": [
+          885,
+          988
+        ]
+      }
+    }
+  ]
+}

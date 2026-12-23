@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙飞檄召甘宁\n守江夏，令潘璋\n陈武各领三百\n白衣，驾商船。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "甘宁",
+      "text": "兴霸来守\n江夏，将军\n放心！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        749,
+        99,
+        87,
+        130
+      ],
+      "tail": {
+        "to": [
+          793,
+          164
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "白衣摇橹，\n暗藏刀兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 15,
+      "y": 270,
+      "face": [
+        183,
+        139,
+        78,
+        99
+      ],
+      "tail": {
+        "to": [
+          223,
+          188
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "舟师接应\n陆兵出羊楼",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 762,
+      "y": 899,
+      "face": [
+        625,
+        990,
+        48,
+        69
+      ],
+      "tail": {
+        "to": [
+          652,
+          1021
+        ]
+      }
+    }
+  ]
+}

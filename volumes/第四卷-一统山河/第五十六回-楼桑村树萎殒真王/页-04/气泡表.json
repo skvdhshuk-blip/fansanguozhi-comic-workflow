@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "是夜玄德驾崩，四顾命\n大臣入临；扶王孙刘谌\n即汉中王位，上尊号\n昭烈，奉安惠陵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "主上驾崩，\n速定大位！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 482,
+      "face": [
+        108,
+        246,
+        96,
+        74
+      ],
+      "tail": {
+        "to": [
+          132,
+          283
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "尊先帝为\n昭烈皇帝，\n庙号高宗！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 836,
+      "face": [
+        136,
+        943,
+        72,
+        72
+      ],
+      "tail": {
+        "to": [
+          172,
+          979
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "奉安惠陵，\n大丧如礼。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 580,
+      "y": 1370,
+      "face": [
+        630,
+        1128,
+        72,
+        82
+      ],
+      "tail": {
+        "to": [
+          666,
+          1169
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操闻阌乡、渑池\n两路告急，飞檄\n许褚守渑池、张辽\n赴叶县、曹彰驻荥阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "臣自领青州\n兵赴洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "两路告急，\n孤当速调\n诸将！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 290,
+      "face": [
+        285,
+        160,
+        75,
+        105
+      ],
+      "tail": {
+        "to": [
+          320,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "末将即赴\n叶县迎敌！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 740,
+      "y": 790,
+      "face": [
+        621,
+        912,
+        73,
+        99
+      ],
+      "tail": {
+        "to": [
+          660,
+          954
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# 运行态与中间产物（queue_state / 日志 / 构建输出默认写到 build/）
+build/
+*.log
+queue_state.json
+
+# 生成的大体积页面文件（只保留 prompt.txt / 气泡表.json / 分镜脚本.md）
+volumes/**/*.png
+volumes/**/*.jpg
+volumes/**/*.report.json
+volumes/**/*.meta.json
+volumes/**/旧版-*/
+
+# 成品与大文件
+*.pdf

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞奉命出赴幽州，\n还经故里楼桑村，\n见村中大树一夕而陨；\n飞书驰报洛阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "里中父老",
+      "text": "神树忽倒，\n主上堪忧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 742,
+      "y": 243,
+      "face": [
+        655,
+        476,
+        60,
+        76
+      ],
+      "tail": {
+        "to": [
+          685,
+          514
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "楼桑树陨，\n恐不利于\n今上！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "翼德手书，\n楼桑树陨！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

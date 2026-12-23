@@ -1,0 +1,821 @@
+{
+  "no": 2,
+  "folder": "第二回-战江夏孙氏雪前仇",
+  "title": "战江夏孙氏雪前仇",
+  "summary": "徐庶母子团圆，孔明定策分屯襄阳南阳；孙权雪江夏旧仇，甘宁斩吕公、黄祖自刎祢衡墓；刘表临终让州，玄德领荆州牧。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "新野城门 · 母子重圆",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "新野城门外 · 秋日午后",
+      "setting_en": "Outside the grey-brick gate of Xinye on a bright autumn afternoon, late Han dynasty: a dusty road lined with golden trees and low officials' carriages, a dark tiled gate tower, grey city walls, warm golden sunlight against muted slate-blue shadows, a tearful, joyful reunion.",
+      "leave": "open pale autumn sky at the top-left and upper-right of panel 1, open pale wall and sky at the lower-left of panel 2, and open pale dusty road at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot at the city gate",
+          "desc": "Top wide panel, wide shot outside the grey-brick gate of Xinye on a bright autumn afternoon: at the left-center, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist kneels beside a plain bare wooden carriage (no writing, no signs) with arms outstretched and tears on his cheeks, while a dignified old woman in her sixties with silver hair in a neat bun and a plain dark blue widow's robe steps down and touches his head; at the center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands beside a white horse; at the right, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth raises a bronze wine cup, smiling gratefully, while a white-robed strategist and a green-armored warrior stand behind him; grey brick walls, a dark tiled gate tower and golden foliage behind; warm amber sunlight against cold slate-blue shadows; the top-left corner of this panel is open pale autumn sky away from the faces, and the upper-right area of this panel is open pale autumn sky away from his face. Joyful, tearful reunion."
+        },
+        {
+          "pos": "bottom left, emotional medium two-shot beside the carriage",
+          "desc": "Bottom-left panel, emotional medium two-shot beside the carriage: at the left-center, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist half kneels on the dusty ground and presses his forehead to the hand of the old woman, who sits in the bare wooden carriage doorway (no writing, no signs) in her plain dark blue widow's robe with silver hair in a neat bun and tears rolling down her lined cheeks; his slate-blue robe is dusty from travel and a cloth bundle lies on the ground beside him; behind them the carriage shaft, a tethered horse and an autumn tree with golden foliage; warm late sunlight and deep slate-blue shadows, crisp ink outlines, tender sorrow; the lower-left side of this panel is open pale wall and sky away from the faces. Tender, tearful relief."
+        },
+        {
+          "pos": "bottom right, medium shot at the gate steps",
+          "desc": "Bottom-right panel, medium shot at the gate steps: at the right side, the dignified old woman in her sixties with silver hair in a neat bun, a lined kind face and clear stern eyes, wearing a plain dark blue widow's robe bows low with both hands clasped, stubbornly refusing to step inside first; at the left-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth bends forward with both hands gently supporting her arm, his face warm and respectful; behind them a white-robed strategist and a row of officials wait with bowed heads, grey city walls and a dark tiled gate tower rising against the pale sky, autumn sunlight warming the dust of the road; the lower-right corner of this panel is open pale dusty road away from her face. Respectful, moved mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "关羽拒却曹兵，\n护徐母车驾回新野；\n徐庶出城五里迎母，\n母子抱头痛哭。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "非子龙，\n几令操断\n吾一臂矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "老母得归，\n皆诸公\n再造之恩！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "徐母",
+          "style": "round",
+          "text": "使君以孝\n示天下，\n贱妾何以\n克当！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "新野内堂 · 拜将定策",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "新野县衙议事厅与城门外官道 · 清晨",
+      "setting_en": "The council hall of the Xinye county office and the dusty gate road in clear morning light, late Han dynasty: a long map table, bamboo scrolls and a bronze lamp inside, tall red pillars and a carved screen, then a grey city gate and autumn fields outside, warm amber lamplight against cold slate-blue shadows, confident strategic mood.",
+      "leave": "open pale wall at the top-left and mid-left of panel 1, open pale wall at the upper-right of panel 2, and open pale dust haze at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot in the council hall",
+          "desc": "Top-left panel, medium-wide shot inside the council hall of the Xinye county office in clear morning light: at the left-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth stands before a low table with a bronze wine cup raised, proclaiming the new appointments; at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan and Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist bow with clasped hands to receive the command; behind them a row of armored generals and officials stands in respectful silence among tall red pillars and a carved screen, and a low table holds a campaign map, bamboo scrolls and a bronze lamp; warm sunlight through latticed windows against cool slate-blue shadows, fine black ink linework; the top-left corner of this panel is open pale wall away from the faces, and the mid-left side of this panel is open pale wall away from his face. Solemn, hopeful ceremony."
+        },
+        {
+          "pos": "top right, medium shot beside the map table",
+          "desc": "Top-right panel, medium shot beside a campaign map table: at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan holds his white feather fan upright and points with a slender finger at a route on the map, his calm deep eyes bright with certainty; at the left, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth leans forward over the table, listening with rising hope, his hands resting on the table edge; the map is marked with small wooden markers and a winding river line painted in pale ink; behind them a tall painted screen, a bronze lamp and hanging scrolls; warm morning light against cold blue-grey shadows; the upper-right area of this panel is open pale wall away from his face. Brilliant, decisive mood."
+        },
+        {
+          "pos": "bottom, wide shot on the road outside the gate",
+          "desc": "Bottom wide panel, wide shot on the dusty road outside the Xinye gate in bright morning light: at the right-center, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade sits on his dark-red horse in green armor with his great crescent blade in hand, while Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist rides a lean horse at his side, both turning in the saddle to salute; behind them a column of green-armored riders and foot soldiers with plain solid green banners (plain cloth, no writing) heads away toward the west; at the left on the gate tower, a dark-teal-robed lord and a white-robed strategist with a feather fan watch the column depart; golden dust rises along the road, autumn fields and low hills beyond; the lower-right corner of this panel is open pale dust haze away from the faces. Resolute parting."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三日后，玄德拜\n孔明为军师将军、\n徐庶为右军师，\n齐集诸将共议大事。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "云长元直\n屯襄阳，\n翼德士元\n扼南阳。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "今拜孔明为\n军师将军，\n元直为右\n军师！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "某与军师\n同往襄阳，\n主公珍重！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "羊楼峒 · 黄忠服魏延",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "巴陵羊楼峒山道 · 秋日",
+      "setting_en": "A rocky mountain road through the Yanglou Cave pass near Baling on a crisp autumn day, late Han dynasty: dark pines, red and golden foliage, weathered grey rocks, a narrow dusty trail winding between cliffs, bright pale sky, cold slate shadows with warm amber sunlight, bold heroic mood.",
+      "leave": "open pale autumn sky at the top-left and upper-right of panel 1, open pale rocky slope at the lower-left of panel 2, and open pale dusty road at the lower-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, wide shot on the mountain road",
+          "desc": "Top strip panel, wide shot on a rocky mountain road in crisp autumn light: at the right, Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre charges on a lean dark horse with his long sabre raised high and a fierce grin, his crimson cloak flying; at the left, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre on a tawny horse swings his broad sabre to meet him, the two blades clashing in a burst of sparks; behind them a band of rough highland followers with spears watch from the rocks among dark pines and red-gold foliage, and a narrow dusty trail winds between grey cliffs; the top-left corner of this panel is open pale autumn sky away from the faces, and the upper-right area of this panel is open pale autumn sky away from his face. Bold, charging mood."
+        },
+        {
+          "pos": "middle strip, dynamic medium action shot",
+          "desc": "Middle strip panel, dynamic medium action shot on the mountain road: at the left-center, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre turns in his saddle with a thunderous shout and looses an arrow from his heavy bow; the arrow flies across the strip and pins the red helmet plume of Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre at the right, whose eyes go wide as the plume is torn away and his sabre arm drops; the tawny horse rears slightly, dust and fallen foliage swirl in the wind, grey rocks and dark pines behind; crisp ink linework and muted slate tones with warm amber light; the lower-left side of this panel is open pale rocky slope away from his face. Startled, decisive turn."
+        },
+        {
+          "pos": "bottom strip, medium shot after the duel",
+          "desc": "Bottom strip panel, medium shot on the dusty trail after the duel: at the left, Huang Zhong, a white-haired veteran archer-general in his sixties with a strong tanned face, white beard and brows, and keen eyes, wearing dark iron armor over an old red coat and a red-plumed helmet, wielding a heavy bow and a broad sabre has dismounted and bends forward with an open hand and a hearty laugh, his heavy bow and broad sabre slung at his back; at the center-right, Wei Yan, a burly impassioned general in his thirties with a broad face, sharp bold eyes and a thick black beard, bare-headed with black hair in a topknot, wearing dark iron armor and a crimson cloak, wielding a long sabre kneels on one knee in the dust with his head lowered in shame, his steel helmet knocked to the ground with an arrow still pinned through its plume, his long sabre laid flat before him; behind them his rough followers lower their spears and bow their heads; dark pines and pale rocks, warm slanting sunlight through drifting dust; the lower-left corner of this panel is open pale dusty road away from both faces. Generous, heartening mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "黄忠过羊楼峒，\n魏延飞骑剪径；\n忠佯败回身一箭，\n正中魏延盔缨。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "魏延",
+          "style": "round",
+          "text": "来者何人？\n留下买路\n钱来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "看箭！\n非爱足下\n英勇，箭\n岂有目哉！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "黄忠",
+          "style": "round",
+          "text": "足下英勇，\n何不共投\n刘使君，\n同扶汉室！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "荆州府 · 病榻密书",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荆州府刘表病榻、侧室与江畔官道 · 晨至黄昏",
+      "setting_en": "The sickroom and side chamber of the Jingzhou governor's residence over a long day and dusk, late Han dynasty: a brocade-curtained bed with medicine bowls and a wavering candle, pale bed curtains and dark timber screens, a narrow side room where two figures whisper, then a dusty river road outside the walls, warm amber candlelight against cold slate-blue shadows, sorrowful and scheming mood.",
+      "leave": "open pale bed curtain at the top-left and upper-left of panel 1, open pale wall at the lower-left of panel 3, and open pale dusk sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot at the sickbed",
+          "desc": "Top-left panel, medium shot inside the dim bedchamber of the Jingzhou governor's residence: at the left-center, Liu Biao, a dignified aging Han governor in his fifties with a refined face and long grey beard, wearing a dark blue-and-gold governor's robe and a tall black cap sits propped on a brocade bolster at the edge of the bed, his gaunt pale face lit by a wavering candle as he bends over a small writing desk on the bed and writes with a trembling brush; a medicine bowl, bamboo scrolls and a jade cup rest on a low stand beside him, a folded letter peeks from under his pillow, and tasseled bed curtains and a latticed window showing pale morning light fill the back of the room; warm candle glow against cold slate-blue shadows, fine ink linework; the top-left corner of this panel is open pale bed curtain away from his face, and the upper-left side of this panel is open pale bed curtain away from his face. Frail, resolute mood."
+        },
+        {
+          "pos": "top right, medium two-shot at the bedside",
+          "desc": "Top-right panel, medium two-shot at the bedside: at the right, Liu Biao, a dignified aging Han governor in his fifties with a refined face and long grey beard, wearing a dark blue-and-gold governor's robe and a tall black cap half rises from the pillow and presses a sealed letter from under his pillow into the hands of a slender court secretary in a pale grey official's robe and black cap, who kneels at the left with tears streaming down his face and both hands raised to receive it; the secretary bows his head against the letter; a bronze lamp, a medicine bowl and a folded quilt sit around them, pale bed curtains behind; soft grey morning light through the lattice, warm candle glow, restrained sorrow; the upper-center area of this panel is open pale bed curtain away from the faces. Hushed, urgent trust."
+        },
+        {
+          "pos": "bottom left, medium two-shot in a side chamber",
+          "desc": "Bottom-left panel, medium two-shot in a narrow side chamber of the governor's residence: at the left-center, a thin cunning advisor in his forties with a narrow face, sly eyes and a thin mustache, wearing a dark grey official's robe and a tall black cap leans toward the right with one finger raised and a sly smile; at the right, a beautiful calculating noblewoman in her thirties with a sharp pale face and dark hair in a high bun with gold pins, wearing a crimson-and-gold robe, sits stiffly with a cold glint in her eyes; a lacquer box, a bronze mirror and a folded silk cloth lie on a low table, dark carved screens behind; dim afternoon light through the lattice, cool slate shadows; the lower-left side of this panel is open pale wall away from both faces. Scheming, hushed mood."
+        },
+        {
+          "pos": "bottom right, medium shot on a river road at dusk",
+          "desc": "Bottom-right panel, medium shot on a river road at dusk: at the right-center, Liu Qi, a gentle young Han nobleman in his twenties with a pale refined face, wearing a pale blue robe and a black cap sits on a lathered horse, clutching an urgent sealed letter to his chest with one hand and the reins in the other, tears streaming down his face and his eyes wide with dread; behind him at the left, a line of moored war boats and river reeds is left behind as he gallops away; distant grey walls, a pale river and a violet-orange dusk sky, dust rising from the hooves; the lower-right corner of this panel is open pale dusk sky away from his face. Anxious haste."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刘表病重，思以\n荆州让玄德，\n扶墙就案修书相召。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘表",
+          "style": "round",
+          "text": "天诱吾衷，\n以荆州付\n贤弟，吾\n瞑目矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "蒯越",
+          "style": "round",
+          "text": "矫命召大\n公子先回，\n如杀如留，\n尽在夫人！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "刘琦",
+          "style": "round",
+          "text": "父亲病重，\n水师止驻，\n吾先驰归！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "建业吴宫 · 孙权雪恨",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫大殿与军中大帐 · 晴日",
+      "setting_en": "The great hall of the Wu palace at Jianye and its army command tent in bright autumn daylight, late Han dynasty: tall red pillars, bronze lamps, a raised dais with a carved seat, rows of armored officers, plain solid red banners, cold slate shadows against warm sunlight, fierce vengeful resolve.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale wall at the top-right of panel 3, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the Wu palace hall",
+          "desc": "Top-left panel, medium shot in the great hall of the Wu palace: at the left-center, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd plants his halberd at his side and clasps his hands in a firm salute, his square face stern and resolved; behind him at the right edge, Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, watches with a slow nod, and several court officials in dark robes stand among tall red pillars; a low table with a campaign map and a bronze lamp sits in the foreground, sunlight pouring through the open doors; the top-left corner of this panel is open pale wall away from the faces, and the upper-left side of this panel is open pale wall away from his face. Firm, resolute mood."
+        },
+        {
+          "pos": "bottom left, medium shot in the army command tent",
+          "desc": "Bottom-left panel, medium shot inside a torch-lit army command tent: at the center, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd stands in full armor behind a long table and points at a painted map of three river routes, while two veteran Wu officers in dark red armor and steel helmets lean in and receive their orders with cupped fists; behind them a third young officer in red armor stands with a bow in hand; halberds, round shields and a bronze tiger tally rest around the tent, a plain solid red banner (plain cloth, no writing) hangs at the entrance, and the night sky glows beyond the open flap; warm lamplight against deep blue shadows; the lower-left corner of this panel is open dark tent ground away from the faces. Disciplined, eager mood."
+        },
+        {
+          "pos": "right, tall main panel in the Wu palace hall",
+          "desc": "Right tall panel, medium-wide shot in the great hall of the Wu palace: at the upper right on the raised dais, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits upright on the carved lord's seat with one hand on his sword hilt, his bright ambitious eyes burning with resolve as he faces the court; at the lower right, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow stands in the foreground with one hand on his long sabre and his bandanna slightly crooked, his fierce eyes lifted toward the dais, a bow slung at his back; at the left of the hall, rows of Wu ministers and generals stand in two long ranks beside tall red pillars and bronze lamps, with a long campaign map spread on a lacquer table; bright sunbeams slant through the high doors across the polished floor; the top-right corner of this panel is open pale palace wall away from his face, and the lower-right corner of this panel is open pale palace wall away from his face. Fierce, determined mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙权闻江夏空虚，\n欲亲征雪恨；\n徐盛请以一战取江夏，\n张昭赞之。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "孤与荆州，\n不共戴天！\n今取江夏，\n雪此旧仇！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "徐盛",
+          "style": "round",
+          "text": "先将军之仇\n不共戴天，\n盛愿领一军\n直取江夏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "愿为先锋，\n早半日起\n兵，直抢\n夏口！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "夏口江面 · 甘宁斩吕公",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "夏口江面 · 深秋大风",
+      "setting_en": "The wind-whipped Yangtze River off Xiakou in a strong autumn wind under a pale sky, late Han dynasty: dark warships crowding the churning water, swollen sails, arrows flying, cold blue-grey waves and slate tones cut by warm sunlight on wet blades and restrained red accents, surging fierce momentum.",
+      "leave": "open pale river sky at the top-left and mid-left of panel 1, open pale river sky at the upper-right of panel 2, and open pale river sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, wide shot on the river",
+          "desc": "Top-left panel, wide shot on the wind-whipped Yangtze off Xiakou: at the left, on the bow of a large dark-red warship, an aging Jiangxia commander in his fifties with a grey beard, wearing dark red armor and a steel helmet, beats a great war drum with both raised arms, his mouth open in command; around the small Wu boats at the right, dozens of dark warships form a tightening circle, and a dense volley of arrows streaks across the pale windy sky; arrow-studded sails, white wave crests and foam around the dark hulls, grey reeds on a low bank far behind; cold blue-grey water tones with warm glints of sunlight; the top-left corner of this panel is open pale river sky away from the faces, and the mid-left side of this panel is open pale river sky away from his face. Encircling, dangerous pressure."
+        },
+        {
+          "pos": "top right, dynamic action shot between two warships",
+          "desc": "Top-right panel, dynamic action shot between two warships locked bow to bow: at the right, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow leaps through the wind-torn air from his small boat toward the enemy deck at the left, a wicker shield raised before his face and his long sabre swept high in his other hand, his fierce face split by a fearless grin; at the left edge, the aging Jiangxia commander in dark red armor stumbles back against the gunwale with his eyes wide in terror; arrows quiver in the wooden rail and the sail behind them, torn spray and white foam rise between the hulls, a strip of pale windy sky above; the upper-right area of this panel is open pale river sky away from his face. Lightning-swift, fearless momentum."
+        },
+        {
+          "pos": "bottom, wide climax shot on the river",
+          "desc": "Bottom wide panel, sweeping wide shot across the river battle: at the center-right, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow stands astride the captured enemy deck with his long sabre red along the edge and his red sash whipping in the wind, one foot braced on the fallen dark-red shield of the enemy commander, his head thrown back in a fierce shout; behind him his small boats bristle with arrows like hedgehogs while a great Wu fleet with towering sails and plain solid red banners (plain cloth, no writing) breaks through the waves from the right, and smaller ships sweep in from the left with archers loosing bolts; distant hulls, flying spray and a path of pale sunlight across the cold river; the lower-right corner of this panel is open pale river sky away from his face. Thunderous, exultant turn of battle."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "凉秋九月，西北\n风大作；甘宁为\n先锋直抢夏口，\n吕公乃射杀孙坚之仇人。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "吕公老贼，\n纳命来！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "吕公",
+          "style": "round",
+          "text": "吴船不过\n二十只，围\n而射之！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "吕公已斩！\n随我杀往\n江夏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "鹦鹉洲 · 黄祖自刎",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "鹦鹉洲江岸与荒坟 · 黄昏",
+      "setting_en": "The desolate riverbank and a lonely ancient tomb before Parrot Island at crimson dusk, late Han dynasty: wind-bent reeds, a weathered blank stone stele, a gnarled bare tree, the wide Yangtze burning red under the setting sun, distant dark masts, cold slate shadows with restrained crimson and warm dusk light, tragic and inevitable mood.",
+      "leave": "open pale dusk sky at the top-left of panel 1, open pale dusk sky at the top-right of panel 2, open pale river mist at the lower-left of panel 3, and open pale dusk sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot at the riverbank at dusk",
+          "desc": "Top-left panel, wide shot on the desolate riverbank before Parrot Island at crimson dusk: at the left-center, a large dark-red warship drifts sideways in the current near the reeds with its sail half lowered, while an aging Jiangxia governor in his fifties with a grey beard, his helmet lost and his dark red cloak torn, climbs over the gunwale and leaps down onto the muddy bank; his boatmen throw themselves into the water and scatter, and a small fast boat with a single fierce figure at its bow cuts through the red-silver water behind; wind-bent reeds, a gnarled bare tree, startled waterbirds rising from the marsh, the wide Yangtze burning under the setting sun; the top-left corner of this panel is open pale dusk sky away from the figures. Breathless flight."
+        },
+        {
+          "pos": "top right, medium shot before a weathered tomb",
+          "desc": "Top-right panel, medium shot on a lonely rise before a weathered ancient tomb at dusk: at the upper-right, the aging Jiangxia governor in his fifties with a grey beard, his helmet lost and his dark red cloak torn, stops dead before a moss-grown tomb mound and a bare weathered stone stele whose blank face is worn smooth by rain, his face turning ashen and his eyes frozen in terror; his drawn sword hangs forgotten in his hand; tall reeds and a low broken wall surround the mound, and the river glows blood-red behind; the top-right corner of this panel is open pale dusk sky away from his face. Sudden, frozen dread."
+        },
+        {
+          "pos": "bottom left, medium shot of the pursuer",
+          "desc": "Bottom-left panel, medium shot on the rise by the tomb: at the left-center, Gan Ning, a wild fearless Wu naval warrior in his thirties with a dark tanned face, fierce eyes and a bristling beard, wearing sleeveless dark leather-and-iron armor with a red sash and a bandanna, wielding a long sabre and carrying a bow strides up through the tall reeds with his long sabre drawn and his bow slung at his back, his fierce eyes fixed ahead and his red bandanna fluttering in the evening wind; behind him at the right, the aging Jiangxia governor in his fifties with a grey beard, his helmet lost and his dark red cloak torn, darts around the far side of the tomb mound in a desperate crouch; the blank weathered stele rises between them, wind-bent reeds and a gnarled bare tree against the burning dusk sky; the lower-left corner of this panel is open pale river mist away from his face. Relentless pursuit."
+        },
+        {
+          "pos": "bottom right, emotional medium close-up at the tomb",
+          "desc": "Bottom-right panel, emotional medium close-up at the foot of the tomb: at the right-lower area, the aging Jiangxia governor in his fifties with a grey beard, his helmet lost and his dark red cloak torn, stands backed against the blank weathered stone stele, one palm pressed to the cold stone and the hilt of his own sword held beneath his chin with his head thrown back and his eyes full of despair; at the left foreground, a wild warrior's shadowed shoulder and drawn sabre close in; the tomb mound, a broken incense stone and wind-bent reeds surround the scene, and behind them the wide river burns under a blood-red sunset with distant dark masts; restrained crimson accents against cold slate tones; the lower-right corner of this panel is open pale dusk sky away from his face. Tragic, inevitable end."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "黄祖弃城逃至\n鹦鹉洲，舟兵四散；\n甘宁驾小舟紧追，\n祖舍舟登岸。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "黄祖",
+          "style": "round",
+          "text": "此乃祢衡\n之墓！前有\n冤魂，后有\n追兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "甘宁",
+          "style": "round",
+          "text": "黄祖休走！\n今日取你\n首级，祭\n先将军灵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "黄祖",
+          "style": "round",
+          "text": "前有祢衡，\n后有甘宁，\n吾命休矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "荆州府门 · 赵云擒蔡瑁",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荆州府门外与刘表病榻 · 清晨",
+      "setting_en": "Outside the gate of the Jingzhou governor's residence and inside the sickroom in cold morning light, late Han dynasty: grey tiled roofs and whitewashed walls, guards and a bound young nobleman in a bamboo basket, then a dim bedchamber with brocade curtains and a square bronze seal wrapped in red brocade, hard slate shadows with warm candle accents, tense then sorrowful mood.",
+      "leave": "open pale morning sky at the top-left of panel 1, open pale bed curtain at the upper-right of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel outside the residence gate",
+          "desc": "Left tall panel, dynamic medium-wide shot outside the gate of the Jingzhou governor's residence in cold morning light: at the right-center, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear springs forward and seizes a sleek Jingzhou officer in dark blue naval armor over a red robe by the collar from behind, his long silver-tipped spear grounded in his other hand and the officer's face pale with terror; at the left-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth stands with one hand raised in stern command, his brows locked in anger; between them at the lower center, Liu Qi, a gentle young Han nobleman in his twenties with a pale refined face, wearing a pale blue robe and a black cap kneels bound with hemp ropes inside a large bamboo carrying basket, tears on his cheeks, while an elderly civil official in a grey robe hurries to untie him; guards and servants scatter in confusion, a grey tiled gate tower and whitewashed walls rise behind, dust kicked up in the cold morning light; the top-left corner of this panel is open pale morning sky away from the faces, and the lower-left side of this panel is open pale wall away from the faces. Sudden, sharp confrontation."
+        },
+        {
+          "pos": "right top, emotional medium shot at the deathbed",
+          "desc": "Right-top panel, emotional medium shot at the sickbed in a dim bedchamber: at the right, Liu Biao, a dignified aging Han governor in his fifties with a refined face and long grey beard, wearing a dark blue-and-gold governor's robe and a tall black cap lies propped on a brocade bolster and stretches out a trembling hand to grip the wrist of Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth, who sits at the left edge of the bed leaning forward with tears on his cheeks; a candle gutters on a low stand, a medicine bowl and bamboo scrolls beside it, tasseled bed curtains half drawn; warm candlelight against cold blue-grey shadows, heartbroken mood; the upper-right corner of this panel is open pale bed curtain away from both faces. Heartfelt, sorrowful plea."
+        },
+        {
+          "pos": "right bottom, emotional medium shot at the bedside",
+          "desc": "Right-bottom panel, emotional medium shot at the bedside moments later: at the right-lower, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth raises both palms in earnest refusal, bending forward with tears in his eyes; at the left-center, a weak young nobleman in his teens in a richly embroidered pale gold robe and a small crown kneels on the floor holding up a square bronze seal wrapped in red brocade with both hands, while the frail hand of Liu Biao, a dignified aging Han governor in his fifties with a refined face and long grey beard, wearing a dark blue-and-gold governor's robe and a tall black cap lifts from the bed to urge him on; a young nobleman in a pale blue robe kneels at the foot of the bed covering his face; a candle gutters, thin incense smoke curls upward, night shadows gather around the tasseled bed curtains; the lower-right corner of this panel is open pale wall away from his face. Sorrowful, solemn transfer."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刘表昏厥，蔡夫人\n反诬刘琦气死生父，\n绑赴府门问斩；玄德\n赵云飞骑赶至。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘表",
+          "style": "round",
+          "text": "汉家宗室，\n今仅三人；\n我死，弟可\n接领荆州！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "子龙，快与\n公子松绑！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "兄宜保重！\n万一不幸，\n还宜以侄\n嗣立！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "荆州大堂 · 玄德领牧",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荆州州署大堂与后堂 · 晨至夜",
+      "setting_en": "The great hall and inner chambers of the Jingzhou governor's residence from bright morning to lamp-lit night, late Han dynasty: a raised seat and lacquer desk with a square bronze seal, red pillars and bronze incense burners, pale plaster walls, then a quiet study with a map and lamps, warm amber light against slate-blue shadows, hopeful yet watchful mood.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot in the great hall",
+          "desc": "Top-left panel, wide shot in the great hall of the Jingzhou governor's residence in bright morning light: at the center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands calm and grave in his white robe with his feather fan folded in one hand, directing officials with a raised hand while armored soldiers file in along the city wall beyond the open doors; at the left, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth sits bowed on the edge of a dais with his face still wet with tears, and attendants roll up white mourning curtains; a long lacquer desk, bronze incense burners and tall red pillars line the hall, sunlight pouring through the open doors; the top-left corner of this panel is open pale wall away from the figures. Order restored from grief."
+        },
+        {
+          "pos": "top right, medium-wide shot of the investiture",
+          "desc": "Top-right panel, medium-wide shot of the investiture in the great hall: at the center-left, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth sits on the raised governor's seat behind a long lacquer desk with both hands resting on a square bronze seal wrapped in red brocade, his face calm and resolute; at the right, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands with his feather fan upright and a faint smile, while below the dais a row of generals and officials bow with clasped hands; tall red pillars, a bronze incense burner and a pale map of the nine commanderies; warm morning sunlight pouring through the high doors across the polished floor; the top-right corner of this panel is open pale wall away from both faces. Hopeful, stately mood."
+        },
+        {
+          "pos": "bottom left, medium two-shot in the inner chamber",
+          "desc": "Bottom-left panel, medium two-shot inside a quiet inner chamber of the governor's residence: at the left-center, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth gestures warmly with an open palm toward the doorway; at the right, a dignified old woman in her sixties with silver hair in a neat bun, a lined kind face and clear stern eyes, wearing a plain dark blue widow's robe enters with calm dignity, while a noblewoman in her thirties in a crimson-and-gold robe follows a step behind with her eyes lowered and her hands folded meekly; a bronze lamp, a tea set and a pale screen furnish the room, soft daylight through the lattice; the lower-left corner of this panel is open pale wall away from both faces. Quiet, conciliatory mood."
+        },
+        {
+          "pos": "bottom right, medium shot in a lamp-lit study at night",
+          "desc": "Bottom-right panel, medium shot in a lamp-lit study at night: at the right, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan holds his white feather fan before a low table spread with a map of Jingzhou, his calm eyes lifted toward the left with a trace of caution; at the left, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth sits leaning forward with a bronze wine cup in one hand, listening with a thoughtful frown; two bronze lamps cast warm pools of light over the map and bamboo scrolls, a latticed window shows deep blue night and a few cold stars; the lower-right corner of this panel is open pale wall away from his face. Quiet, watchful foresight."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "刘表气绝，孔明\n主持州事；丧葬毕，\n玄德出厅受贺，\n自领荆州牧。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "荆襄既定，\n当抚零桂，\n西并梁益，\n以图天下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "太夫人安居\n州署，蔡氏\n同住，朝夕\n受教。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "荆襄新定，\n孙曹两家\n必生忌刻，\n主公当防！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    }
+  ]
+}

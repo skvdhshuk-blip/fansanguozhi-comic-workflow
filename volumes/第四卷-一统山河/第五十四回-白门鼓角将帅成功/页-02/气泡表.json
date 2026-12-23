@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "汉兵水陆环攻，建业\n外援尽绝；城中骤增\n十余万人，米薪飞涨，\n孙亮尽出金帛犒军。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙亮",
+      "text": "尽出宫金，\n以犒士卒！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 840,
+      "y": 60,
+      "face": [
+        710,
+        281,
+        84,
+        110
+      ],
+      "tail": {
+        "to": [
+          745,
+          335
+        ]
+      }
+    },
+    {
+      "speaker": "陆逊",
+      "text": "外援尽绝，\n唯死守耳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 292,
+      "y": 380,
+      "face": [
+        212,
+        416,
+        40,
+        64
+      ],
+      "tail": {
+        "to": [
+          230,
+          448
+        ]
+      }
+    },
+    {
+      "speaker": "孙亮",
+      "text": "欲战不能，\n求援无望，\n诸卿有何\n良策？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 870,
+      "y": 1040,
+      "face": [
+        756,
+        1022,
+        50,
+        70
+      ],
+      "tail": {
+        "to": [
+          786,
+          1057
+        ]
+      }
+    }
+  ]
+}

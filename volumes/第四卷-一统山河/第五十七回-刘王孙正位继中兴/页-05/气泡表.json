@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰全军北渡阴山，北边\n既定；云长士元择吉日，\n于建始殿扶王孙刘谌登\n基，改元炎兴，大赦天下。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘谌",
+      "text": "朕以冲年，\n深赖诸公！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "新君正位，\n改元炎兴，\n大赦天下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 500,
+      "face": [
+        140,
+        330,
+        80,
+        100
+      ],
+      "tail": {
+        "to": [
+          180,
+          380
+        ]
+      }
+    },
+    {
+      "speaker": "群臣",
+      "text": "新君正位，\n汉室中兴！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 790,
+      "face": [
+        880,
+        932,
+        66,
+        80
+      ],
+      "tail": {
+        "to": [
+          913,
+          972
+        ]
+      }
+    }
+  ]
+}

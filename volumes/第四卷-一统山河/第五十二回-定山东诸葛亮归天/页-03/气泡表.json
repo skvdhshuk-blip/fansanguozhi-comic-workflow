@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超黄忠姜维回兵历城，\n孔明已逝一日；三将\n抚棺大哭，黄忠主持\n丧事，挂孝发丧。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "姜维",
+      "text": "元帅面容，\n竟带笑意！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 689,
+      "y": 24,
+      "face": [
+        878,
+        178,
+        110,
+        110
+      ],
+      "tail": {
+        "to": [
+          933,
+          233
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "元帅深恩，\n超肝脑涂地\n难报万一！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 256,
+      "y": 556,
+      "face": [
+        272,
+        322,
+        68,
+        72
+      ],
+      "tail": {
+        "to": [
+          306,
+          358
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "挂孝十日，\n即日发丧！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 464,
+      "y": 1187,
+      "face": [
+        572,
+        944,
+        88,
+        96
+      ],
+      "tail": {
+        "to": [
+          616,
+          992
+        ]
+      }
+    }
+  ]
+}

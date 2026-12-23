@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "满朝文武饯送洛阳城外；\n韩遂出迎金城，马超抚恤\n程杨二将家属；武威父老\n扶老携幼，郊迎三十里。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "关羽",
+      "text": "孟起此去，\n安抚军民，\n镇定羌氐！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        714,
+        76,
+        32,
+        34
+      ],
+      "tail": {
+        "to": [
+          730,
+          93
+        ]
+      }
+    },
+    {
+      "speaker": "韩遂",
+      "text": "贤侄有志\n竟成，衣锦\n还归！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 66,
+      "y": 832,
+      "face": [
+        259,
+        642,
+        61,
+        51
+      ],
+      "tail": {
+        "to": [
+          290,
+          668
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "缟素兴师，\n今朝衣锦\n还乡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1379,
+      "face": [
+        200,
+        1046,
+        100,
+        110
+      ],
+      "tail": {
+        "to": [
+          250,
+          1101
+        ],
+        "max_length": 240
+      }
+    }
+  ]
+}

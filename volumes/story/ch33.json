@@ -1,0 +1,881 @@
+{
+  "no": 33,
+  "folder": "第三十三回-除虎伥射杀满伯宁",
+  "title": "除虎伥射杀满伯宁",
+  "summary": "孔明劫营，文鸯射杀满宠、牵招；诸葛瞻渡洛说降诸葛诞，马超夜渡受降，连破三屯，斩张雄眭固，曹彰退兵，洛阳大震。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "劫营之夜 · 射杀满宠牵招",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "徐晃营门、犄角暗处与满宠牵招营 · 三更",
+      "setting_en": "A Wei camp at the third watch: dark palisades, firelit tents, a hidden archer in shadow and a burning corner camp, a mood of sudden raid and cold assassination.",
+      "leave": "open pale night sky at the top-left of panel 1, open pale tent wall at the upper-right of panel 2, open pale firelit dust at the lower-left of panel 3, and open pale camp smoke at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, camp gate raid shot",
+          "desc": "Top-left panel, wide night raid shot at a Wei camp gate: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear charges on his white warhorse through a torn barricade of stakes, his long silver spear leveled, his white lion cloak streaming; at the left-center, Xu Huang, a veteran Wei general in his forties with a lean weathered face, sharp eyes and a short beard, wearing dark iron armor and a steel helmet, wielding a long axe in dark iron armor swings his long axe down to block the gate, his lean weathered face grim in the torchlight; behind them Wei and Shu soldiers clash among overturned racks and burning braziers; the top-left corner of this panel is open pale night sky away from the faces. Fierce assault."
+        },
+        {
+          "pos": "top right, hidden archer shot",
+          "desc": "Top-right panel, medium shot in the shadows beside a supply camp: at the right-center, Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, crouches behind a stack of grain sacks and draws a bow to the full, his eyes narrowed and steady on a figure approaching down the torchlit path; moonlight edges his bowstring and arrowhead; the upper-right corner of this panel is open pale tent wall away from his face. Deadly aim."
+        },
+        {
+          "pos": "bottom left, arrow strike shot",
+          "desc": "Bottom-left panel, dynamic action shot on the camp path: at the left-center, a Wei officer in dark armor tumbles backward from his horse with an arrow through his chest; beside him Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, lunges forward with his spear toward a second Wei officer who turns in alarm with his sword raised; torches flare, dust and sparks fly between the tents; the lower-left corner of this panel is open pale firelit dust away from the faces. Two strokes, two fates."
+        },
+        {
+          "pos": "bottom right, burning camp shot",
+          "desc": "Bottom-right panel, medium shot at a burning corner camp: at the right-center, Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, stands in the firelight holding a torch, two grim trophies tied at his saddle, his face hard and unyielding; behind him tents blaze and Wei soldiers scatter; the lower-right corner of this panel is open pale camp smoke away from his face. The road to the Wei general is open."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三更劫营，文鸯伏于暗\n处，一箭射杀满宠，再\n一枪挑落牵招，取二人\n首级，纵火接应马超。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "满宠看箭！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7201287,
+            0.2158203,
+            0.0349265,
+            0.0436198
+          ],
+          "tail_to": [
+            0.7375919,
+            0.2379557
+          ],
+          "xy": [
+            0.5969669,
+            0.0817057
+          ]
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "牵招休走！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "二人已诛，\n放火烧营！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.754136,
+            0.6181641,
+            0.0735294,
+            0.0696615
+          ],
+          "tail_to": [
+            0.7909007,
+            0.6526693
+          ],
+          "xy": [
+            0.5289522,
+            0.7327474
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "徐晃营前 · 掷首级夹攻",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "徐晃营中与汉军大帐 · 夜",
+      "setting_en": "A burning Wei camp at night and a lamplit Shu command tent: sprawling flames, two severed heads, clashing steel and a map table, a mood of shock giving way to cold satisfaction.",
+      "leave": "open pale night sky at the top-left of panel 1, open pale night sky at the upper-right of panel 2, and open pale tent wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, heads hurled shot",
+          "desc": "Left tall panel, dynamic night battle shot inside a burning Wei camp: at the left-center, Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, rides into the fray and hurls two grim severed heads toward Xu Huang, a veteran Wei general in his forties with a lean weathered face, sharp eyes and a short beard, wearing dark iron armor and a steel helmet, wielding a long axe, who sits at the right-center on a dark warhorse with his long axe half raised, his lean weathered face twisted in shock and fury; behind Xu Huang, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear wheels his white warhorse and levels his long silver spear at Xu Huang's back; flames leap from a nearby tent, sparks whirling in the dark; the lower-left corner of this panel is open pale night sky away from the faces. Grief turned to rage."
+        },
+        {
+          "pos": "top right, pincer shot",
+          "desc": "Top-right panel, dynamic pincer shot on the camp road: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear drives his white warhorse in and sweeps his long silver spear at Xu Huang, while Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, presses in from the other side with his own spear; Xu Huang backs his horse away under the double assault, his axe swinging desperately; a young Wei commander in dark armor waves his troops forward from the background to cover the retreat; the upper-right corner of this panel is open pale night sky away from the faces. Hard-pressed."
+        },
+        {
+          "pos": "bottom right, praise in tent shot",
+          "desc": "Bottom-right panel, medium shot inside a lamplit Shu command tent: at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan sits behind a map table and raises one hand toward Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, standing before him, his refined pale face warm with rare praise; two armored generals stand beside the table, listening with satisfaction; candle stands, bamboo slips and a bronze cup lie on the table; the lower-right corner of this panel is open pale tent wall away from the faces. Earned praise."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "文鸯掼首级于徐晃，\n徐晃抛马超来战，反被\n马超文鸯夹攻；孔明赞\n其除徐晃羽翼。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "满宠牵招，\n已为我杀！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6659007,
+            0.1669922,
+            0.0422794,
+            0.0338542
+          ],
+          "tail_to": [
+            0.6870404,
+            0.1839193
+          ],
+          "xy": [
+            0.5703125,
+            0.0263672
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "夹攻徐晃，\n休教走脱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1328125,
+            0.3557943,
+            0.0330882,
+            0.03125
+          ],
+          "tail_to": [
+            0.1493566,
+            0.3714193
+          ],
+          "xy": [
+            0.1806066,
+            0.1975911
+          ]
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "二人既诛，\n徐晃无所\n凭借矣！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7329963,
+            0.6383464,
+            0.0818015,
+            0.0559896
+          ],
+          "tail_to": [
+            0.7734375,
+            0.6663411
+          ],
+          "xy": [
+            0.5151654,
+            0.5406901
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "曹营 · 司马懿醒悟重布防",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "新安曹军大帐与营阵 · 夜",
+      "setting_en": "A Wei command tent at Xin'an and a wide night array of camps: tally rolls, a campaign map, candlelight, ranks of dark armored soldiers and banners, a mood of dawning dread and tight control.",
+      "leave": "open pale tent wall at the mid-left of panel 1, open pale tent wall at the upper-right of panel 2, and open pale night camp sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, tally shot",
+          "desc": "Top-left panel, medium shot inside a Wei command tent at night: at the left-center, Sima Yi, a sinister strategist-general in his thirties with a pale narrow face, hooded hawk eyes and a thin mustache, wearing a black robe over dark armor and a tall black cap sits at a low table with an open tally scroll, his pale narrow face still and cold as an officer in dark armor kneels before him reporting; candle stands and a campaign map cover the table; the mid-left area of this panel is open pale tent wall away from his face. Counting the cost."
+        },
+        {
+          "pos": "top right, realization shot",
+          "desc": "Top-right panel, medium close shot: at the right-center, Sima Yi, a sinister strategist-general in his thirties with a pale narrow face, hooded hawk eyes and a thin mustache, wearing a black robe over dark armor and a tall black cap rises sharply from his seat and presses one hand to the table, his hooded hawk eyes wide with sudden understanding, his thin mustache trembling as he stares at the map; a candle flame bends in the draft, casting his shadow huge on the dark tent wall; the upper-right corner of this panel is open pale tent wall away from his face. Dreadful clarity."
+        },
+        {
+          "pos": "bottom, night array shot",
+          "desc": "Bottom wide panel, wide night shot of the Wei camps before Xin'an: at the center, rows of dark tents and palisades stretch under torchlight, divided into left and right wings — at the left-center Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear stands beside his horse with his long spear in hand, his plumed helmet bright under the torches, and at the right-center Xu Huang, a veteran Wei general in his forties with a lean weathered face, sharp eyes and a short beard, wearing dark iron armor and a steel helmet, wielding a long axe grips his long axe with a grim, chastened face; behind them long lines of Wei infantry in dark armor and plain dark Wei banners (plain solid dark cloth, no writing) reach toward the city walls, while a tall-capped strategist and a veteran general stand at the center of the array; the lower-right corner of this panel is open pale night camp sky away from the faces. A tightened net."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "司马懿悟汉兵专除满\n宠牵招；遂以张郃徐晃\n为左右军，李典来助，\n自领中军与孔明相持。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "司马懿",
+          "style": "round",
+          "text": "损兵不大，\n只折满宠\n牵招二人。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "司马懿",
+          "style": "round",
+          "text": "若徐晃再\n为所算，\n新安必失！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1539522,
+            0.1435547,
+            0.0431985,
+            0.0345052
+          ],
+          "tail_to": [
+            0.1750919,
+            0.1604818
+          ],
+          "xy": [
+            0.285386,
+            0.0166016
+          ]
+        },
+        {
+          "speaker": "徐晃",
+          "style": "round",
+          "text": "右军谨守，\n再不为诱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.9149816,
+            0.6995443,
+            0.0625,
+            0.0436198
+          ],
+          "tail_to": [
+            0.9462316,
+            0.7210286
+          ],
+          "slot": "lower-right"
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "孔明帐中 · 议取新安",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阌乡/新安前线汉军大帐 · 夜",
+      "setting_en": "A lamplit Shu command tent and an army camp at night: a deployment map of Xin'an, candle stands, a white feather fan and waiting columns, a mood of deadlock broken by a bold new plan.",
+      "leave": "open pale tent wall at the top-left and upper-right of panel 1, open pale tent wall at the lower-left of panel 2, and open pale night sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide council shot",
+          "desc": "Top wide panel, wide council shot inside a lamplit tent: at the right-center, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands over a campaign map of Xin'an with his white feather fan in hand, his refined pale face grave as he looks around at his generals; before him stand several armored officers with folded arms, and at the left Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, leans forward as if to speak; candle stands, bamboo slips and a bronze arrow-token crowd the table; the top-left corner of this panel is open pale tent wall away from the faces, and the upper-right corner is open pale tent wall away from his face. A hard deadlock."
+        },
+        {
+          "pos": "bottom left, bold counsel shot",
+          "desc": "Bottom-left panel, medium shot inside the tent: at the left-center, Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, steps forward and lifts one hand in earnest counsel, his face bright with conviction; beside him at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear listens with sharpened attention, his noble angular face lit by the candle; a map of the Luoyang camps lies open between them; the lower-left corner of this panel is open pale tent wall away from their faces. A daring proposal."
+        },
+        {
+          "pos": "bottom right, new command shot",
+          "desc": "Bottom-right panel, medium-wide shot in the tent and at its flap: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear cups his fists and receives a sealed order, his silver armor and lion-shaped helmet bright in the lamplight, his face firm with resolve; behind him two Shu officers and Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, wait by the tent flap, where thousands of soldiers and plain red Shu banners (plain solid red cloth, no writing) fill the night camp outside; the lower-right corner of this panel is open pale night sky away from his face. The southern front is his."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孔明议取新安，文鸯献\n计招降族弟诸葛公休；\n孔明分兵二万付马超，\n令其回宜阳相机行事。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "前阻坚城，\n兵无出路，\n如何是好？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.4820772,
+            0.1253255,
+            0.0661765,
+            0.0533854
+          ],
+          "tail_to": [
+            0.5151654,
+            0.1520182
+          ],
+          "xy": [
+            0.5886949,
+            0.0166016
+          ]
+        },
+        {
+          "speaker": "文鸯",
+          "style": "round",
+          "text": "公休乃元帅\n族弟，以大\n义责之！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0988051,
+            0.6149089,
+            0.0882353,
+            0.0657552
+          ],
+          "tail_to": [
+            0.1429228,
+            0.6474609
+          ],
+          "xy": [
+            0.2486213,
+            0.5374349
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "谨遵将令，\n持重而战！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "宜阳 · 拔剑请命",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "宜阳帅府与延秋集河岸 · 夜",
+      "setting_en": "The headquarters hall at Yiyang at night and the dark bank of the Luo River at Yanqiu: a drawn sword, candlelight, a small boat and distant camp fires, a mood of desperate resolve and secret passage.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the upper-right of panel 2, and open pale night river sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, sword drawn shot",
+          "desc": "Left tall panel, medium-wide council shot in the headquarters hall at Yiyang at night: at the left-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, stands with a drawn sword in his hand, his face proud and unyielding, while Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits at the right-center behind a map table with one hand raised to dissuade him, his noble angular face torn between anger and concern; around them stand several armored generals and a young officer in light armor, all leaning in to restrain the youth; candle stands, a letter and a map cover the table; the lower-left corner of this panel is open pale hall wall away from the faces. A rash vow."
+        },
+        {
+          "pos": "top right, sword stayed shot",
+          "desc": "Top-right panel, medium close shot: at the right-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, holds his drawn sword high before him, his face proud and unyielding as he declares his resolve, while Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear at the left grips his wrist to stay the blade, his angular face close and urgent; a candle on the table throws warm light across their hands; the upper-right corner of this panel is open pale hall wall away from their faces. A desperate dare."
+        },
+        {
+          "pos": "bottom right, river crossing shot",
+          "desc": "Bottom-right panel, wide night shot on the dark bank of the Luo River at Yanqiu: at the left, a small boat slips across the black water carrying three figures in plain traveling clothes, the young officer in the lead; at the right-center, a sturdy officer in a fur-trimmed silver helmet and wolf-fur cloak sits on a dark horse at the reedy bank with Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, beside him, both watching the boat reach the far shore where a Wei camp glows with watchfires; the lower-right corner of this panel is open pale night river sky away from their faces. Into the wolf's den."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超转述招安之令，诸葛瞻\n拔剑请行，众人劝阻，\n终定计夜渡洛水。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "不允我去，\n情愿自杀！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5804228,
+            0.1689453,
+            0.0762868,
+            0.0696615
+          ],
+          "tail_to": [
+            0.6181066,
+            0.2034505
+          ],
+          "xy": [
+            0.5151654,
+            0.0328776
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "此去凶险，\n贤侄不可！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.3056066,
+            0.3557943,
+            0.0597426,
+            0.046875
+          ],
+          "tail_to": [
+            0.3350184,
+            0.3792318
+          ],
+          "xy": [
+            0.2045037,
+            0.1884766
+          ]
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "三人已渡，\n回营禀报！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7761949,
+            0.6279297,
+            0.0358456,
+            0.0292969
+          ],
+          "tail_to": [
+            0.7945772,
+            0.6429036
+          ],
+          "xy": [
+            0.8221507,
+            0.5341797
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "诸葛诞大营 · 渡洛被擒",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛水北岸、伏路与诸葛诞大帐 · 夜",
+      "setting_en": "The dark bank of the Luo River, a Wei patrol road and a candlelit commander's tent: reeds, ropes, watchfires, a great map and a young prisoner in plain travel clothes, a mood of danger and quiet nerve.",
+      "leave": "open pale night river sky at the top-left of panel 1, open pale night sky at the upper-right of panel 2, open pale tent wall at the lower-left of panel 3, and open pale tent wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, landing shot",
+          "desc": "Top-left panel, medium shot on the reedy bank of the Luo River at night: at the left-center, a fair-faced young Shu officer in plain traveling clothes steps ashore from a small boat with two attendants close behind him, his hand resting on a concealed short blade at his belt as he gazes toward a cluster of watchfires and plain dark Wei banners (plain solid dark cloth, no writing) on the slope ahead; reeds and dark water fill the foreground; the top-left corner of this panel is open pale night river sky away from his face. Audacious landing."
+        },
+        {
+          "pos": "top right, capture shot",
+          "desc": "Top-right panel, dynamic night shot on a patrol road: at the right-center, a band of Wei patrol soldiers in dark armor bursts from the roadside reeds and seizes the young officer and his two attendants, ropes flashing and torches flaring, while the young man stands calm and makes no resistance; the upper-right corner of this panel is open pale night sky away from the faces. Seized without a struggle."
+        },
+        {
+          "pos": "bottom left, tent interrogation shot",
+          "desc": "Bottom-left panel, medium shot inside a candlelit Wei commander's tent: at the left-center, a middle-aged Wei commander in dark official's armor and a black cap sits behind a low table, his refined face lined with suspicion and his short beard neat, watching the bound prisoners being pushed before him; beside him sits a young man in a plain robe; a candle, a letter and a sword lie on the table; the lower-left corner of this panel is open pale tent wall away from his face. Wary scrutiny."
+        },
+        {
+          "pos": "bottom right, kneeling shot",
+          "desc": "Bottom-right panel, medium close shot in the same tent: at the right-center, the young Shu officer kneels with his head raised, his face handsome and clear in the candlelight, fearless and composed as he speaks; behind him at the left, the middle-aged commander leans forward in surprise, one hand on the table; the lower-right corner of this panel is open pale tent wall away from the faces. A calculated risk."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛瞻改装夜渡洛水，\n被巡军所擒；诸葛诞烛\n下初见少年英气，正欲\n审问，少年跪称叔父。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "趁夜渡洛，\n去见叔父！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "诸葛诞",
+          "style": "round",
+          "text": "押上来，\n细细审问！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0721507,
+            0.5732422,
+            0.0772059,
+            0.0638021
+          ],
+          "tail_to": [
+            0.1107537,
+            0.6044922
+          ],
+          "xy": [
+            0.1842831,
+            0.5146484
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "叔父在上，\n侄儿诸葛瞻\n叩见！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "帐中 · 叔侄陈情",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "诸葛诞大帐 · 深夜",
+      "setting_en": "A candlelit commander's tent at deep night: a sword laid aside, a low seat, two cups of tea and a map table, a mood of suspicion melting into family feeling and grave persuasion.",
+      "leave": "open pale tent wall at the mid-left of panel 1, open pale tent wall at the upper-right of panel 2, and open pale tent floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, answer shot",
+          "desc": "Top-left panel, medium two-shot inside a lamplit tent: at the left-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, stands with his hands clasped, his face calm and earnest as he answers; at the right, a middle-aged Wei commander in dark official's armor and a black cap sits listening, his expression shifting from suspicion to wonder; two cups of tea and a candle sit on the low table between them; the mid-left area of this panel is open pale tent wall away from their faces. Calm candor."
+        },
+        {
+          "pos": "top right, question shot",
+          "desc": "Top-right panel, medium close shot: at the right-center, the middle-aged Wei commander leans forward with his brows knit, one hand raised as if to test the young man before him, his refined face torn between anger and affection; a candle flame wavers in the dark tent; the upper-right corner of this panel is open pale tent wall away from his face. A testing question."
+        },
+        {
+          "pos": "bottom, persuasion shot",
+          "desc": "Bottom wide panel, medium-wide shot in the tent: at the right-center, Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, sits now at the low table, one hand spread over a map as he speaks with quiet force, while the middle-aged commander listens from the left and a young man in a plain robe sits beside him; candle stands, a tea pot and a rolled letter lie on the table; the lower-right corner of this panel is open pale tent floor away from the faces. Words that carry weight."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛诞见侄儿言辞清朗，\n亲自松绑赐坐；诸葛瞻\n陈说三路会师、天下\n九州汉已得其四。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛诞",
+          "style": "round",
+          "text": "你真是\n诸葛瞻么？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7173713,
+            0.1272786,
+            0.1534926,
+            0.1171875
+          ],
+          "tail_to": [
+            0.7909007,
+            0.1858724
+          ],
+          "xy": [
+            0.8221507,
+            0.0263672
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "侄儿奉元帅\n将令，前来\n参见叔父。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1089154,
+            0.1468099,
+            0.0762868,
+            0.0735677
+          ],
+          "tail_to": [
+            0.1465993,
+            0.1832682
+          ],
+          "xy": [
+            0.2706801,
+            0.0198568
+          ]
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "天下九州，\n汉中王已\n得其四！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5620404,
+            0.6129557,
+            0.0992647,
+            0.0696615
+          ],
+          "tail_to": [
+            0.6116728,
+            0.648112
+          ],
+          "xy": [
+            0.2945772,
+            0.5406901
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "帐中 · 允降作书",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "诸葛诞大帐与宜阳帅府 · 深夜",
+      "setting_en": "A candlelit Wei tent at deep night and a lamplit headquarters at Yiyang: a brush flying over paper, a hand clasp, and a letter held up in triumph, a mood of resolution and swelling hope.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the upper-right of panel 2, and open pale hall wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, oath and reply shot",
+          "desc": "Left tall panel, medium two-shot inside the candlelit tent at deep night: at the left-center, the middle-aged Wei commander stands and firmly clasps the hand of Zhuge Zhan, a fair-faced young Shu officer with a refined face, clear bright eyes and black hair in a neat topknot with a small silver crown, wearing light silver armor over a pale blue robe, wielding a short spear, his refined face solemn with resolve, while at the right-center the young officer sits at a low desk with a fresh letter before him and a brush still in his hand, looking up to reply; the young man in the plain robe watches at their side; a candle burning low and a plain dark Wei banner (plain solid dark cloth, no writing) hang in the tent. The lower-left corner of this panel is open pale tent wall away from the faces. A fateful choice."
+        },
+        {
+          "pos": "top right, condition shot",
+          "desc": "Top-right panel, medium close shot inside the candlelit tent: at the right-center, the middle-aged Wei commander in dark official's armor and a black cap sits behind the low table with one hand raised in a hard, honest gesture as he sets his condition, his refined face firm; a sheathed sword and a candle sit on the table; the upper-right corner of this panel is open pale tent wall away from his face. An honorable limit."
+        },
+        {
+          "pos": "bottom right, letter arrives shot",
+          "desc": "Bottom-right panel, medium shot inside the headquarters hall at Yiyang: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands with an open letter in both hands, his noble angular face lifted with relief and fierce joy as he presses a hand to his forehead; before him kneel an officer presenting the letter and Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, while a white-robed figure and armored officers gather eagerly at the left; candle stands and a campaign map fill the hall; the lower-right corner of this panel is open pale hall wall away from his face. The tide turns."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "诸葛诞允以全军归汉，\n但不袭同屯；诸葛瞻作\n书，诞赞此吾家千里驹；\n马超得书，分兵夜渡洛。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛瞻",
+          "style": "round",
+          "text": "函告马将军\n以全叔父\n高义！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.3147978,
+            0.3792318,
+            0.09375,
+            0.0651042
+          ],
+          "tail_to": [
+            0.3616728,
+            0.4117839
+          ],
+          "xy": [
+            0.3037684,
+            0.1884766
+          ]
+        },
+        {
+          "speaker": "诸葛诞",
+          "style": "round",
+          "text": "全军归汉可\n袭同屯各军\n则不为也！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1217831,
+            0.2529297,
+            0.0854779,
+            0.0768229
+          ],
+          "tail_to": [
+            0.1640625,
+            0.2913411
+          ],
+          "xy": [
+            0.0225184,
+            0.3779297
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "天相汉室，\n驸马得全，\n速渡洛水！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7035846,
+            0.5784505,
+            0.0579044,
+            0.0572917
+          ],
+          "tail_to": [
+            0.7320772,
+            0.6070964
+          ],
+          "xy": [
+            0.8340993,
+            0.5100911
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "洛水/三屯 · 受降破敌",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "延秋集渡口、曹军三屯、偃师道上与汉营 · 夜至拂晓",
+      "setting_en": "The Yanqiu crossing, three burning Wei camps, a cavalry clash under the moon and three Shu camps stretching between Luoyang and Yanshi: torches, flames, spears and plain red banners, a mood of triumphant breakthrough and thundering momentum.",
+      "leave": "open pale night river sky at the top-left of panel 1, open pale firelit sky at the upper-right of panel 2, open pale firelit dust at the lower-left of panel 3, and open pale dawn sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, crossing and welcome shot",
+          "desc": "Top-left panel, medium-wide night shot at the Yanqiu crossing: at the right-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear steps ashore from a crowded ford with his long silver spear in hand while a middle-aged Wei commander in dark armor and a black cap bows and clasps his arm in welcome, a young Shu officer standing at his side; behind them boat after boat of Shu soldiers and plain red Shu banners (plain solid red cloth, no writing) crowd the dark water; the top-left corner of this panel is open pale night river sky away from the faces. A hard-won welcome."
+        },
+        {
+          "pos": "top right, three camps burning shot",
+          "desc": "Top-right panel, wide night shot of three Wei camps: flames leap from tents and storehouses across three separate camps, and at the center-left Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre rides past on his dark horse with his long sabre raised, shouting orders as Shu riders storm through the gaps; Wei soldiers flee between burning racks and toppled plain dark Wei banners (plain solid dark cloth, no writing); the upper-right corner of this panel is open pale firelit sky away from his face. Three camps in one night."
+        },
+        {
+          "pos": "bottom left, fierce clash shot",
+          "desc": "Bottom-left panel, dynamic night cavalry clash: at the left-center, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear drives his white warhorse forward and thrusts his long silver spear at a Wei officer on horseback who wields twin sabres, while a second Wei officer with a great axe is met by Wen Yang, a lean bold young Shu officer in his twenties with a sharp handsome face, bright intense eyes, a clean-shaven face and black hair in a topknot, wearing dark iron armor and a red-trimmed helmet, wielding a long spear and carrying a bow, thrusting in from the right; sparks fly, horses rear, dust and embers swirl; the lower-left corner of this panel is open pale firelit dust away from the faces. Names fall in the dark."
+        },
+        {
+          "pos": "bottom right, retreat and three camps shot",
+          "desc": "Bottom-right panel, wide shot on the road before the walls of Yanshi at dawn: at the right-center, Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, on a dark warhorse, pulls his horse around and waves his arm in retreat, his bold face tight with frustration; on the plain beyond him, three great Shu camps with plain red Shu banners (plain solid red cloth, no writing) now stretch across the corridor between Luoyang and Yanshi, and on the far left the watchtowers of Luoyang are crowded with torches; the lower-right corner of this panel is open pale dawn sky away from his face. Luoyang trembles."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超夜渡洛水，受降诸葛\n诞，连破三屯；刺张雄、\n挑眭固，曹彰退兵；三营\n横亘偃洛，洛阳大震。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "三屯已破，\n速报主帅！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.754136,
+            0.1422526,
+            0.0597426,
+            0.0351562
+          ],
+          "tail_to": [
+            0.7835478,
+            0.1598307
+          ],
+          "slot": "top-right"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "眭固休走，\n吃我一枪！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1125919,
+            0.6103516,
+            0.0413603,
+            0.0273438
+          ],
+          "tail_to": [
+            0.1328125,
+            0.6240234
+          ],
+          "xy": [
+            0.1750919,
+            0.5113932
+          ]
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "诸屯已破，\n速退！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8295037,
+            0.6910807,
+            0.0744485,
+            0.0670573
+          ],
+          "tail_to": [
+            0.8662684,
+            0.7242839
+          ],
+          "xy": [
+            0.7670037,
+            0.5797526
+          ]
+        }
+      ]
+    }
+  ]
+}

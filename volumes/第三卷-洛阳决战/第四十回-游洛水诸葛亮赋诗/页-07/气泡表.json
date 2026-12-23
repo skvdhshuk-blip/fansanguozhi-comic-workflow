@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "于禁自大胡山进兵，\n马超列阵邀击，大战\n五十余合；马岱斩阎温，\n马超刺伤于禁，曹兵大溃。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "于禁",
+      "text": "于禁岂惧\n匹夫！\n看枪！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "阎温休走，\n吃我一刀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 132,
+      "y": 782,
+      "face": [
+        130,
+        930,
+        72,
+        96
+      ],
+      "tail": {
+        "to": [
+          165,
+          978
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "于禁已败，\n降者免死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        761,
+        1244,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1313
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹仁曹洪冲入中营，\n张郃护司马懿杀出；\n汉营四面火起，\n魏军冒烟突火而走。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹仁",
+      "text": "汉营火起，\n都督随我\n杀出重围！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 60,
+      "face": [
+        794,
+        228,
+        70,
+        72
+      ],
+      "tail": {
+        "to": [
+          829,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "任他出入，\n且听连珠\n炮响！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "随我冲杀，\n闯出火海！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1150,
+      "face": [
+        768,
+        1050,
+        48,
+        62
+      ],
+      "tail": {
+        "to": [
+          800,
+          1080
+        ]
+      }
+    }
+  ]
+}

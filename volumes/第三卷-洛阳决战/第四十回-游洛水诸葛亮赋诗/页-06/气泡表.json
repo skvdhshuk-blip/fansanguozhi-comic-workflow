@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超马岱驰至汝南，\n赵云徐庶出迎；马云騄\n与兄长重逢，悲喜交集。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "吴军五万\n已逼新蔡，\n离此百里！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "分兵迎敌，\n某自策应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 8,
+      "y": 364,
+      "face": [
+        85,
+        220,
+        72,
+        97
+      ],
+      "tail": {
+        "to": [
+          121,
+          268
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "超击于禁，\n子龙夫妇\n迎击徐盛！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

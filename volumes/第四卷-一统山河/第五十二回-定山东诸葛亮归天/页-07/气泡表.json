@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "姜维倍道袭破盱眙，\n留关兴守城，自与张\n苞大掠高邮六合；\n孙权急调水师。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "姜维",
+      "text": "关兴守城，\n张苞随我\n直取扬州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 825,
+      "y": 36,
+      "face": [
+        768,
+        196,
+        68,
+        82
+      ],
+      "tail": {
+        "to": [
+          802,
+          237
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "孙静休走！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 180,
+      "y": 780,
+      "face": [
+        104,
+        968,
+        68,
+        78
+      ],
+      "tail": {
+        "to": [
+          138,
+          1007
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "急调水师，\n沿江严防！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 837,
+      "y": 1060,
+      "face": [
+        836,
+        914,
+        70,
+        78
+      ],
+      "tail": {
+        "to": [
+          871,
+          953
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夏侯渊下寨出战，\n斩陈式；黄忠、\n魏延四面杀出，\n夏侯渊败回山。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "四面合围，\n休教放走\n夏侯渊！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "夏侯渊",
+      "text": "竖子陈式，\n也敢挡我\n夏侯渊！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 290,
+      "y": 130,
+      "face": [
+        189,
+        175,
+        41,
+        48
+      ],
+      "tail": {
+        "to": [
+          210,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "魏延诱敌，\n黄忠埋伏，\n一鼓成擒。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明议取新安，文鸯献\n计招降族弟诸葛公休；\n孔明分兵二万付马超，\n令其回宜阳相机行事。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "前阻坚城，\n兵无出路，\n如何是好？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 641,
+      "y": 26,
+      "face": [
+        524,
+        192,
+        72,
+        81
+      ],
+      "tail": {
+        "to": [
+          560,
+          233
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "公休乃元帅\n族弟，以大\n义责之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 826,
+      "face": [
+        107,
+        944,
+        96,
+        100
+      ],
+      "tail": {
+        "to": [
+          155,
+          994
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "谨遵将令，\n持重而战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

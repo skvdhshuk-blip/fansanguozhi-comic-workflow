@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞由采石矶渡江，\n与马超合围建业；水陆\n十余万沿江东下，金鼓\n震天；马超又渡秦淮。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张飞",
+      "text": "水陆并进，\n直压建业！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 680,
+      "y": 70,
+      "face": [
+        561,
+        225,
+        68,
+        84
+      ],
+      "tail": {
+        "to": [
+          595,
+          267
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "水师速赴\n九洑洲！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 840,
+      "face": [
+        104,
+        934,
+        52,
+        52
+      ],
+      "tail": {
+        "to": [
+          130,
+          960
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "渡秦淮河，\n绝其南路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

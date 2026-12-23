@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孟获坠坑被擒，解上\n大凉山云台；锦城公主\n飞剑斩孟优，孟获\n誓不再犯，夫人乘雷车回。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "吕凯",
+      "text": "孟获已擒，\n余众降者\n免死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        915,
+        165,
+        69,
+        100
+      ],
+      "tail": {
+        "to": [
+          948,
+          225
+        ]
+      }
+    },
+    {
+      "speaker": "黄夫人",
+      "text": "妄信人言，\n兴兵犯境，\n孟优当斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 19,
+      "y": 343,
+      "face": [
+        115,
+        172,
+        47,
+        67
+      ],
+      "tail": {
+        "to": [
+          139,
+          206
+        ]
+      }
+    },
+    {
+      "speaker": "孟获",
+      "text": "若再犯境，\n五雷轰顶！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 507,
+      "y": 1363,
+      "face": [
+        535,
+        1085,
+        91,
+        122
+      ],
+      "tail": {
+        "to": [
+          581,
+          1146
+        ]
+      }
+    }
+  ]
+}

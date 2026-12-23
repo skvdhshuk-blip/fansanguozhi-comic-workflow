@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜宿廊下，梦入古庙大殿：\n诸王陆续而至，席地聚议；\n兵器乱晃，纱帽头巾者穿梭\n往来，书生隔窗窥看。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "殿中无火，\n哪来这许多\n王者？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 620,
+      "y": 112,
+      "face": [
+        878,
+        282,
+        44,
+        58
+      ],
+      "tail": {
+        "to": [
+          900,
+          311
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "提剑王者，\n竟据上座！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 800,
+      "face": [
+        56,
+        1000,
+        36,
+        100
+      ],
+      "tail": {
+        "to": [
+          75,
+          1052
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "歪冠提鞋，\n晋冠并坐，\n交头接耳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 873,
+      "y": 1290,
+      "face": [
+        921,
+        1032,
+        94,
+        116
+      ],
+      "tail": {
+        "to": [
+          968,
+          1090
+        ]
+      }
+    }
+  ]
+}

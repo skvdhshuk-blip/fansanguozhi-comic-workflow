@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "于禁在桐柏闻赵云\n袭取汝南，归路已\n断；合阎温杜则之\n兵三万，回攻汝南。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "于禁",
+      "text": "后路已断，\n如之奈何？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "于禁",
+      "text": "若早据关，\n何至如此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 352,
+      "y": 783,
+      "face": [
+        152,
+        898,
+        92,
+        104
+      ],
+      "tail": {
+        "to": [
+          198,
+          950
+        ]
+      }
+    },
+    {
+      "speaker": "于禁",
+      "text": "回兵三万，\n直取汝南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 909,
+      "y": 916,
+      "face": [
+        735,
+        1027,
+        36,
+        44
+      ],
+      "tail": {
+        "to": [
+          755,
+          1049
+        ]
+      }
+    }
+  ]
+}

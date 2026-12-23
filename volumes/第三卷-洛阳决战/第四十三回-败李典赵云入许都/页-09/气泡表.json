@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超尽掘七十二疑冢，\n无一为真，焚棺访民；\n玄德进驻许都，赐锦袍于\n赵云，令行司隶校尉事。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "操贼多诈，\n真尸不在！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "尽焚诸棺，\n再访乡民！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 330,
+      "y": 120,
+      "face": [
+        160,
+        180,
+        65,
+        97
+      ],
+      "tail": {
+        "to": [
+          193,
+          229
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "市肆不改，\n皆卿之功！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 375,
+      "y": 800,
+      "face": [
+        592,
+        847,
+        77,
+        92
+      ],
+      "tail": {
+        "to": [
+          630,
+          893
+        ]
+      }
+    }
+  ]
+}

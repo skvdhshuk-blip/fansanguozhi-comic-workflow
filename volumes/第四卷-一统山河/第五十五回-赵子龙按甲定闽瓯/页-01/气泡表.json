@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孙亮君臣灵柩归葬钟山，\n江东旧臣数万人哭临；\n赵云按甲监护，三日\n水陆严防，送葬如礼。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "送葬如礼，\n乱者立斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 770,
+      "y": 220,
+      "face": [
+        620,
+        221,
+        76,
+        95
+      ],
+      "tail": {
+        "to": [
+          680,
+          290
+        ]
+      }
+    },
+    {
+      "speaker": "廖化",
+      "text": "会稽闽中，\n孙氏旧臣\n勾连山贼！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 780,
+      "face": [
+        14,
+        937,
+        60,
+        79
+      ],
+      "tail": {
+        "to": [
+          55,
+          975
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "伯约可有\n破敌之策？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 1000,
+      "face": [
+        614,
+        886,
+        111,
+        117
+      ],
+      "tail": {
+        "to": [
+          690,
+          960
+        ]
+      }
+    }
+  ]
+}

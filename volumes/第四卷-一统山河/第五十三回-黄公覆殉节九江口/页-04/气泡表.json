@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "游兵暗通汉兵，开城\n纳军；黄盖率众巷战\n子城，知事不可为，\n退入衙署。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄盖",
+      "text": "臣受孙氏\n三世厚恩，\n唯以死报！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 637,
+      "y": 87,
+      "face": [
+        778,
+        356,
+        76,
+        68
+      ],
+      "tail": {
+        "to": [
+          816,
+          390
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "水师入关，\n直取衙署！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        491,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          560
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "忠臣殉节，\n以礼葬之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 828,
+      "y": 815,
+      "face": [
+        762,
+        944,
+        61,
+        82
+      ],
+      "tail": {
+        "to": [
+          792,
+          985
+        ]
+      }
+    }
+  ]
+}

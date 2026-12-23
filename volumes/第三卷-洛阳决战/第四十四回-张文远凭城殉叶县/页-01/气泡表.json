@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德大行诛赏，承制封官；\n云长大司马，孔明大司寇，\n庞统大司空；令孔明攻偃师\n云长围攻叶县。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "叶县孤城，\n付与云长！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 479,
+      "y": 110,
+      "face": [
+        255,
+        130,
+        79,
+        110
+      ],
+      "tail": {
+        "to": [
+          295,
+          185
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "先破禹县，\n断其外援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 14,
+      "y": 802,
+      "face": [
+        92,
+        1012,
+        107,
+        117
+      ],
+      "tail": {
+        "to": [
+          146,
+          1071
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "某愿领兵\n去取禹县！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

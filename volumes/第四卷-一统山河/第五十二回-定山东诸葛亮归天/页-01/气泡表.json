@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超黄忠姜维底定山东，\n孔明病势日重，力疾\n作书，部署镇抚与\n南征诸将。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "山东既定，\n当乘胜势，\n荡定淮南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 848,
+      "y": 72,
+      "face": [
+        602,
+        178,
+        108,
+        96
+      ],
+      "tail": {
+        "to": [
+          656,
+          226
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "臣死之后，\n可委元直\n继任元帅。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 344,
+      "y": 612,
+      "face": [
+        202,
+        672,
+        100,
+        100
+      ],
+      "tail": {
+        "to": [
+          252,
+          722
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "三路合兵，\n江南可定！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 404,
+      "y": 1048,
+      "face": [
+        592,
+        1126,
+        112,
+        116
+      ],
+      "tail": {
+        "to": [
+          648,
+          1184
+        ]
+      }
+    }
+  ]
+}

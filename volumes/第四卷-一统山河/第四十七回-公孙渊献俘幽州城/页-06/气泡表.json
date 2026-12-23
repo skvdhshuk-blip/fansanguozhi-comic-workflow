@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云誓师攻封邱；张\n翼左手执盾，右手提\n刀，攀堞先登，斩董\n昭，劈毋丘俭下城。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "不克封邱，\n誓不回军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 276,
+      "y": 68,
+      "face": [
+        176,
+        206,
+        62,
+        86
+      ],
+      "tail": {
+        "to": [
+          207,
+          249
+        ]
+      }
+    },
+    {
+      "speaker": "张翼",
+      "text": "封邱城破，\n董昭授首！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 46,
+      "y": 796,
+      "face": [
+        252,
+        876,
+        54,
+        58
+      ],
+      "tail": {
+        "to": [
+          279,
+          905
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "大开城门，\n截杀曹军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 649,
+      "y": 978,
+      "face": [
+        902,
+        867,
+        24,
+        27
+      ],
+      "tail": {
+        "to": [
+          914,
+          880
+        ]
+      }
+    }
+  ]
+}

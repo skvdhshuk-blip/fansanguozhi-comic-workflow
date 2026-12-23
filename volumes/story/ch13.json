@@ -1,0 +1,821 @@
+{
+  "no": 13,
+  "folder": "第十三回-铜雀台大宴论当途",
+  "title": "铜雀台大宴论当途",
+  "summary": "曹操大宴铜雀台，举杯论『当涂高』欲代汉称帝；曹植直谏，曹丕附和，曹操大笑『孤自帝自王』，命华歆安排禅让。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "邺城 · 铜雀台大宴",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "邺城铜雀台 · 日中",
+      "setting_en": "The Bronze Sparrow Terrace in Ye city at midday, late Han dynasty: a towering pavilion of bronze-tiled halls on a high stone terrace beside the Zhang river, crimson pillars, bronze wine vessels, rows of armored guards, plain solid crimson banners, harsh golden sunlight, tense oppressive grandeur.",
+      "leave": "open pale sky at the top-left of panel 1, open pale golden sky at the upper-right of panel 1, open pale wall at the lower-left of panel 2, and open dark floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, wide establishing shot of the great banquet on the Bronze Sparrow Terrace at midday: a towering pavilion of bronze-tiled halls rises on a high stone terrace beside the wide glittering Zhang river, two arched bridges carved with jade dragon and golden phoenix ornaments spanning between the terrace wings; at the center-right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword steps down from a carved carriage before the terrace steps, his piercing eyes sweeping the assembled officials; on both sides, rows of imperial guards in dark armor with halberds stand at attention, and officials in dark court robes bow low in welcome; plain solid crimson banners (empty cloth, no writing) rise along the terrace edge against a pale golden sky. The top-left corner of this panel is an open pale sky away from the faces, and the upper-right area is an open pale golden sky above the terrace roofs. Arrogant, oppressive grandeur."
+        },
+        {
+          "pos": "bottom left, medium shot among officials",
+          "desc": "Bottom-left panel, medium shot among the officials: at the center-left, an aging white-bearded Han minister in a dark court robe with a jade belt holds his tablet with trembling hands, leaning slightly toward a second elderly minister beside him, his eyes darting nervously toward the dais; behind them rows of silent officials in dark robes stand rigid at low lacquer tables, bronze wine cups untouched, crimson silk drapes and carved pillars behind, sunlight and dust motes in the air. The lower-left corner of this panel is an open pale wall away from the faces. Nervous, wary mood."
+        },
+        {
+          "pos": "bottom right, medium shot near the steps",
+          "desc": "Bottom-right panel, medium shot near the terrace steps: at the lower right side, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre stands with one hand on his sabre hilt, grinning arrogantly; beside him at the left edge, the broad armored shoulder of a gigantic warrior in heavy black iron armor and a spiked helmet fills the corner; rows of halberd guards and plain solid crimson banners (empty cloth, no writing) line the terrace behind them, warm sunlight glinting on armor. The bottom-right corner of this panel is an open dark floor away from the faces. Swaggering confidence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操既杀伏完、穆顺，\n自欲代汉称帝；\n大宴满朝文武\n于铜雀台。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "今日铜雀台\n大会文武！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "杨彪",
+          "style": "round",
+          "text": "魏王今日，\n必有话说。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "但听主公\n号令便是。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "高台 · 群臣屏息",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: a raised dais with bronze wine vessels, long rows of silent officials at low lacquer tables, armored guards lining the walls, slanting golden sunlight through crimson pillars, sharp ink shadows, an oppressive silence.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the lower-left of panel 1, and open dark floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium shot among the seated officials: at the center-left, an aging white-bearded Han minister in a dark court robe with a jade belt sits rigidly behind a low lacquer table, his hands folded in his sleeves, his eyes fixed on the floor, a bronze wine cup untouched before him; beside him at the right, another elderly minister grips his jade tablet with white knuckles; behind them rows of silent officials in dark robes sit in order, armored guards with halberds standing along the walls, crimson silk drapes and carved bronze pillars rising high. The top-left corner of this panel is an open pale wall away from the faces, and the lower-left area of this panel is open shadowed wall below the table away from the faces. Breathless silence."
+        },
+        {
+          "pos": "right top, medium close-up on the dais",
+          "desc": "Right-top panel, medium close-up on the dais: at the right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword raises a bronze wine cup high, his piercing eyes sweeping the hall with cold satisfaction; behind him a crimson pillar and the blurred faces of tense officials, warm lantern flames and golden sunlight glinting on bronze vessels. The upper-right corner of this panel is an open pale wall away from his face. Arrogant, commanding mood."
+        },
+        {
+          "pos": "right bottom, medium shot at the dais head",
+          "desc": "Right-bottom panel, medium shot at the head of the dais: at the lower right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward over a low table, one hand spread flat on the tabletop, his narrow eyes sharp as blades as he begins to speak; at the left edge the armored shoulders of two standing guards rise beside him, a bronze wine jug and cups gleam on the table, crimson drapes and warm lantern light behind. The bottom-right corner of this panel is open dark floor away from his face. Rising tension."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "日中时分，满朝\n文武齐集台上；\n曹操居中高坐，\n曹洪、许褚侍立。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "酒过三巡，\n听孤一言。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "杨彪",
+          "style": "round",
+          "text": "屏息静听，\n莫发一言。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "天下非一人\n之天下！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "举杯 · 论当途",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the raised dais with its carved throne, bronze wine vessels, hanging crimson drapes, rows of officials shrinking back along the walls, harsh golden light and deep shadows, the air taut before a storm.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 1, open pale wall at the lower-left of panel 2, and open dark floor at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, medium-wide shot",
+          "desc": "Top strip panel, medium-wide shot across the dais: at the right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword rises from his seat with a bronze wine cup raised high, his robes falling in heavy folds, his narrow eyes sweeping the hall; at the left foreground, the armed backs of two guards and the bowed heads of officials line the lower edge; crimson pillars, bronze lanterns and long bars of golden sunlight cut through the hall. The top-left corner of this panel is an open pale wall away from the faces, and the top-right corner is open pale wall above his raised cup. Overbearing, triumphant mood."
+        },
+        {
+          "pos": "middle strip, intense close-up",
+          "desc": "Middle strip panel, intense medium close-up: at the center-left, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword slams his bronze wine cup down on the low table so the wine splashes, leaning forward with his eyes blazing and his jaw tight; behind him blurred crimson pillars, swaying lanterns and the stunned faces of officials; strong warm light on one side of his face, deep cold shadow on the other, the air taut around him. The lower-left corner of this panel is an open pale wall away from his face. Explosive fury."
+        },
+        {
+          "pos": "bottom strip, wide shot",
+          "desc": "Bottom strip panel, wide shot across the hall: rows of officials in dark court robes sit frozen at low lacquer tables, heads bowed, some hiding their faces behind their tablets, sleeves trembling; at the far right edge, the bearded lord in black-and-gold robes stands on the dais with one arm still raised; overturned bronze cups roll on the polished floor, crimson drapes hang between tall pillars, golden light and deep shadow stretch across the hall. The bottom-left corner of this panel is an open dark floor away from the figures. Stunned, cowering silence."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "酒过三巡，曹操\n历数汉室昏乱，\n自陈于汉有功，\n声色渐厉。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "孤于汉室，\n不谓无功！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "孤将一雪\n绛灌韩彭耻",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "王朗",
+          "style": "round",
+          "text": "魏王震怒，\n谁敢答言！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "满台 · 震栗无声",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the high dais, rows of rigid officials, armored guards along the crimson pillars, bronze wine cups on low lacquer tables, harsh shafts of golden light and deep ink shadows, the air thick with fear.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-left of panel 1, open pale floor at the lower-left of panel 3, and open dark floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, tense medium shot",
+          "desc": "Top-left panel, tense medium shot: at the center-left, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward from the dais, his eyes flashing like lightning, one hand gripping the armrest, his voice cutting across the silent hall; behind him crimson pillars and swaying bronze lanterns. The top-left corner of this panel is an open pale wall away from his face, and the upper-left area is open pale wall beside the pillar. Overbearing pressure."
+        },
+        {
+          "pos": "top right, wide shot across officials",
+          "desc": "Top-right panel, wide shot across the seated officials: rows of officials in dark court robes bow their heads almost to their tables, shoulders hunched, some clutching their tablets tight, none daring to look up; at the far right edge a young prince in a white-and-blue princely robe sits upright among the noble seats, his eyes bright and fixed on the dais, one hand slowly setting down his bronze cup; crimson drapes, tall bronze lanterns, golden sunlight and deep shadow. The upper-right corner of this panel is open pale wall away from the figures. Stifled fear, one stirring heart."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot: at the left-center, an aging white-bearded Han minister in a dark court robe sits sweating, one hand wiping his brow with his sleeve, his eyes darting toward a second elderly minister who hangs his head and grips his jade tablet; a bronze wine cup and a silk napkin on the low lacquer table before them, a carved pillar and a painted wall behind, warm lantern light and cold shadow. The lower-left corner of this panel is an open pale floor away from the faces. Cowering dread."
+        },
+        {
+          "pos": "bottom right, medium shot among nobles",
+          "desc": "Bottom-right panel, medium shot among the noble seats: at the lower right side, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe rises half to his feet, one hand braced on the low table, his bright eyes fixed on the dais, his lips pressed into a firm line; around him nervous young nobles shrink back, a bronze wine cup tipped over on the table, crimson drapes and golden sunlight behind. The bottom-right corner of this panel is open dark floor away from his face. Young courage kindling."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操目光如电，\n厉声问：『诸公\n以为如何？』\n满台震栗。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "诸公以为\n如何？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "王朗",
+          "style": "round",
+          "text": "王怒难犯，\n不如默然。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "满朝无人\n敢言，儿臣\n不得不言。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "曹植 · 出席直谏",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the noble seats below the dais, a young prince in white-and-blue stepping out onto the open floor, rows of officials turning their heads, golden light and long shadows across the polished stone, sudden breathless hush.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 3, open pale wall at the upper-left of panel 1, and open dark floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot at the seats",
+          "desc": "Top-left panel, medium shot at the noble seats: at the center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe steps out from his seat and bows deeply with clasped hands, his face lifted with fearless bright eyes, his wide sleeves swept back; around him young nobles in fine robes lean away in alarm, a bronze wine cup toppled on the low table, crimson pillars and golden sunlight behind. The top-left corner of this panel is an open pale wall away from his face, and the upper-left area is open pale wall above the noble seats. Startled hush."
+        },
+        {
+          "pos": "bottom left, low-angle shot",
+          "desc": "Bottom-left panel, low-angle medium shot: at the center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe kneels on the polished floor with his forehead nearly touching the stone, both hands raised in a formal salute, his sleeves spread like wings; behind him rows of officials in dark robes watch in frozen silence, tall bronze lanterns and crimson drapes rising in the hall, warm golden light on his white robe and deep shadow beneath the dais. The lower-left corner of this panel is an open dark floor away from his face. Lone courage."
+        },
+        {
+          "pos": "right, tall two-shot across the dais",
+          "desc": "Right tall panel, dramatic two-shot across the dais: at the upper right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits high on the dais looking down with a thunderous frown, one hand gripping the armrest; at the lower right, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe stands below the steps, his chin raised, his eyes bright and unafraid; rows of guards and silent officials line the hall between them, crimson drapes and tall bronze lanterns, golden light and deep shadow. The top-right corner of this panel is an open pale wall away from the faces, and the lower-right area is open dark floor away from the figures. Father and son locked in will."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "贵族席上一少年\n出列再拜，连道\n『不可不可』——\n乃四子曹植。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "童子何知，\n有何陈说？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "不可！\n不可！\n禅代须应\n天顺人。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "幽冀荒旱，\n许昌黄雾，\n汉运未衰！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "谶纬 · 当涂高",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the dais with its carved throne and bronze vessels, the polished floor where the young prince kneels, rows of officials pressed back against the pillars, harsh golden light and cold deep shadow, a fierce clash of wills.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale floor at the mid-left of panel 1, and open dark floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, low-angle medium shot",
+          "desc": "Top-left panel, low-angle medium shot: at the center-left, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe kneels on the polished floor, bowing his head to the floor with both hands raised in desperate pleading, his fingers white-knuckled; behind him rows of officials in dark robes exchange uneasy glances, carved pillars and swaying bronze lanterns cast long shadows across the stone floor, cold blue shadows against warm candlelight. The top-left corner of this panel is an open pale wall away from his face, and the left side of this panel is open pale floor beside his knees away from his face. Stubborn loyalty."
+        },
+        {
+          "pos": "top right, fierce close-up",
+          "desc": "Top-right panel, fierce close-up: at the right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword slams his palm down onto the armrest, his eyes flashing with rage, teeth bared in a snarl, his crown ribbons flying; behind him a blurred crimson pillar and a row of terrified officials shrinking back; harsh golden light and deep black shadows, a sharp burst of dust from his hand. The upper-right corner of this panel is an open pale wall away from his face. Explosive anger."
+        },
+        {
+          "pos": "bottom, dramatic medium shot",
+          "desc": "Bottom wide panel, dramatic medium shot: at the right-center, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe kneels with one hand raised toward the dais, his face lifted, bright eyes burning with conviction; at the left edge, the dark-armored back and black-and-gold sleeve of the lord loom beside him; officials line both sides of the hall in shadow, crimson drapes and tall bronze lanterns receding, golden light cutting across the floor. The lower-right corner of this panel is an open dark floor away from his face. Defiant conviction."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操大怒，搬出\n谶书『代者当涂高』\n相压；曹植叩首，\n斥谶纬为妖言。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "谶书明言：\n代者当涂高",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "图书谶纬，\n尽属妖言！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "曹植",
+          "style": "round",
+          "text": "孙权据江南\n刘备横荆楚\n四海未清\n何谈禅代",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "曹丕 · 出席反驳",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the noble seats and the open floor below the dais, rows of officials turning to watch, crimson drapes and bronze lanterns, harsh golden light and sharp deep shadows, a cold calculated counterattack.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 2, open pale floor at the lower-left of panel 3, and open dark floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot at the seats",
+          "desc": "Top-left panel, medium shot at the noble seats: at the center, Cao Pi, a narrow-faced prince in his thirties with cold calculating eyes, a thin mustache and neatly bound black hair, wearing a dark purple-black princely robe and a tall black crown steps smoothly out from the row of young nobles, one sleeve lifted, a thin cold smile on his lips; beside him stunned officials and nobles turn to look, a low table with bronze cups in the foreground, crimson pillars and golden light behind. The top-left corner of this panel is an open pale wall away from his face. Cold, calculated confidence."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up: at the upper right side, Cao Pi, a narrow-faced prince in his thirties with cold calculating eyes, a thin mustache and neatly bound black hair, wearing a dark purple-black princely robe and a tall black crown stands with a thin cold smile, one sleeve raised as he speaks, his sharp eyes fixed toward the dais; behind him officials in dark robes nod eagerly, lantern flame glints on bronze pillars, a narrow shaft of hard sunlight falls across his face, crimson drapes and deep shadows behind. The top-right corner of this panel is an open pale wall away from his face. Cold, victorious cunning."
+        },
+        {
+          "pos": "bottom left, medium shot below the dais",
+          "desc": "Bottom-left panel, medium shot below the dais: at the lower left side, Cao Pi, a narrow-faced prince in his thirties with cold calculating eyes, a thin mustache and neatly bound black hair, wearing a dark purple-black princely robe and a tall black crown strides forward past the bowed officials, one hand raised with open palm as he presses his argument, his sharp eyes cutting toward the kneeling prince at the right edge; the white-and-blue sleeve and bowed shoulders of the kneeling prince fill the right foreground, rows of officials in dark robes behind, golden light and long shadows across the polished floor. The lower-left corner of this panel is an open dark floor away from his face. Relentless ambition."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Bottom-right panel, medium close-up: at the lower right side, Cao Pi, a narrow-faced prince in his thirties with cold calculating eyes, a thin mustache and neatly bound black hair, wearing a dark purple-black princely robe and a tall black crown leans forward with a confident thin smile, one finger pointing down as he delivers his final stroke, a bronze wine cup on the table before him; crimson drapes, a bronze pillar and the blurred dais behind, warm lantern light catching the edge of his cheek. The bottom-right corner of this panel is open dark floor away from his face. Cold triumph."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操正待开口，\n曹丕出席反驳：\n『四弟之言甚谬！』\n群臣屏息。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹丕",
+          "style": "round",
+          "text": "四弟之言\n甚谬！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹丕",
+          "style": "round",
+          "text": "周武起西歧\n终诛殷纣\n汉高王关辅\n终殪项羽",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "曹丕",
+          "style": "round",
+          "text": "天与不取，\n必受其咎！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "叱退曹植 · 众官附和",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday: the dais with the delighted warlord risen from his seat, the young prince leaving the open floor with clenched fists, rows of officials bowing in chorus, crimson drapes and golden light, an atmosphere of triumph and betrayal.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the lower-left of panel 1, and open dark floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, full-height scene inside the great hall: at the center-left, an aging white-bearded minister in a dark court robe bows low with a jade tablet raised in both hands, his face lifted as he speaks; behind him at the right, Cao Zhi, a poetic young prince in his twenties with a pale sensitive face, expressive melancholy eyes and loose black hair under a silver crown, wearing a flowing white-and-blue princely robe turns away from the dais and walks slowly down the steps with lowered head and clenched fists, grief and anger in his eyes; rows of officials in dark robes bow their heads in silence, the tall dais and its crimson drapes rising behind, golden sunlight cutting long shadows across the floor, bronze lanterns burning. The top-left corner of this panel is an open pale wall away from the faces, and the lower-left area is open dark floor away from the figures. Triumphant and cold."
+        },
+        {
+          "pos": "right top, close-up on the dais",
+          "desc": "Right-top panel, close-up on the dais: at the right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword laughs heartily, head thrown back, one wide sleeve raised in dismissal, his eyes narrowed with triumph and contempt; behind him a bronze pillar and the blurred hall in warm golden lantern light, crimson silk fluttering. The upper-right corner of this panel is an open pale wall away from his face. Boundless arrogance."
+        },
+        {
+          "pos": "right bottom, medium shot on the floor",
+          "desc": "Right-bottom panel, medium shot on the hall floor: at the lower right side, Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap steps forward from the ranks of officials and bows with a jade tablet, his smooth face composed, a veiled gleam of ambition in his narrow eyes; behind him rows of officials in dark robes bow with clasped hands, bronze lanterns and crimson drapes along the walls, golden light and long shadows. The bottom-right corner of this panel is open dark floor away from the figures. Smooth, calculating loyalty."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操闻言大喜，\n叱退曹植；\n再问众官，\n满堂齐声附和。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "吾儿之言，\n正合孤意！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "王朗",
+          "style": "round",
+          "text": "世子之言，\n应天顺人！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "臣等皆同\n此意！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "孤自帝自王",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "铜雀台大殿 · 日中",
+      "setting_en": "The great hall of the Bronze Sparrow Terrace at midday after the debate: the high dais, bronze wine vessels, crimson drapes, long rows of officials bowing in silence, warm highlights against cold shadows, a mood of boundless arrogance and quiet scheming.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-left of panel 1, open pale floor at the lower-left of panel 3, and open dark floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot on the dais",
+          "desc": "Top-left panel, medium shot on the dais: at the center-left, Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap steps out from the ranks bowing with a jade tablet raised, his narrow eyes gleaming as he proposes a plan; behind him rows of officials in dark robes stand in silence, carved bronze pillars and hanging lanterns, golden sunlight and drifting dust. The top-left corner of this panel is an open pale wall away from his face, and the upper-left area is open pale wall above the officials. Smooth, scheming mood."
+        },
+        {
+          "pos": "top right, medium shot on the dais",
+          "desc": "Top-right panel, medium shot on the dais: at the center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword throws back his head in a booming laugh, one open hand raised as if brushing aside all objections, his crown ribbons swinging; behind him crimson silk flutters against bronze pillars, officials bowing below, warm golden lantern light. The upper-right corner of this panel is an open pale wall away from his face. Boundless contempt."
+        },
+        {
+          "pos": "bottom left, dramatic close-up",
+          "desc": "Bottom-left panel, dramatic close-up: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward with a sly knowing grin, one hand raised with fingers spread as he declares his will; behind him a crimson pillar and the blurred hall in warm golden lantern light. The lower-left corner of this panel is an open pale floor away from his face. Overwhelming ambition."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Bottom-right panel, medium close-up: at the lower right side, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits back on the dais with a triumphant smile, one finger pointing toward a kneeling minister in a dark purple official's robe at the left foreground whose bowed back and cap fill the corner; warm lantern light catches the ruler's eyes, deep shadows pool around the kneeling figure, crimson drapes behind. The bottom-right corner of this panel is open dark floor away from his face. Conspiratorial triumph."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "华歆出班问计，\n曹操大笑：可行则行，\n毋须揖让，\n孤自帝自王！",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "丞相既定，\n可令文武\n联名劝进。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "可行则行，\n何俟于劝？\n孤不为也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "应运代兴\n孤自帝自王\n有何不可！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    }
+  ]
+}

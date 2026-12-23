@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰兵败，出屯柳城\n塞外；马超分遣姜维\n王平徇上谷渔阳，自\n还安阳合攻司马懿。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "出屯柳城，\n再图中原！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 836,
+      "y": 61,
+      "face": [
+        674,
+        164,
+        56,
+        80
+      ],
+      "tail": {
+        "to": [
+          702,
+          204
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "两路并进，\n会师幽州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 260,
+      "y": 771,
+      "face": [
+        136,
+        886,
+        56,
+        62
+      ],
+      "tail": {
+        "to": [
+          164,
+          917
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "直取幽州，\n昼夜兼行！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 620,
+      "y": 1075,
+      "face": [
+        697,
+        890,
+        78,
+        90
+      ],
+      "tail": {
+        "to": [
+          736,
+          935
+        ]
+      }
+    }
+  ]
+}

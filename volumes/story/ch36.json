@@ -1,0 +1,863 @@
+{
+  "no": 36,
+  "folder": "第三十六回-大凉山孟获慑疑兵",
+  "title": "大凉山孟获慑疑兵",
+  "summary": "吕凯守大凉山拒孟获；世子刘禅请黄夫人乘雷车赴越隽，以彩绘疑兵诱敌，三连海擒孟获、斩孟优，蛮人誓不复反。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "昆明 · 金珠诱蛮",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "昆明蛮寨与越隽郡城 · 日暮",
+      "setting_en": "A timber stronghold of the southern barbarians among misty mountains at dawn and the frontier town of Yuejuan at night: chests of gold and silk, drums, spear-bearing tribesmen, scouts and lamps, a mood of greedy folly marching toward a waiting trap.",
+      "leave": "open pale stronghold wall at the top-left of panel 1, open pale stronghold wall at the upper-right of panel 1, open pale dusk road at the lower-left of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide shot inside a timber stronghold",
+          "desc": "Top wide panel. Wide shot inside a timber stronghold among misty southern mountains: at the right-center, a huge fierce barbarian king with a dark red-brown face, wild braided hair, bone ornaments and a tiger-skin cloak sits on a rough wooden throne, laughing as he grips a handful of gold beads; before him at the left, a sleek Wu envoy in a dark red robe and black cap bows beside open chests of gold, pearls and rolls of bright silk, while tribal chiefs with spears, drums and feather headdresses crowd around. The upper-right area of this panel is open pale stronghold wall away from his face. Bought with gold."
+        },
+        {
+          "pos": "bottom left, wide shot on a mountain road",
+          "desc": "Bottom-left panel. Wide shot on a steep mountain road at dusk: at the left-center, the barbarian king in his tiger-skin cloak rides a shaggy mountain horse and brandishes a curved sabre, shouting as his warriors pour down the trail behind him; tens of thousands of bare-chested tribesmen with spears, round shields, rattan armor and bone necklaces crowd the gorge, drums slung on their backs, and torches and dust fill the air. The lower-left corner of this panel is open pale dusk road away from his face. A wild host descending."
+        },
+        {
+          "pos": "bottom right, medium shot in a frontier hall",
+          "desc": "Bottom-right panel. Medium shot inside a lamplit frontier command hall at night: at the lower right, a lean capable Han governor in his forties with a short beard, wearing a dark green official robe over light armor and a black cap, studies a map table while a dusty scout kneels before him; a bronze lamp, bamboo slips and a wooden county seal rest on the table. The lower-right corner below him is open pale wall away from his face. Calm at the edge of the storm."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕范浮海至交趾，\n贺齐遣使携金珠入\n昆明，唆孟获起兵\n犯越隽；孟获大掠而出。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "吴王厚礼，\n某便起兵\n攻越隽！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6392463,
+            0.1240234,
+            0.1148897,
+            0.0878906
+          ],
+          "tail_to": [
+            0.6943934,
+            0.1663411
+          ],
+          "xy": [
+            0.816636,
+            0.023763
+          ]
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "直取越隽，\n杀他个\n措手不及！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "吕凯",
+          "style": "round",
+          "text": "孟获贪利，\n必倾巢来犯\n谨守勿战！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7431066,
+            0.6136068,
+            0.0772059,
+            0.0638021
+          ],
+          "tail_to": [
+            0.7817096,
+            0.6455078
+          ],
+          "xy": [
+            0.644761,
+            0.7001953
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "越隽 · 七年屯田",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "越隽屯田边地与大小凉山隘口 · 日",
+      "setting_en": "Fertile frontier fields and granaries below the mountains of Yuejuan and high forts guarding the passes of Daliang and Mian mountains in daylight: soldiers harvesting grain and drilling, crossbows and boulders on cliff ramparts, a mood of seven years of patient preparation.",
+      "leave": "open pale farm road at the top-left of panel 1, open pale cliff sky at the top-right of panel 3, open pale earth at the upper-left of panel 1, and open pale cliff shade at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, wide shot over frontier farmland",
+          "desc": "Top-left panel. Wide shot over frontier farmland below tall mountains in daylight: at the left-center, a stocky Shu officer in dark red armor and a steel helmet sits on a horse and watches soldiers harvest golden grain in neat rows while another company drills with spears on the far side of a stream; full granaries, low earthen walls and irrigated fields stretch toward blue ridges. Through the fields a few plain red banners (plain solid red cloth, no writing) rise above the soldiers. The top-left corner of this panel is open pale farm road away from his face. The upper-left side is open pale earth. Seven years of quiet strength."
+        },
+        {
+          "pos": "bottom left, wide shot inside a storeyard",
+          "desc": "Bottom-left panel. Wide shot inside a frontier storeyard in daylight: long rows of thatched granaries stand packed with grain sacks, while neat stacks of spears, crossbow bolts, bales of cloth and iron ingots fill the open yard; a few Shu soldiers and clerks tally sacks and load carts; mountains rise beyond the low wall; warm clear light, a mood of plenty."
+        },
+        {
+          "pos": "right, tall shot of a fortified mountain pass",
+          "desc": "Right tall panel. Tall vertical shot of a fortified mountain pass in the Daliang range in clear daylight: at the high cliff top at the right, the lean Han governor in a dark green official robe over light armor and a black cap stands on a rampart beside a tall watchtower, pointing down at the winding road far below; along the rampart, Shu crossbowmen stand behind stacked boulders and great logs beside heavy mounted crossbows. A few plain red banners (plain solid red cloth, no writing) stream from the palisade. Steep crags and cloud-filled valleys drop away below. Near the foot of the rampart at the lower right, a young Shu messenger in a dark red tunic holds a lathered horse and shades his eyes toward the tower. The top-right corner of this tall panel is open pale cliff sky away from his face. The lower-right corner near the rocks is open pale cliff shade. Defenses ready in the clouds."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕凯在越隽七年，\n屯田练兵，得兵三万、\n骑五千、粟支十年；\n先遣精兵二万守大凉山。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "吕凯",
+          "style": "round",
+          "text": "凭山筑垒，\n万弩毒矢，\n静候蛮兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.8414522,
+            0.1923828,
+            0.0441176,
+            0.0377604
+          ],
+          "tail_to": [
+            0.863511,
+            0.211263
+          ]
+        },
+        {
+          "speaker": "王伉",
+          "style": "round",
+          "text": "七年屯田，\n兵精粮足，\n可守四郡！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1548713,
+            0.1858724,
+            0.0588235,
+            0.0683594
+          ],
+          "tail_to": [
+            0.1842831,
+            0.2197266
+          ],
+          "xy": [
+            0.0261949,
+            0.3557943
+          ]
+        },
+        {
+          "speaker": "信使",
+          "style": "round",
+          "text": "飞骑已赴\n成都报信！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.8717831,
+            0.7151693,
+            0.0496324,
+            0.0416667
+          ],
+          "tail_to": [
+            0.8965993,
+            0.7360026
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "三连海 · 汉旗满山",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "三连海、大凉山冕山与蛮营 · 日暮",
+      "setting_en": "The wide lake of Sanlian Sea below the towering ridges of Daliang and Mian mountains at dusk: ridges bristling with Han banners, a vast barbarian host camped at the mountain foot under howling attacks and rolling boulders, a mood of sudden intimidation and helpless frustration.",
+      "leave": "open pale lake sky at the upper-left of panel 1, open pale lake water at the upper-right of panel 2, open pale torchlit earth at the lower-left of panel 3, and open pale night campfire smoke at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot on the lake shore",
+          "desc": "Top-left panel. Medium shot on the shore of a wide mountain lake at dusk: at the left-center, the huge barbarian king in his tiger-skin cloak and bone necklace grips his curved sabre, his dark red-brown face slack with shock as he stares up at the ridges beyond the water; behind him mounted chiefs and spear-bearing warriors also crane their necks; the lake shines pale before the dark mountains. The upper-left corner of this panel is open pale lake sky away from his face. Stunned at the scale of the enemy."
+        },
+        {
+          "pos": "top right, wide panoramic shot",
+          "desc": "Top-right panel. Wide panoramic shot across Sanlian Sea toward the Daliang and Mian mountains at dusk: ridge after ridge of dark slopes is lined with Han forts and countless plain red banners (plain solid red cloth, no writing), the banners running from the lakeshore far into the hazy distance; tiny below them at the mountain foot the barbarian host clusters in a disorderly camp of hide tents and cookfires; grey-blue peaks and layers of dusk cloud fill the sky. The upper-right corner of this panel is open pale lake water away from the view. An ocean of banners."
+        },
+        {
+          "pos": "bottom left, wide shot at the mountain foot",
+          "desc": "Bottom-left panel. Wide shot at the foot of the mountain pass: at the left-center, yelling barbarian warriors in rattan armor and feather headdresses beat drums and shake spears at the quiet Han palisade above; on the slope, a band of climbers scrambles up toward a cliff fort only to be met by a cascade of rolling logs and boulders that sends men and shields tumbling down; dust and shouts fill the ravine. The lower-left corner of this panel is open pale torchlit earth away from the nearest face. Assault broken on stone."
+        },
+        {
+          "pos": "bottom right, medium shot inside the barbarian camp",
+          "desc": "Bottom-right panel. Medium shot inside the barbarian camp at night: at the lower right, the barbarian king sits slumped on a wooden stool beside a small fire, his chin propped on one fist and his curved sabre stuck in the earth beside him, his face gloomy and baffled; behind him hide tents, tied horses and weary warriors fade into the dark. The lower-right corner below him is open pale night campfire smoke away from his face. Stalemate below the forts."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孟获至三连海，\n见大凉山冕山处处\n汉旗，以为有二三十万\n兵，吓得不敢仰攻。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "满山汉旗，\n何止二十万\n大军！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "蛮将",
+          "style": "round",
+          "text": "滚木擂石\n如雨，怎生\n上攻！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.0905331,
+            0.7620443,
+            0.0606618,
+            0.0585938
+          ],
+          "tail_to": [
+            0.120864,
+            0.7913411
+          ]
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "困守山下，\n待彼出战，\n再图一逞！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "成都 · 世子求援",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都世子府与议事堂 · 日",
+      "setting_en": "The crown prince's residence and a quiet council hall in Chengdu in daylight: a dispatch from the frontier on a lacquered table, a worried young prince, a shrewd advisor speaking with careful emphasis, a mood of anxiety steadied by confidence.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the upper-right of panel 2, open pale floor at the mid-left of panel 1, and open pale floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel. Medium shot inside a quiet council hall in Chengdu: at the left-center, a soft-faced young crown prince in a pale gold princely robe and a small crown sits behind a lacquered table, one hand resting on an open dispatch, his brow furrowed with worry; a bronze incense burner, bamboo slips and a jade cup sit beside him; tall lattice windows show pale daylight. The top-left corner of this panel is open pale hall wall away from his face. The mid-left side is open pale floor. Anxious for the front."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel. Medium close-up: at the right-center, Fa Zheng, a shrewd Shu advisor in his thirties with a thin sharp face, narrow eyes and a short mustache, wearing a dark green scholar's robe and a black cap raises one hand in a calm, measured gesture, his thin sharp face composed and his narrow eyes clear; a dark green sleeve falls back from his wrist, and a wall map of the southern commanderies hangs behind him. The upper-right corner of this panel is open pale hall wall away from his face. Steady reassurance."
+        },
+        {
+          "pos": "bottom, medium-wide shot across the hall",
+          "desc": "Bottom wide panel. Medium-wide shot across the council hall: at the right-center, Fa Zheng, a shrewd Shu advisor in his thirties with a thin sharp face, narrow eyes and a short mustache, wearing a dark green scholar's robe and a black cap leans toward the table and speaks with a faint smile, one finger lifted; at the left, the young crown prince half rises from his seat, leaning forward with eager, startled eyes; maps, scrolls and a bronze lamp spread over the table between them. The lower-right area of this panel is open pale floor away from his face. A surprising name."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "吕凯急报至成都，\n世子刘禅召法正商议；\n法正言吕凯足可御蛮，\n荐孔明夫人黄氏往援。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "法正",
+          "style": "round",
+          "text": "吕凯兵足，\n孟获虽众，\n不难破也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "刘禅",
+          "style": "round",
+          "text": "前军正殷，\n川中后患，\n宜速殄除！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.230239,
+            0.1402995,
+            0.0735294,
+            0.0651042
+          ],
+          "tail_to": [
+            0.2670037,
+            0.1728516
+          ],
+          "xy": [
+            0.0261949,
+            0.1259766
+          ]
+        },
+        {
+          "speaker": "法正",
+          "style": "round",
+          "text": "唯世子亲往\n求之，可退\n蛮兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "成都 · 黄夫人应允",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都孔明府第与黄夫人内室 · 日暮至夜",
+      "setting_en": "A memory of a lamplit room years ago and the residence of the chancellor in Chengdu at dusk turning to night: a wooden ox and flowing horse, a young prince asking a favor, a lady of quiet authority, a paper kite at a latticed window, a mood of hidden wonder.",
+      "leave": "open pale room wall at the top-left of panel 1, open pale room wall at the upper-right of panel 2, open pale room floor at the lower-left of panel 3, and open dark room wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot in lamplight",
+          "desc": "Top-left panel. Medium shot inside a lamplit room years ago, seen through a narrow gap in a wooden wall: at the right-center, a dignified young lady with calm bright eyes and her black hair simply tied, wearing a pale grey-blue robe, pushes a carved wooden ox and a small wooden horse on wheels from a curtained doorway into the room; beside her stand two small clay servant figures and baskets of grain and cloth; a single oil lamp throws warm light on the wooden beams, and the watching eye of a young scholar shows half hidden in the dark foreground. The top-left corner of this panel is open pale room wall away from her face. Ingenious craft."
+        },
+        {
+          "pos": "top right, medium shot in a quiet reception room",
+          "desc": "Top-right panel. Medium shot in the reception room of the chancellor's residence in Chengdu at dusk: at the upper right, the lady of the house sits composed in a high-backed chair, a dignified woman in her late thirties with bright phoenix eyes, wearing a pale grey and blue gown and a simple silver hairpin; before her at the left, the young crown prince in his pale gold robe bends forward with cupped hands, pleading earnestly; carved screens, a tea set and a scroll rack furnish the room. The upper-right corner of this panel is open pale room wall away from her face. A request hard to refuse."
+        },
+        {
+          "pos": "bottom left, medium shot at a writing desk",
+          "desc": "Bottom-left panel. Medium shot at a writing desk in the same room: at the left-center, the lady of the house stands beside the desk, one hand indicating the paper as the young crown prince, seated at the right, brushes a letter on a scroll; inkstone, brush pot and a candle sit on the lacquered desk. The lower-left corner of this panel is open pale room floor away from her face. Words for the frontier."
+        },
+        {
+          "pos": "bottom right, night shot through a latticed window",
+          "desc": "Bottom-right panel. Night shot from a dark corridor through a latticed window: at the lower right, the young princess in a pale rose palace robe leans close to the lattice, her eyes wide with wonder as she watches; inside the lamplit room beyond the window, the lady of the house stands with one hand raised, a paper kite with a sealed letter tied to its foot lifting from the sill while a breath of wind stirs the curtain. The lower-right corner below the princess is open dark room wall away from her face. A secret flight at night."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "法正述黄夫人少时\n制木牛流马之奇；\n蛮人信鬼，黄夫人\n深通奇门遁甲。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "同为国事，\n岂敢惮劳，\n妾今夜便行",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.847886,
+            0.1253255,
+            0.0551471,
+            0.0507812
+          ],
+          "tail_to": [
+            0.8754596,
+            0.1507161
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "请世子修书\n与吕凯固守\n勿战待妾至",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1383272,
+            0.5797526,
+            0.0625,
+            0.0598958
+          ],
+          "tail_to": [
+            0.1695772,
+            0.6097005
+          ],
+          "xy": [
+            0.3111213,
+            0.5139974
+          ]
+        },
+        {
+          "speaker": "锦城公主",
+          "style": "round",
+          "text": "婆婆竟遣\n纸鸢传书，\n真神人也！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8184743,
+            0.695638,
+            0.0735294,
+            0.061849
+          ],
+          "tail_to": [
+            0.855239,
+            0.726237
+          ],
+          "xy": [
+            0.7274816,
+            0.8590495
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "夜空 · 雷车赴越隽",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "成都孔明府第庭院与夜空、越隽郡衙 · 夜至五更",
+      "setting_en": "A thunder-swept night sky above a courtyard in Chengdu and the frontier courtyard of Yuejuan before dawn: a star-crowned lady on a cloud-and-thunder chariot, lightning and wind, then a sudden descent before a bowing governor, a mood of awe and magic.",
+      "leave": "open pale night wall at the top-left of panel 1, open pale storm cloud at the upper-right of panel 2, open pale courtyard floor at the mid-left of panel 1, and open pale dawn sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall shot above a dark courtyard",
+          "desc": "Left tall panel. Dynamic medium-wide shot above a dark courtyard at night: at the left-center, a four-wheeled octagonal chariot with green oiled curtains and painted cloud-and-thunder patterns hovers just above the tiled roofs, with no driver and no horses; at its front sits a lady in a star crown and cloud-patterned cape, a seven-star sword in her hand, turning her head with a stern look; inside the carriage a young princess in a palace robe bows her head, ashamed; thunderclouds coil around the courtyard and lightning rims the eaves. The top-left corner of this panel is open pale night wall away from the faces. The mid-left area is open pale courtyard floor. A timely rebuke."
+        },
+        {
+          "pos": "right top, wide shot high in a stormy sky",
+          "desc": "Right-top panel. Wide shot high in a stormy night sky: at the upper right, the cloud-and-thunder chariot soars above rolling dark clouds, lightning forking around its wheels, green curtains snapping in the wind; the lady drives in front while the young princess leans at the window, her eyes shining with excitement as she looks at the clouds below. The upper-right corner of this panel is open pale storm cloud away from their faces. Wondrous flight."
+        },
+        {
+          "pos": "right bottom, medium-wide shot in a frontier courtyard",
+          "desc": "Right-bottom panel. Medium-wide shot in the courtyard of the frontier governor's residence at Yuejuan at the fifth watch: the cloud-and-thunder chariot settles onto the stones in a wash of pale lightning, the lady and the young princess stepping down beside it; at the lower right, a lean capable Han governor in a dark green robe over light armor and a black cap bows low with cupped hands, while attendants with lanterns kneel at the edges. The lower-right corner below him is open pale dawn sky away from his face. A guest from the clouds."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "锦城公主窥破纸鸢，\n缠住婆婆同往；\n黄夫人星冠霞帔，\n驾雷车腾空赴越隽。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "锦城公主",
+          "style": "round",
+          "text": "如此神车，\n借往宜阳\n探望夫君！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8147978,
+            0.1813151,
+            0.0459559,
+            0.0442708
+          ],
+          "tail_to": [
+            0.8377757,
+            0.2034505
+          ],
+          "xy": [
+            0.6971507,
+            0.0107422
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "速敛私心，\n勿误大事！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1934743,
+            0.3551432,
+            0.0413603,
+            0.0442708
+          ],
+          "tail_to": [
+            0.2136949,
+            0.3772786
+          ],
+          "xy": [
+            0.2559743,
+            0.1995443
+          ]
+        },
+        {
+          "speaker": "吕凯",
+          "style": "round",
+          "text": "来者莫非\n诸葛夫人？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7798713,
+            0.6806641,
+            0.0625,
+            0.046875
+          ],
+          "tail_to": [
+            0.8111213,
+            0.7041016
+          ],
+          "xy": [
+            0.7339154,
+            0.5146484
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "大凉山 · 登台点兵",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "大凉山山顶汉营与蛮兵营前 · 日",
+      "setting_en": "The summit camp of the Han army on Daliang Mountain in bright daylight and the barbarian horde below at the foot of Mian Mountain: a lady on horseback surveying the enemy, a bowing governor, painted soldiers and tall five-colored banners, a mood of serene command over a crude foe.",
+      "leave": "open pale mountain sky at the top-left of panel 1, open pale mountain sky at the upper-right of panel 1, open pale earth at the lower-left of panel 2, and open pale camp ground at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide shot at the summit camp",
+          "desc": "Top wide panel. Wide shot at the summit camp of Daliang Mountain in bright daylight: at the right-center, a dignified lady in her late thirties with bright phoenix eyes, wearing a star crown and a cloud-patterned silver-grey cape over a pale Daoist robe, stands by the camp gate with one hand resting on her seven-star sword, laughing softly as she looks down; beside her at the left, a lean Han governor in a dark green robe over light armor and a black cap points down toward the valley; far below, a noisy barbarian host swarms around hide tents beside a bright lake under the looming peaks. The upper-right area of this panel is open pale mountain sky away from her face. Scornful calm."
+        },
+        {
+          "pos": "bottom left, medium shot inside the command tent",
+          "desc": "Bottom-left panel. Medium shot inside the summit command tent: at the left-center, the lady sits behind a low table with her seven-star sword across her knees, one hand raised as she gives orders; at the right, the governor bows and presents a bronze tally box with both hands; a rough map, bamboo slips and a bronze lamp sit on the table. The lower-left corner of this panel is open pale earth away from her face. Authority without question."
+        },
+        {
+          "pos": "bottom right, wide shot on the parade ground",
+          "desc": "Bottom-right panel. Wide shot on the parade ground of the summit camp: at the lower right, the lady stands on a low stone platform with the young princess beside her, one arm lifted as she addresses a strange company. Before her at the left, two thousand five hundred bare-chested soldiers painted in the five colors of the directions, with wild loose hair and feathered skirts, hold five hundred tall banners of five colors (plain solid colored cloth, no writing) and wait in silence. The mountain wind fills the banners against the bright sky. The lower-right corner below her is open pale camp ground away from her face. An eerie, brilliant array."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "黄夫人乘川马上大凉山，\n吕凯指点三连海、\n冕山与蛮兵粮所；\n夫人见蛮兵，不觉失笑。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "蛮兵喧哗，\n如豚犬耳，\n破之何难！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6162684,
+            0.101237,
+            0.0716912,
+            0.0683594
+          ],
+          "tail_to": [
+            0.652114,
+            0.1350911
+          ],
+          "xy": [
+            0.3386949,
+            0.164388
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "太守勿疑，\n照吾计行\n便是！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0831801,
+            0.6266276,
+            0.0698529,
+            0.0598958
+          ],
+          "tail_to": [
+            0.1181066,
+            0.6565755
+          ],
+          "xy": [
+            0.1732537,
+            0.5289714
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "三入三出，\n引蛮出营，\n诱至海边！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "凉山前 · 疑兵慑敌",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "大凉山前蛮营与三连海道 · 日暮",
+      "setting_en": "The barbarian camp below Daliang Mountain and the road toward Sanlian Sea at dusk: painted ghostlike warriors sweeping past with tall banners, arrows falling short, whirling sand and dark fog, fleeing tribesmen, a mood of eerie terror.",
+      "leave": "open pale camp dust at the upper-left of panel 1, open pale twilight sky at the upper-right of panel 2, open pale trampled ground at the lower-left of panel 3, and open pale dusk road at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot at the barbarian camp",
+          "desc": "Top-left panel. Medium shot at the edge of the barbarian camp at dusk: at the left-center, the huge barbarian king in his tiger-skin cloak draws his curved sabre and shouts, pointing toward the mountain; behind him warriors in rattan armor and bone ornaments scramble for spears and shields; hide tents and a watchfire fill the background. The upper-left corner of this panel is open pale camp dust away from his face. Brash defiance."
+        },
+        {
+          "pos": "top right, wide shot on the slope",
+          "desc": "Top-right panel. Wide shot on the slope before the barbarian camp: a line of bare-chested painted warriors in five bright colors, hair loose and tall five-colored banners (plain solid colored cloth, no writing) streaming, sweeps past the barbarian camp at a slow, uncanny pace; behind them a volley of barbarian arrows rises and falls short, sticking harmlessly in the dust, while wind-driven sand and dark fog swirl around the banners. The upper-right corner of this panel is open pale twilight sky away from the strange host. Untouchable and terrifying."
+        },
+        {
+          "pos": "bottom left, wide shot inside the barbarian camp",
+          "desc": "Bottom-left panel. Dynamic wide shot inside the barbarian camp: in the background, painted warriors stride through the camp as if in a dream, one band entering from the east and another leaving to the west, while barbarians drop shields and flee in panic before them; at the left-center, a stocky Shu officer in dark red armor and a steel helmet rides through the baggage park with his cavalry, seizing grain carts and pack animals; dust and torn hide tents litter the ground. The lower-left corner of this panel is open pale trampled ground away from his face. Panic and plunder."
+        },
+        {
+          "pos": "bottom right, wide shot on the road to Sanlian Sea",
+          "desc": "Bottom-right panel. Wide shot on the dusty road toward a bright mountain lake at dusk: at the lower right, the barbarian king rides hard on his shaggy horse, his tiger-skin cloak fluttering, his face shaken as he glances back at the dark mountain ridge behind; a broken column of warriors runs after him, dropping spears and shields along the road; the lake glimmers ahead under the violet sky. The lower-right corner below him is open pale dusk road away from his face. Headed for the lake and its trap."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "黄夫人令二千五百\n彩绘壮士掠阵，\n蛮兵箭不能伤；\n王伉掠其粮草，孟获败走。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "管他神鬼，\n倾营出战，\n擒此妖兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "王伉",
+          "style": "round",
+          "text": "蛮兵败退，\n取尽辎重！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1125919,
+            0.6591797,
+            0.0569853,
+            0.0429688
+          ],
+          "tail_to": [
+            0.1410846,
+            0.6806641
+          ],
+          "xy": [
+            0.191636,
+            0.508138
+          ]
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "且退三连海\n保命要紧，\n再作区处！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "三连海 · 云台降蛮",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "三连海畔陷坑与大凉山云台 · 日",
+      "setting_en": "The shores of a mountain lake with a hidden pit and a high cloud platform on Daliang Mountain in bright daylight: a thunderbolt, kneeling chiefs, a flash of white sword light, a terrified oath, a mood of awe and final judgment.",
+      "leave": "open pale lake mist at the top-left of panel 1, open pale lake sky at the upper-right of panel 2, open pale platform floor at the mid-left of panel 1, and open pale mountain sky at the right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot at a high cloud platform",
+          "desc": "Top-left panel. Medium-wide shot at a high cloud platform on Daliang Mountain: at the left-center, the lady in a star crown and Daoist cape sits on an elevated seat, her seven-star sword across her knees, her face stern as she pronounces sentence; beside her at the right stands the young princess in a pale palace dress, a sword in her hand; below the platform at the far right a line of bound barbarian chiefs and the huge barbarian king kneel with bowed heads, guarded by Shu soldiers. The top-left corner of this panel is open pale lake mist away from her face. The mid-left side is open pale platform floor. Judgment from on high."
+        },
+        {
+          "pos": "top right, wide shot at the lake shore",
+          "desc": "Top-right panel. Wide shot at the shore of a bright mountain lake: a thunderbolt splits the pale sky and a burst of dust rises where the barbarian king and his horse have tumbled into a hidden pit in the road; Shu soldiers in dark armor spring up from the reeds and rocks around the pit with spears leveled, while at the right, a lean Han governor in a dark green robe over light armor and a black cap points forward from horseback; terrified barbarians throw down their weapons and kneel along the shore. The upper-right corner of this panel is open pale lake sky away from his face. Caught in the thunder's wake."
+        },
+        {
+          "pos": "bottom, wide shot before the cloud platform",
+          "desc": "Bottom wide panel. Wide shot before the cloud platform on the mountain: at the right-center, the huge barbarian king kneels with his forehead to the ground, his face grey with terror, while beside him several bound chiefs cower; at the left, the young princess in palace dress swings her sword in a bright arc, and a single white flash of light has just struck a bound chief among the captives, whose head drops beside the kneeling row; the lady watches calmly from her seat above. The right side of this panel is open pale mountain sky away from the kneeling king. Awe and submission."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孟获坠坑被擒，解上\n大凉山云台；锦城公主\n飞剑斩孟优，孟获\n誓不再犯，夫人乘雷车回。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "吕凯",
+          "style": "round",
+          "text": "孟获已擒，\n余众降者\n免死！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.8414522,
+            0.1077474,
+            0.0643382,
+            0.0651042
+          ],
+          "tail_to": [
+            0.8717831,
+            0.1468099
+          ]
+        },
+        {
+          "speaker": "黄夫人",
+          "style": "round",
+          "text": "妄信人言，\n兴兵犯境，\n孟优当斩！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1061581,
+            0.1123047,
+            0.0441176,
+            0.0442708
+          ],
+          "tail_to": [
+            0.1282169,
+            0.1344401
+          ],
+          "xy": [
+            0.0170037,
+            0.2236328
+          ]
+        },
+        {
+          "speaker": "孟获",
+          "style": "round",
+          "text": "若再犯境，\n五雷轰顶！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.4921875,
+            0.7067057,
+            0.0845588,
+            0.0794271
+          ],
+          "tail_to": [
+            0.5344669,
+            0.7464193
+          ],
+          "xy": [
+            0.4655331,
+            0.8870443
+          ]
+        }
+      ]
+    }
+  ]
+}

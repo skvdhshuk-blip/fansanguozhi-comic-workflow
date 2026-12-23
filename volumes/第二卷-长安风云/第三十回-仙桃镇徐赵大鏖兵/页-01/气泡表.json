@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云乘胜攻仙桃镇，\n向宠献计请云长派兵，\n出皂角市截敌后路；\n徐庶领万人顺汉水直下。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "向宠",
+      "text": "请云长派兵\n出皂角市，\n截其后路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 350,
+      "y": 160,
+      "face": [
+        626,
+        163,
+        60,
+        69
+      ],
+      "tail": {
+        "to": [
+          651,
+          194
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "令云长派兵\n助战，川军\n填防南阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 290,
+      "y": 760,
+      "face": [
+        150,
+        854,
+        75,
+        84
+      ],
+      "tail": {
+        "to": [
+          189,
+          900
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "顺流直下，\n夹攻仙桃！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 910,
+      "y": 915,
+      "face": [
+        742,
+        835,
+        48,
+        87
+      ],
+      "tail": {
+        "to": [
+          765,
+          883
+        ]
+      }
+    }
+  ]
+}

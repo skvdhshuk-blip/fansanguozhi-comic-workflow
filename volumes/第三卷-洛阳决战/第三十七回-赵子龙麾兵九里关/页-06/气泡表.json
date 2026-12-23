@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "关羽得子龙捷报，\n且喜且惧；徐庶自\n请赴汝南相助，云\n长遂进兵舞阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐庶",
+      "text": "吾愿赴汝南\n协助子龙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "子龙孤军，\n喜惧交并！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 216,
+      "y": 432,
+      "face": [
+        262,
+        157,
+        116,
+        112
+      ],
+      "tail": {
+        "to": [
+          320,
+          213
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "妹夫连捷，\n吾当接应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

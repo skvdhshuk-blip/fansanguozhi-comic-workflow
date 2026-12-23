@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "人疑卖弄才情，暗射当世；\n书生答：此书只为替孔明\n填愁补恨，吐气扬眉。\n深杯浮白，一吐为快！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "有吃有喝，\n何苦犯贱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 290,
+      "y": 176,
+      "face": [
+        100,
+        274,
+        71,
+        91
+      ],
+      "tail": {
+        "to": [
+          135,
+          319
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "此书只为\n孔明补恨，\n吐气扬眉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 840,
+      "face": [
+        139,
+        995,
+        97,
+        111
+      ],
+      "tail": {
+        "to": [
+          187,
+          1050
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "深杯浮白，\n一吐为快！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

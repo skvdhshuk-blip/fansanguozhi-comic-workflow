@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰领三万兵至\n壶关，关上尽竖\n川旗；马超只守\n不出，曹彰气急。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马超",
+      "text": "任他攻打，\n只守不出！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "先入上党，\n怎被川兵\n占了先！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 520,
+      "face": [
+        140,
+        332,
+        72,
+        96
+      ],
+      "tail": {
+        "to": [
+          175,
+          380
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "据关不出，\n急煞我也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 880,
+      "face": [
+        529,
+        1074,
+        65,
+        72
+      ],
+      "tail": {
+        "to": [
+          565,
+          1100
+        ]
+      }
+    }
+  ]
+}

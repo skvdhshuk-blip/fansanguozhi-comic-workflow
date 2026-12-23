@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "虞翻谕四子：\n马谡多谋，千里袭人\n必败；先遣细作探\n桂阳虚实，再定进退。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "虞翻",
+      "text": "桂阳有备，\n方可一战；\n无备是诱我",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "虞翻",
+      "text": "蛮峒若动，\n便可乘夜\n撤兵回师，\n勿争旦夕！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 778,
+      "face": [
+        165,
+        986,
+        55,
+        104
+      ],
+      "tail": {
+        "to": [
+          196,
+          1035
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "谨遵父命，\n先探虚实，\n再图进兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1330,
+      "face": [
+        919,
+        1168,
+        39,
+        48
+      ],
+      "tail": {
+        "to": [
+          937,
+          1194
+        ]
+      }
+    }
+  ]
+}

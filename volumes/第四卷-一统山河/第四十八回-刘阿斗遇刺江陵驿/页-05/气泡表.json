@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛瞻入世子房中，\n见世子胸口中刀，血\n满床褥；王妃含泪问\n计，命买棺并审刺客。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王妃",
+      "text": "刺客可曾\n拿获？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 610,
+      "y": 12,
+      "face": [
+        635,
+        245,
+        60,
+        68
+      ],
+      "tail": {
+        "to": [
+          665,
+          279
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "世子遇刺，\n臣之罪也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "王妃",
+      "text": "买棺成殓，\n审问主使！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 710,
+      "y": 770,
+      "face": [
+        588,
+        822,
+        54,
+        72
+      ],
+      "tail": {
+        "to": [
+          615,
+          858
+        ]
+      }
+    }
+  ]
+}

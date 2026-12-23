@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞堵住要隘，与曹彰\n大战三日；王平引辽东\n兵兼程袭破王庭，斩\n郭淮，尽载资粮而归。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张飞",
+      "text": "曹彰休走，\n吃我一矛！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "妻孥何罪？\n一律释放！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 151,
+      "y": 786,
+      "face": [
+        126,
+        965,
+        70,
+        82
+      ],
+      "tail": {
+        "to": [
+          161,
+          1006
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "后路已断，\n全军乘夜\n出塞！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 880,
+      "y": 1056,
+      "face": [
+        648,
+        1008,
+        76,
+        88
+      ],
+      "tail": {
+        "to": [
+          686,
+          1052
+        ]
+      }
+    }
+  ]
+}

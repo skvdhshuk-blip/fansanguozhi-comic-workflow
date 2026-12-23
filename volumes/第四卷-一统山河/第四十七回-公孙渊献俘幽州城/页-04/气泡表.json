@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "薛灵芸奉鸩，曹丕宫\n眷争饮而死；曹休城\n外血战，公孙渊万弩齐\n发，函其首送幽州。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "薛灵芸",
+      "text": "妾身先饮，\n以明此志！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 42,
+      "face": [
+        660,
+        176,
+        66,
+        106
+      ],
+      "tail": {
+        "to": [
+          693,
+          229
+        ]
+      }
+    },
+    {
+      "speaker": "曹休",
+      "text": "国破家亡，\n死战此地！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        138,
+        1044,
+        64,
+        78
+      ],
+      "tail": {
+        "to": [
+          170,
+          1083
+        ]
+      }
+    },
+    {
+      "speaker": "辽东将",
+      "text": "函首献俘，\n送往幽州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 553,
+      "y": 1148,
+      "face": [
+        638,
+        1016,
+        60,
+        94
+      ],
+      "tail": {
+        "to": [
+          668,
+          1063
+        ]
+      }
+    }
+  ]
+}

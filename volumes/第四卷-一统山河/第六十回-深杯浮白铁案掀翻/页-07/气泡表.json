@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "最上王者按剑叱止，\n仰天长叹；大风四起，\n满殿诸王一齐垂泪。\n旧恨难消，铁案掀翻！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "豹头环眼人\n揪王按地\n痛打！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 450,
+      "face": [
+        18,
+        262,
+        38,
+        72
+      ],
+      "tail": {
+        "to": [
+          37,
+          296
+        ]
+      }
+    },
+    {
+      "speaker": "最上王者",
+      "text": "是我做坏\n榜样，抢夺\n天下！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          337,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "最上王者",
+      "text": "还念旧恨，\n不怕外人\n听去笑话？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 910,
+      "y": 1045,
+      "face": [
+        821,
+        923,
+        39,
+        44
+      ],
+      "tail": {
+        "to": [
+          840,
+          945
+        ]
+      }
+    }
+  ]
+}

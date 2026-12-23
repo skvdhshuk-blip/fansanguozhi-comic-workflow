@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马谡惊虞翻先见，\n令糜威守都庞，\n向充出郴州截士燮\n归路；蒋琬亦下零陵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马谡",
+      "text": "虞翻知易，\n算我必防，\n故全军而返",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "蒋珪引兵，\n沿湘直上，\n出黄沙河\n截其后路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 790,
+      "face": [
+        143,
+        985,
+        104,
+        119
+      ],
+      "tail": {
+        "to": [
+          214,
+          1039
+        ]
+      }
+    },
+    {
+      "speaker": "周翼",
+      "text": "吴兵凭桥\n拒守，阻我\n前军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "虞汜力主先探虚实：\n若马谡有备，必是\n诱兵，山中恐藏伏；\n众兄弟议定搜山三日。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "虞汜",
+      "text": "马谡有谋，\n此必诱我；\n山中恐有\n伏兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "虞昺",
+      "text": "便依四兄，\n先搜三日\n再进！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 346,
+      "y": 44,
+      "face": [
+        375,
+        240,
+        48,
+        72
+      ],
+      "tail": {
+        "to": [
+          399,
+          276
+        ]
+      }
+    },
+    {
+      "speaker": "虞汜",
+      "text": "三十精卒，\n扮作乡民，\n入山探虚实",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 640,
+      "y": 830,
+      "face": [
+        636,
+        1064,
+        41,
+        61
+      ],
+      "tail": {
+        "to": [
+          656,
+          1094
+        ]
+      }
+    }
+  ]
+}

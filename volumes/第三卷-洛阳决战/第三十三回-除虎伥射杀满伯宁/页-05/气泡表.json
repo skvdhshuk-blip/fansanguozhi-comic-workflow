@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超转述招安之令，诸葛瞻\n拔剑请行，众人劝阻，\n终定计夜渡洛水。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "不允我去，\n情愿自杀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 50,
+      "face": [
+        631,
+        259,
+        83,
+        107
+      ],
+      "tail": {
+        "to": [
+          672,
+          312
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "此去凶险，\n贤侄不可！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 223,
+      "y": 290,
+      "face": [
+        332,
+        546,
+        64,
+        72
+      ],
+      "tail": {
+        "to": [
+          364,
+          582
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "三人已渡，\n回营禀报！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 821,
+      "face": [
+        844,
+        964,
+        39,
+        45
+      ],
+      "tail": {
+        "to": [
+          864,
+          987
+        ]
+      }
+    }
+  ]
+}

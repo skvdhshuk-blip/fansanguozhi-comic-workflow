@@ -1,0 +1,821 @@
+{
+  "no": 3,
+  "folder": "第三回-借刀杀人周郎设计",
+  "title": "借刀杀人周郎设计",
+  "summary": "周瑜献借刀杀人之计，遣张宏入许盛言关羽将取江夏，诱曹操袭襄樊；曹操看破，反用荀攸声东击西之计，明攻襄阳、暗出合肥。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "建业吴宫 · 孙权闻报",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫大殿 · 晴日",
+      "setting_en": "The great hall of the Wu palace at Jianye in bright autumn daylight, late Han dynasty: tall red pillars, bronze lamps, long rows of court officials in dark robes and armored generals, a raised dais, plain solid red banners between the columns, cold slate shadows against warm sunlight, anxious and tense mood.",
+      "leave": "open pale wall at the top-left and upper-right of panel 1, open pale wall at the lower-left of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot in the Wu palace hall",
+          "desc": "Top wide panel, wide establishing shot inside the great hall of the Wu palace at Jianye in bright daylight: at the right-center on the raised dais, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword leans forward from his carved seat with a worried frown, one hand gripping his sword hilt as he addresses the assembled court; at the left and center, two long ranks of Wu ministers in dark robes and armored officers stand with folded hands among tall red pillars and bronze lamps, a few generals whispering uneasily; a long lacquer table in the foreground holds a campaign map and a bronze wine cup, and plain solid red banners (plain cloth, no writing) hang between the columns; sunlight slants through the high doors and lights the drifting dust; the top-left corner of this panel is open pale palace wall away from the faces, and the upper-right area of this panel is open pale palace wall away from his face. Anxious, troubled mood."
+        },
+        {
+          "pos": "bottom left, medium two-shot in the palace hall",
+          "desc": "Bottom-left panel, medium two-shot in the palace hall moments later: at the left-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword has just arrived in dusty travel armor and holds the arm of Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd with a warm admiring smile, his red cloak still carrying the road dust; at the right-center, Xu Sheng, a bold Wu general in his thirties with a square face and a short beard, wearing dark red armor and a steel helmet, wielding a halberd stands with his halberd grounded beside him, his square face flushed with humble gratitude; behind them at the left edge, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap stands with folded hands watching with a calm smile; a bronze lamp, a carved pillar and a hanging scroll behind; sunlight and cool slate shadows; the lower-left corner of this panel is open pale wall away from their faces. Warm, admiring mood."
+        },
+        {
+          "pos": "bottom right, medium shot in the palace hall",
+          "desc": "Bottom-right panel, medium shot in the palace hall: at the right-lower area, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits with one elbow on the carved armrest and turns his sharp eyes toward the officers at the left, his brows knit in doubt; at the left-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands with his hands clasped behind his back, calm and unreadable, while Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, watches from the side; a campaign map and a bronze lamp sit on a low table between them, tall red pillars and sunlit doors behind; the lower-right corner of this panel is open pale wall away from his face. Doubtful, expectant hush."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "玄德坐领荆襄，\n招兵买马，猛士\n谋臣云集；孙权闻报，\n日夜不安。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "刘备坐领\n荆襄，招兵\n买马，孤\n日夜难安！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "周瑜",
+          "style": "round",
+          "text": "能知大体\n不居功，真\n社稷之臣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "诸卿以为\n孤当如何\n处之？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "吴宫 · 周郎献策",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫大殿 · 晴日",
+      "setting_en": "The great hall of the Wu palace at Jianye in clear daylight, late Han dynasty: a raised dais with a carved seat, tall red columns, bronze lamps, a long campaign map table, plain solid red banners, crisp sunlight and cool slate shadows, a mood of quiet calculation and rising confidence.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale wall at the top-right of panel 3, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot of the young Wu commander",
+          "desc": "Top-left panel, medium shot in the Wu palace hall: at the left-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands with one hand raised and two fingers extended as he speaks, his fair refined face calm and confident and his red cloak swept back over his silver scale armor; behind him at the right, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap listens with folded hands and a thoughtful nod; a carved pillar, a hanging river map and a bronze lamp fill the background, bright daylight slanting across the floor; the top-left corner of this panel is open pale wall away from his face, and the upper-left side of this panel is open pale wall away from his face. Calm, confident mood."
+        },
+        {
+          "pos": "bottom left, medium shot of the listening officers",
+          "desc": "Bottom-left panel, medium shot of the listening officers in the Wu palace hall: at the center, Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, strokes his beard with narrowed thoughtful eyes, while beside him a stern officer in bronze-gray armor and two young officials lean in to listen; a low table holds a bronze wine cup and a rolled map, tall red pillars and sunlit lattice windows behind; warm daylight and cool slate shadows; the upper-center area of this panel is open pale wall away from the faces. Concentrated, measuring silence."
+        },
+        {
+          "pos": "right, tall main panel in the Wu palace hall",
+          "desc": "Right tall panel, medium-wide shot in the Wu palace hall: at the upper right on the raised dais, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits leaning forward with his hands on the carved armrests, his bright eyes fixed on the young commander before him; at the lower right, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap turns toward the dais with one hand lifted in question, his broad honest face curious; in the center-left, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands tall beside a long table spread with a river map, one hand pointing at the western river line; rows of ministers and tall bronze lamps line the hall, plain solid red banners (plain cloth, no writing) hang between the pillars, and bright daylight pours through the open doors; the top-right corner of this panel is open pale wall away from his face, and the lower-right corner of this panel is open pale wall away from his face. Ingenious, expectant mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙权问计，\n周瑜从容剖析\n荆襄虚实。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "刘玄德坐领\n荆襄，公瑾\n何以教孤？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "周瑜",
+          "style": "round",
+          "text": "刘备初得\n荆襄，三年\n之内不敢\n轻越巴陵。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "鲁肃",
+          "style": "round",
+          "text": "公瑾必有\n良策，愿\n闻其详！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "借刀杀人 · 周郎定计",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫与襄阳城头 · 晴日",
+      "setting_en": "The Wu palace hall at Jianye and the fortified wall of Xiangyang in bright autumn daylight, late Han dynasty: a campaign map and bronze lamps indoors, deep moats, grey stone battlements and plain solid green banners on the city wall, warm sunlight against cold slate-blue shadows, cunning and watchful mood.",
+      "leave": "open pale wall at the top-left and lower-left of panel 1, open pale autumn sky at the upper-right of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel in the Wu palace hall",
+          "desc": "Left tall panel, medium-wide shot in the Wu palace hall: at the left-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands beside a low campaign table and leans forward slightly, one slender finger tracing a route on the unrolled map while his fine sharp eyes gleam with cunning; at the right, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword sits on the raised seat listening closely with a slow smile; behind them tall red pillars, bronze lamps and a carved screen line the hall; the top-left corner of this panel is open pale wall away from the faces, and the lower-left side of this panel is open pale wall away from his face. Cunning, assured mood."
+        },
+        {
+          "pos": "right top, medium-wide shot on the wall of Xiangyang",
+          "desc": "Right-top panel, medium-wide shot on the grey stone battlements of Xiangyang in bright autumn light: at the upper-right, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands tall with his great crescent blade planted beside him, his long black beard stirring in the wind, one hand resting on the parapet as he gazes north; beside him at the left, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap in a loose dark purple-brown robe leans on the wall with a shrewd smile and a rolled map under his arm; deep moats, watchtowers and rows of green-armored soldiers with plain solid green banners (plain cloth, no writing) stretch along the wall under a pale sky; the upper-right area of this panel is open pale autumn sky away from his face. Watchful, unyielding mood."
+        },
+        {
+          "pos": "right bottom, medium shot in the Wu palace hall",
+          "desc": "Right-bottom panel, medium shot in the Wu palace hall: at the right-lower area, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword leans forward from his seat with one arm extended, pointing at Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, who bows at the left-center; between them, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands with folded arms and a faint smile; lacquer chests of silk and southern fruits are stacked beside the table, tall red pillars and bright doors behind; the lower-right corner of this panel is open pale wall away from his face. Decisive, secretive mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周瑜献策：令张宏\n入许贡献，盛言关羽\n将取江夏，诱曹操袭\n襄樊；孙权大喜。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "深沟高垒，\n以逸待劳，\n曹兵难犯！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "周瑜",
+          "style": "round",
+          "text": "曹操素怀\n虎视之心，\n必争襄樊！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "此计大妙，\n孤今如释\n重负！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "吴宫分派 · 张宏入许",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫、王宫庭院与江畔码头 · 晨",
+      "setting_en": "The Wu palace hall, a sunlit palace courtyard and a riverside pier below Jianye at dawn, late Han dynasty: tall red pillars, armored riders, stacked lacquer chests of silk and southern produce, a wooden tribute boat with its sail rising against a pale morning sky, cold blue-grey water with warm dawn light, purposeful mood.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale wall at the lower-left of panel 3, and open pale river sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the Wu palace hall",
+          "desc": "Top-left panel, medium shot in the Wu palace hall: at the left-center, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword stands smiling with relief and one hand raised in command, his shoulders relaxed; at the right-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword bows slightly with a cupped-fist salute, his red cloak falling cleanly; between them a low table holds a river map, a bronze wine cup and a seal box, tall red pillars and bright sunlit doors behind; the top-left corner of this panel is open pale wall away from the faces, and the upper-left side of this panel is open pale wall away from his face. Relieved, decisive mood."
+        },
+        {
+          "pos": "top right, medium shot in a palace courtyard",
+          "desc": "Top-right panel, medium shot in a sunlit palace courtyard: at the center, Taishi Ci, a vigorous Wu general in his thirties with a bold handsome face, thick brows and a short dark beard, wearing dark red-brown armor and a steel helmet, wielding a halberd stands in dark red-brown armor and a steel helmet with his halberd planted beside him and one hand lifted to receive his orders, his bold handsome face eager; beside him a groom leads a saddled warhorse, and an officer in red armor holds a rolled order; grey tiled roofs and a red gate line the courtyard, autumn sunlight casting long shadows; the upper-right corner of this panel is open pale wall away from his face. Ready, resolute mood."
+        },
+        {
+          "pos": "bottom left, medium shot in the Wu palace hall",
+          "desc": "Bottom-left panel, medium shot in the Wu palace hall: at the left-center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword stands with one hand pointing toward the open door and the other resting on his sword hilt, his fine sharp eyes calm; at the right-center, Taishi Ci, a vigorous Wu general in his thirties with a bold handsome face, thick brows and a short dark beard, wearing dark red-brown armor and a steel helmet, wielding a halberd listens with cupped hands, his halberd leaning on his shoulder; a long campaign table with a river map and a bronze lamp sits between them, tall red pillars and a hanging curtain behind; the lower-left side of this panel is open pale wall away from his face. Orderly, purposeful mood."
+        },
+        {
+          "pos": "bottom right, medium shot at the riverside pier at dawn",
+          "desc": "Bottom-right panel, medium shot at the riverside pier below Jianye at dawn: at the right-lower area, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, steps onto the gangplank with one hand raised in farewell, a calm resolute smile on his face; behind him boatmen carry lacquer chests of silk and southern fruits onto a wooden tribute boat, its tall sail rising against the pale morning sky; the broad Yangtze stretches north under a thin band of warm dawn light, cold blue-grey water and a few distant gulls; the lower-right corner of this panel is open pale river sky away from his face. Quiet, purposeful departure."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙权即刻分派：\n周瑜仍赴鄱阳，\n太史慈赴濡须，\n张宏携贡物入许。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "公瑾仍赴\n鄱阳，为\n甘宁声援！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "周瑜",
+          "style": "round",
+          "text": "瑜赴鄱阳，\n太史慈助\n吕蒙守\n濡须。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "张宏",
+          "style": "round",
+          "text": "贡物已备，\n宏即刻\n启程入许！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "许都相府 · 议吴使",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都丞相府议事厅与正堂 · 日",
+      "setting_en": "The council hall and reception hall of the prime minister's residence in Xuchang in daylight, late Han dynasty: dark timber pillars, bronze lamps, a long table with bamboo scrolls and a map, carved screens, lacquer chests of southern tribute, warm lamp light against cold slate-blue shadows, guarded and calculating mood.",
+      "leave": "open pale wall at the top-left and mid-left of panel 1, open pale wall at the upper-right of panel 2, and open pale floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the council hall",
+          "desc": "Top-left panel, medium shot in the council hall of the prime minister's residence in Xuchang: at the left-center, a clever Wei advisor in a dark blue official's robe and a tall black cap leans forward with a thin smile and one finger raised as he replies; beside him at the right, a severe advisor in a dark robe and a white-haired counselor listen with narrowed eyes; a campaign map, bamboo scrolls and a bronze lamp lie on a long table, dark timber pillars and racks of ceremonial weapons behind; warm lamp light against cold slate-blue shadows; the top-left corner of this panel is open pale wall away from his face, and the mid-left side of this panel is open pale wall away from his face. Watchful, calculating mood."
+        },
+        {
+          "pos": "top right, medium shot in the council hall",
+          "desc": "Top-right panel, medium shot in the council hall: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward over the table with a narrow appraising smile and one hand stroking his beard as he puts his question to the advisors; at the left, a refined advisor in a dark purple robe and a thin-bearded elder frown thoughtfully over the map; a bronze lamp and scattered bamboo slips on the table, latticed windows glowing with daylight; the upper-right corner of this panel is open pale wall away from his face. Testing, sly mood."
+        },
+        {
+          "pos": "bottom, wide shot in the reception hall",
+          "desc": "Bottom wide panel, wide shot in the reception hall of the prime minister's residence: at the center-right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword rises slightly from his raised seat with a broad laugh and one hand extended in welcome, his sharp eyes glinting; at the left, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, bows deeply before him, with servants setting down open lacquer chests of silk, pearls and southern fruits; advisors in dark robes stand along the walls, bronze lamps and carved pillars line the hall, daylight pouring through the open doors; the lower-right corner of this panel is open pale floor away from his face. Courteous, guarded mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张宏至许都，先入\n丞相府报到；曹操\n正与程昱、荀彧、\n刘晔议论荆州近状。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "诸公以为，\n东吴此来\n何意？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "刘晔",
+          "style": "round",
+          "text": "东吴久不\n进贡，忽然\n遣使，必有\n所谓。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "诸公之言，\n正合孤意！\n快请张宏\n入见。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "相府 · 张宏说辞",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都相府正堂 · 日",
+      "setting_en": "The reception hall of the prime minister's residence in Xuchang in daylight, late Han dynasty: a raised seat and lacquer table, bronze lamps, dark pillars, open lacquer chests of southern tribute, silk and pearls, warm amber lamplight mixed with pale daylight, courteous and sly mood.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale wall at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot in the reception hall",
+          "desc": "Top-left panel, medium-wide shot in the reception hall of the prime minister's residence: at the right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits on the raised seat and gestures with an open hand toward a low seat beside the table, his narrow eyes calm and courteous; at the left, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, bows deeply with his hands clasped before the table; servants set open lacquer chests of silk, pearls and southern fruits along the wall, bronze lamps and carved pillars line the hall, daylight through the high doors; the top-left corner of this panel is open pale wall away from the faces. Courteous, guarded mood."
+        },
+        {
+          "pos": "top right, medium shot in the reception hall",
+          "desc": "Top-right panel, medium shot in the reception hall: at the right-center, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, sits upright with his hands folded in his lap and a careful mild expression as he speaks; at the left, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans back on his seat listening with a faint smile that does not reach his eyes, one finger tapping the armrest; silk hangings, a bronze lamp and a lacquer chest behind; warm lamp light against cold slate-blue shadows; the upper-right area of this panel is open pale wall away from his face. Smooth, guarded speech."
+        },
+        {
+          "pos": "bottom left, medium shot on the raised seat",
+          "desc": "Bottom-left panel, medium shot on the raised seat: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward with sudden alertness, one hand stroking his beard and his piercing eyes narrowing at the envoy across the hall; at the right edge, the sleeve and profile of the seated envoy appear in soft shadow; a bronze lamp, a map and a jade cup sit on the low table, carved dark pillars behind; the lower-left corner of this panel is open pale wall away from his face. Sharpened interest."
+        },
+        {
+          "pos": "bottom right, medium shot in the reception hall",
+          "desc": "Bottom-right panel, medium shot in the reception hall: at the right-lower area, Zhang Hong, a white-haired Wu envoy-scholar in his fifties with a smooth, freshly shaven face, his cheeks, chin and upper lip completely bare, and a mild shrewd face, wearing a dark teal official's robe and a tall black cap, lifts one hand and counts off points on his fingers as he answers, his eyes quick and careful; behind him at the left, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword listens with his head slightly tilted and his narrow eyes glittering, while a quiet advisor stands in the shadows; lacquer chests, a bronze lamp and a painted screen fill the background; the lower-right corner of this panel is open pale wall away from his face. Deliberate, persuasive mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张宏入见，曹操\n移座命坐，问吴侯\n起居，兼问荆州情形。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张宏",
+          "style": "round",
+          "text": "刘备命关羽\n与诸葛亮，\n水陆三万\n直取江夏！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "吴侯如何\n应付？孤\n愿闻其详。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "张宏",
+          "style": "round",
+          "text": "徐盛驻江夏\n甘宁驻湓口\n周瑜督水军\n出九江。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "相府夜议 · 孟德看破",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都相府议事厅 · 夜",
+      "setting_en": "The council chamber of the prime minister's residence in Xuchang at night, late Han dynasty: dark timber columns, bronze lamps casting warm pools on a long map table, deep blue shadows in the corners, cold night through the lattice windows, sharp cunning mood.",
+      "leave": "open pale lamplit wall at the top-left and upper-right of panel 1, open pale wall at the lower-left of panel 2, and open pale floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide shot in the council chamber at night",
+          "desc": "Top wide panel, wide shot in the council chamber of the prime minister's residence at night: at the right-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword stands at the head of a long table with both hands planted on a campaign map, his narrow eyes sharp and cold as he speaks to his advisors; at the left and center, four advisors in dark robes and tall black caps gather around the table, one a thin cunning strategist in grey and another a clever advisor in dark plum, leaning over the map; bronze lamps, bamboo scrolls and a jade cup sit on the table, dark timber columns and a painted screen behind; the top-left corner of this panel is open pale wall away from the faces, and the upper-right area of this panel is open pale wall away from his face. Sharp, suspicious mood."
+        },
+        {
+          "pos": "bottom left, medium shot at the map table",
+          "desc": "Bottom-left panel, medium shot at the map table: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword bends over the table and points with one finger at a river line on the map, his face hard and calculating; at the right, a thin cunning strategist in a dark grey robe listens with narrowed sly eyes, while a second advisor watches from the edge; bronze lamps cast warm light across the map and bamboo slips, cold blue shadows behind; the lower-left corner of this panel is open pale wall away from his face. Calculating, intense mood."
+        },
+        {
+          "pos": "bottom right, medium close-up at the council table",
+          "desc": "Bottom-right panel, medium close-up at the council table: at the right-lower area, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword half turns with one hand on his sword hilt and his piercing eyes narrowed to slits, his jaw set; behind him at the left, a shrewd advisor in a dark indigo official's robe steps forward with one finger raised and a thin smile; bronze lamps, a bronze tiger tally and a folded map lie between them, deep night shadows behind; the lower-right corner of this panel is open pale floor away from his face. Cunning, decisive mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张宏辞出，曹操\n连夜召众谋士\n计议。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "张宏此来，\n必是周瑜\n诡计！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "盛言云长\n取江夏，\n暗示孤袭\n襄樊之机！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "孙权欲使\n孤兵斗于\n襄樊，坐\n承其敝！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "相府 · 荀攸献计",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都相府议事厅 · 夜",
+      "setting_en": "The candlelit council chamber of the prime minister's residence in Xuchang at night, late Han dynasty: a low table with a campaign map and wooden route markers, bronze lamps, dark pillars, deep blue shadows, warm amber light on faces, secretive and decisive mood.",
+      "leave": "open pale wall at the top-left and lower-left of panel 1, open pale wall at the upper-right of panel 2, and open pale wall at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel in the council chamber",
+          "desc": "Left tall panel, medium-wide shot in the candlelit council chamber at night: at the left-center, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits behind a low table spread with a campaign map, leaning forward with one hand slapping his knee and a delighted laugh, his sharp eyes gleaming; at the right, a lean sharp-eyed advisor in his forties with a narrow thoughtful face, quick eyes and a neat mustache, wearing a dark indigo official's robe and a tall black cap, leans over the table and traces two routes on the map with a slender finger; a bronze tiger tally, bronze lamps, bamboo scrolls and a jade cup rest on the table, dark pillars and a hanging map behind; the top-left corner of this panel is open pale wall away from the faces, and the lower-left side of this panel is open pale wall away from his face. Ingenious, secretive mood."
+        },
+        {
+          "pos": "right top, medium shot in the council chamber",
+          "desc": "Right-top panel, medium shot in the council chamber: at the right-center, the lean sharp-eyed advisor in his dark indigo robe and tall black cap points two fingers at the map as he lays out his plan, his narrow face calm and confident; at the left, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans forward over the table with his hands clasped, listening with brightening eyes; bronze lamps, bamboo slips and a bronze tiger tally on the table, dark columns behind; the upper-right corner of this panel is open pale wall away from his face. Focused, cunning mood."
+        },
+        {
+          "pos": "right bottom, medium two-shot in the council chamber",
+          "desc": "Right-bottom panel, medium two-shot in the council chamber: at the right-lower area, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword leans close with a hard commanding look and presses a bronze tiger tally and an arrow-token into the hands of Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre, who kneels at the left-center in dark red armor and steel helmet with his sabre at his side, his broad dark face fierce and eager; a long campaign map, bronze lamps and a wine cup lie on the table, dark pillars and a weapon rack behind; the lower-right corner of this panel is open pale wall away from his face. Grim, decisive mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "荀攸献声东击西\n之计：明攻襄阳，\n暗出合肥。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "荀攸",
+          "style": "round",
+          "text": "令曹洪假\n丞相旗号，\n大张声势\n向襄阳！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "卿，吾之\n陈平也！\n周郎虽智，\n其如卿何！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "子廉听令！\n依计而行，\n不得有误！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "朝堂出师 · 声东击西",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都朝堂、襄阳官道、合肥夜路与相府庭院 · 晨至夜",
+      "setting_en": "The imperial throne hall at Xuchang at dawn, a sunlit highway leading west, a dark country road at night and the prime minister's courtyard at first light, late Han dynasty: tall red columns, a golden incense burner, golden dust and crimson banners, cold moonlight and hooded lanterns, bold surging momentum.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open deep blue night sky at the lower-left of panel 3, and open pale dawn sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium shot in the imperial throne hall",
+          "desc": "Top-left panel, medium shot in the imperial throne hall at dawn: at the left-center, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels sits on the throne and extends one hand toward the right, where attendants in dark robes present a white yak-tail standard and a golden battle axe on a lacquer tray; at the right, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword bows deeply with a memorial tablet held before him in both hands, his ornate black-and-gold robe formal and still; tall red columns, a golden incense burner and rows of court officials in dark robes line the hall, dawn light slanting across the court floor; the top-left corner of this panel is open pale wall away from the faces, and the upper-left side of this panel is open pale wall away from his face. Solemn, uneasy mood."
+        },
+        {
+          "pos": "top right, wide shot of the western march",
+          "desc": "Top-right panel, wide low-angle shot on a sunlit highway leading west: at the left-center, Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre rides a black warhorse at the head of a great column with his sabre raised high and his mouth open in a shout; behind him thousands of Wei soldiers march in dense ranks with spears and shields, war drums on ox-drawn carts, and rows of plain solid red banners (plain cloth, no writing) snapping in the wind; bright sun, golden clouds of dust, autumn hills and a pale morning sky beyond. Loud, swaggering momentum."
+        },
+        {
+          "pos": "bottom left, wide shot of a night march",
+          "desc": "Bottom-left panel, wide low-angle shot on a dark country road at night: at the left-lower area, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword rides a dark horse in a plain dark cloak with his sharp eyes fixed ahead; just behind him rides Xu Chu, a gigantic Wei warrior with a broad brutal face, glaring eyes and a bushy black beard, wearing heavy black iron armor and a spiked helmet, wielding a massive broad sabre in heavy black armor, his massive broad sabre across his back, and a line of advisors and guards with hooded lanterns; a long column of Wei cavalry and foot soldiers with muffled drums winds away into the darkness between dark fields and low hills, spears glinting faintly; a cold half moon behind thin clouds, deep blue night tones with small warm points of lantern light; the lower-left corner of this panel is open deep blue night sky away from his face. Secretive, relentless momentum."
+        },
+        {
+          "pos": "bottom right, medium shot in the prime minister's courtyard at dawn",
+          "desc": "Bottom-right panel, medium shot in the outer courtyard of the prime minister's residence at first light: at the right-lower area, Sima Yi, a sinister strategist-general in his thirties with a pale narrow face, hooded hawk eyes and a thin mustache, wearing a black robe over dark armor and a tall black cap stands in a black robe over dark armor and a tall black cap, holding a bronze seal box and a tally in both hands, his hooded hawk eyes watching the distant gate; at the left, a white-haired steward bows beside a standing bronze lamp, and a column of guards marches out through the gate into golden morning haze; grey walls, a dark tiled gate tower and a pale dawn sky above; the lower-right corner of this panel is open pale dawn sky away from his face. Watchful, still mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "次日上朝，曹操\n拜表出师；建安皇帝\n依奏，留司马懿\n护丞相府。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "汉献帝",
+          "style": "round",
+          "text": "依卿所奏，\n赐白旄\n黄钺，御驾\n送行。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "衔枚疾走，\n暗向合肥，\n不得声张！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "司马懿",
+          "style": "round",
+          "text": "丞相出征，\n懿当谨守\n府中机密。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    }
+  ]
+}

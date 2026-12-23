@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日魏延攻营，许褚\n出马；魏延战六十合\n不支，李严姜维夹攻，\n曹真挥兵混战收军。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "三将并上，\n休教许褚\n逞威！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 671,
+      "y": 58,
+      "face": [
+        594,
+        274,
+        41,
+        56
+      ],
+      "tail": {
+        "to": [
+          615,
+          301
+        ]
+      }
+    },
+    {
+      "speaker": "曹真",
+      "text": "挥兵大进，\n混战一场！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 790,
+      "face": [
+        153,
+        941,
+        31,
+        36
+      ],
+      "tail": {
+        "to": [
+          170,
+          960
+        ]
+      }
+    },
+    {
+      "speaker": "许褚",
+      "text": "明日定将\n三将一一\n生擒活捉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 677,
+      "y": 1210,
+      "face": [
+        832,
+        976,
+        80,
+        86
+      ],
+      "tail": {
+        "to": [
+          871,
+          1018
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "书生少承家学，性却疏宕；\n游宦河州，衙斋清净，\n每日读书遣闷，遂动笔\n草创《反三国志》数回。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "此地清净，\n正好草创\n此书！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 620,
+      "y": 120,
+      "face": [
+        536,
+        316,
+        98,
+        110
+      ],
+      "tail": {
+        "to": [
+          585,
+          371
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "夜阑人静，\n一笔一画，\n皆是心血。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "山高水长，\n且写且看！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

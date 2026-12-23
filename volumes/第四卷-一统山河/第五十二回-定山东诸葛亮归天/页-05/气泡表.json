@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "元直升帐宣令：子龙出\n舒六会水师取九江，\n张飞攻小岘，马超\n进兵淮阴。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "徐庶",
+      "text": "庶虽不才，\n愿与诸君\n同定江南！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 296,
+      "y": 80,
+      "face": [
+        100,
+        210,
+        74,
+        108
+      ],
+      "tail": {
+        "to": [
+          137,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "云愿领本部\n直取九江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 184,
+      "y": 784,
+      "face": [
+        200,
+        972,
+        84,
+        92
+      ],
+      "tail": {
+        "to": [
+          242,
+          1018
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "末将与元直\n先取小岘！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 645,
+      "y": 1120,
+      "face": [
+        766,
+        992,
+        96,
+        104
+      ],
+      "tail": {
+        "to": [
+          814,
+          1044
+        ]
+      }
+    }
+  ]
+}

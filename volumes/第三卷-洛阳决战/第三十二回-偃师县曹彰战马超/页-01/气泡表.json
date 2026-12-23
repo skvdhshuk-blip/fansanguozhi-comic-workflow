@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超领令取偃师，断\n洛阳后路；司马懿急奏\n调曹彰；曹操扶病作\n手令：无偃师是无洛阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹操",
+      "text": "无偃师，是\n无洛阳！\n星夜起程！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 644,
+      "y": 14,
+      "face": [
+        507,
+        203,
+        80,
+        137
+      ],
+      "tail": {
+        "to": [
+          548,
+          271
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "以逸待劳，\n彼退勿追！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "末将愿守\n偃师，誓拒\n马超！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 910,
+      "y": 1010,
+      "face": [
+        752,
+        1011,
+        62,
+        77
+      ],
+      "tail": {
+        "to": [
+          780,
+          1052
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "严寿、黄武、廖化守险\n静待，山寇闻建业大兵\n将至，如鸟兽散；一月\n之内，闽中瓦解冰消。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "山寇",
+      "text": "汉军大至，\n快走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "山寇已平，\n全赖都督\n镇静之功！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 245,
+      "y": 875,
+      "face": [
+        91,
+        942,
+        86,
+        78
+      ],
+      "tail": {
+        "to": [
+          160,
+          990
+        ]
+      }
+    },
+    {
+      "speaker": "严寿",
+      "text": "山寇荡尽，\n即遣人飞报\n洛阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1150,
+      "face": [
+        875,
+        951,
+        44,
+        69
+      ],
+      "tail": {
+        "to": [
+          900,
+          1010
+        ]
+      }
+    }
+  ]
+}

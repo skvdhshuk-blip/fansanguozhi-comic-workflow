@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明挥鞭大进，曹兵大败；\n黄忠腰斩司马孚连退三阵；\n弃原武、阳武，退至延津；\n中原已定，河北未平。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "连败三阵，\n退守延津！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "乘胜进追，\n不许休息！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "于禁接应，\n暂止追击！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 381,
+      "y": 825,
+      "face": [
+        482,
+        1010,
+        56,
+        53
+      ],
+      "tail": {
+        "to": [
+          510,
+          1037
+        ]
+      }
+    }
+  ]
+}

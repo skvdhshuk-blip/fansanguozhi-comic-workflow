@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "蒋琬屯兵零陵，奉汉中王\n令旨统兵进收交广；即日\n召集六将，左右分列，\n抗声誓师。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "周翼",
+      "text": "末将周翼，\n愿陈方略！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "三分天下，\n已归一统，\n岭南未平。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 290,
+      "y": 210,
+      "face": [
+        196,
+        221,
+        54,
+        68
+      ],
+      "tail": {
+        "to": [
+          225,
+          280
+        ]
+      }
+    },
+    {
+      "speaker": "六将",
+      "text": "愿随都督，\n共此功名！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 680,
+      "y": 840,
+      "face": [
+        925,
+        866,
+        46,
+        107
+      ],
+      "tail": {
+        "to": [
+          952,
+          905
+        ]
+      }
+    }
+  ]
+}

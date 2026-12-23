@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "刘晔设计诱孔明分\n兵救宜阳，司马懿\n遂弃洛阳东走；曹\n彰死战救出二将。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "孟津已失，\n弃城东走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 160,
+      "face": [
+        596,
+        172,
+        65,
+        77
+      ],
+      "tail": {
+        "to": [
+          629,
+          211
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "让开一路，\n待其过半！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "随我杀入，\n救出二将！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1080,
+      "face": [
+        750,
+        971,
+        65,
+        74
+      ],
+      "tail": {
+        "to": [
+          783,
+          1008
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诸葛瞻改装夜渡洛水，\n被巡军所擒；诸葛诞烛\n下初见少年英气，正欲\n审问，少年跪称叔父。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "趁夜渡洛，\n去见叔父！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛诞",
+      "text": "押上来，\n细细审问！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 201,
+      "y": 790,
+      "face": [
+        78,
+        880,
+        84,
+        98
+      ],
+      "tail": {
+        "to": [
+          120,
+          928
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "叔父在上，\n侄儿诸葛瞻\n叩见！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

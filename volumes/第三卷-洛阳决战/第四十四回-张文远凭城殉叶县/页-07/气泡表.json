@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明六道并进，轻取偃师；\n魏兵弃守巩县、虎牢，退往\n荥阳；魏延贪功追至汜水，\n被张郃三将围住。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "司马懿必弃\n偃师北走，\n六道并进！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "张郃",
+      "text": "魏延休走，\n你中计了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 239,
+      "y": 789,
+      "face": [
+        122,
+        918,
+        78,
+        76
+      ],
+      "tail": {
+        "to": [
+          161,
+          956
+        ]
+      }
+    },
+    {
+      "speaker": "黄忠",
+      "text": "文长莫慌，\n黄忠来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

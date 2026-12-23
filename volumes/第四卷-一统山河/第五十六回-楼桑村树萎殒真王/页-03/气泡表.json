@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德病已大渐，宣云长、\n庞统、秦宓、诸葛瞻入\n受遗命；王孙东向立，\n刘理西向立。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "孤病不起，\n王孙年幼，\n诸卿善视！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "臣等愿竭\n股肱之力，\n肝脑涂地！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 48,
+      "y": 167,
+      "face": [
+        322,
+        392,
+        66,
+        72
+      ],
+      "tail": {
+        "to": [
+          355,
+          410
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "善辅少主，\n以全令名！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 576,
+      "y": 1106,
+      "face": [
+        738,
+        862,
+        82,
+        92
+      ],
+      "tail": {
+        "to": [
+          763,
+          890
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "方城破，曹仁曹洪\n退守叶县；庞统\n遣张苞取伊阳，\n关兴乘势取舞阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张飞",
+      "text": "军师神算，\n百发百中！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "文聘",
+      "text": "方城已失，\n退保叶县！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 270,
+      "y": 220,
+      "face": [
+        162,
+        278,
+        55,
+        46
+      ],
+      "tail": {
+        "to": [
+          205,
+          299
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "乘胜取伊阳\n舞阳，以挠\n曹兵之势！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 590,
+      "y": 870,
+      "face": [
+        513,
+        1036,
+        50,
+        41
+      ],
+      "tail": {
+        "to": [
+          549,
+          1047
+        ],
+        "max_length": 180
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云入许都，秋毫无犯；\n华歆幅巾白服，迎于马前；\n赵云阳为厚待，暗藏机心，\n问马腾埋骨何处。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "华歆",
+      "text": "罪臣华歆，\n恭迎将军\n入城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 60,
+      "face": [
+        862,
+        329,
+        84,
+        67
+      ],
+      "tail": {
+        "to": [
+          903,
+          364
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "马腾将军\n埋骨何处？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1100,
+      "face": [
+        54,
+        944,
+        95,
+        85
+      ],
+      "tail": {
+        "to": [
+          102,
+          988
+        ]
+      }
+    },
+    {
+      "speaker": "华歆",
+      "text": "马公埋骨，\n便在此处。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1240,
+      "face": [
+        869,
+        1067,
+        70,
+        74
+      ],
+      "tail": {
+        "to": [
+          904,
+          1104
+        ]
+      }
+    }
+  ]
+}

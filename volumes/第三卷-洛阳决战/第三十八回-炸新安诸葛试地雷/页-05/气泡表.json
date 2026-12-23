@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "地道掘至城根，掘出\n铁牌，铭词暗合地雷\n破城；孔明焚香告谢，\n命廖立埋设火药。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "何人能前知\n数百年？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "天意助汉，\n不可不敬！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1075,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1144
+        ]
+      }
+    },
+    {
+      "speaker": "廖立",
+      "text": "火药地雷，\n安置城根！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 890,
+      "y": 1010,
+      "face": [
+        753,
+        1047,
+        72,
+        51
+      ],
+      "tail": {
+        "to": [
+          789,
+          1074
+        ]
+      }
+    }
+  ]
+}

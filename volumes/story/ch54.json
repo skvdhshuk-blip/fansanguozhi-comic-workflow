@@ -1,0 +1,876 @@
+{
+  "no": 54,
+  "folder": "第五十四回-白门鼓角将帅成功",
+  "title": "白门鼓角将帅成功",
+  "summary": "张飞马超合围建业，孙亮决意浮海；张昭开城迎降，徐庶宽仁定江东；黄海风涛骤起，孙亮君臣同溺钱塘。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "建业 · 水陆并进",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业城外江面与秦淮河口 · 日暮",
+      "setting_en": "The wide Yangtze before Jianye at dusk: a vast Shu fleet crowding the river with lantern lights, columns of infantry and cavalry advancing past hills, city walls and watchtowers in the distance, drums and massed spears, a mood of overwhelming final advance.",
+      "leave": "open pale dusk sky at the top-left of panel 1, open pale river haze at the upper-right of panel 1, open pale earth wall at the lower-left of panel 2, and open pale camp ground at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top wide, wide river advance shot",
+          "desc": "Top wide panel, wide shot on the great river before Jianye at dusk: at the right-center of this panel, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd stands on the prow of a tall ferry with his long serpent halberd in hand, his round eyes glaring toward the distant city walls, while beside him Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear holds the long silver spear upright in his right hand with its long shaft and leaf-shaped silver blade clearly visible against the sky, and points ahead with his left hand; behind them a vast fleet of Shu war-junks and transports crowds the river from shore to shore, lantern lights glimmering along the dark water; at the left, columns of infantry and cavalry march along the bank past low hills and reeds, their spears like a forest; the walls and watchtowers of Jianye rise in the far distance under a pale dusk sky; the top-left corner of this panel is an open pale dusk sky away from the faces, and the upper-right area of this panel is an open pale river haze away from their faces. A kingdom last gate under watch."
+        },
+        {
+          "pos": "bottom left, medium riverbank camp shot",
+          "desc": "Bottom-left panel, medium shot on the riverbank at a torchlit camp at dusk: at the left-center of this panel, Xiang Chong, a steady young Shu general in his thirties with a square clean-shaven face and calm eyes, wearing dark red-brown armor and a steel helmet, wielding a halberd, points toward the water where a squadron of war-junks is already hoisting sails; behind him at the right, soldiers roll drums and carry bundles of arrows toward the ships, and a stocky officer in dark red armor stands guard over a heap of captured weapons; low tents, grey earth and a pale sky stretch behind; the lower-left corner of this panel is an open pale earth wall away from the faces. The fleet is sent downstream."
+        },
+        {
+          "pos": "bottom right, medium cavalry raid shot",
+          "desc": "Bottom-right panel, medium shot at a ford of the Qinhuai River at dusk: at the center-right of this panel, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear spurs his white horse through the shallows with his long silver spear held high, his white lion cloak streaming behind him; behind him a column of Xiliang cavalry splashes across the ford, lances raised, while a small squad of Wu scouts flees up the far bank; willows bend along the dark water, and a low ridge and watchtower stand against the pale evening sky; the bottom-right corner of this panel is an open pale camp ground away from the faces. Riders cut the southern roads."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张飞由采石矶渡江，\n与马超合围建业；水陆\n十余万沿江东下，金鼓\n震天；马超又渡秦淮。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "水陆并进，\n直压建业！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5160846,
+            0.1468099,
+            0.0629596,
+            0.055013
+          ],
+          "tail_to": [
+            0.5473346,
+            0.1741536
+          ],
+          "xy": [
+            0.625,
+            0.0455729
+          ]
+        },
+        {
+          "speaker": "向宠",
+          "style": "round",
+          "text": "水师速赴\n九洑洲！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.0960478,
+            0.6083984,
+            0.0482537,
+            0.0341797
+          ],
+          "tail_to": [
+            0.1199449,
+            0.6253255
+          ],
+          "xy": [
+            0.2573529,
+            0.546875
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "渡秦淮河，\n绝其南路！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "建业 · 危城困守",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业街市、吴宫府库与吴王府 · 日",
+      "setting_en": "The crowded streets of Jianye in anxious daylight and the Wu palace treasury and hall: swollen crowds of refugees, empty grain baskets, guards, silk and gold carried out to reward soldiers, a mood of a city at the end of its rope.",
+      "leave": "open pale street wall at the top-left and lower-left of panel 1, open pale wall at the upper-right of panel 2, and open pale hall floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, tall street-crowd shot",
+          "desc": "Left tall panel, tall wide shot on the main street of Jianye in anxious daylight: at the center-left of this panel, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, rides a dark horse slowly through the crowd, one hand raised to calm the people, his narrow face grave; around him townsfolk in patched robes carry rice sacks, water jars and baskets of stones toward the city wall, while a long line of refugees with children and handcarts presses in through the street; shopfronts are shuttered, a grain basket lies overturned in the dust, and grey walls and tiled roofs stretch under a pale sky; the top-left corner and the lower-left area of this panel are open pale street walls away from the faces. A crowded city braces for siege."
+        },
+        {
+          "pos": "top right, medium treasury shot",
+          "desc": "Top-right panel, medium shot in the treasury courtyard of the Wu palace in daylight: at the center-top of this panel, a pale thin young Wu lord in his teens with a soft anxious face, wearing a dark red lord robe with a small crown, lifts a handful of gold ornaments from an open lacquer chest and holds them out to a line of armored soldiers; behind him two court attendants carry out more chests brimming with silk and coins, and a dignified old minister in a dark teal robe watches with a troubled face; grey pillars and tiled eaves surround the courtyard; the upper-right corner of this panel is an open pale wall away from his face. A boy lord buys loyalty with the last of his treasury."
+        },
+        {
+          "pos": "bottom right, medium hall council shot",
+          "desc": "Bottom-right panel, medium shot inside the great hall of the Wu palace in daylight: at the center-right of this panel, the pale young lord in a dark red robe and small crown sits on the high seat with tears on his cheeks, both hands gripping the armrests; before him at the left stand Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, a dignified middle-aged minister in a dark teal robe, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, and two burly armored generals, all with grave faces; tall timber pillars, bronze lamps and a hanging scroll of misty mountains line the hall; the bottom-right corner of this panel is an open pale hall floor away from the faces. A court faces its last question."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "汉兵水陆环攻，建业\n外援尽绝；城中骤增\n十余万人，米薪飞涨，\n孙亮尽出金帛犒军。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "尽出宫金，\n以犒士卒！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6530331,
+            0.1832682,
+            0.0776654,
+            0.0719401
+          ],
+          "tail_to": [
+            0.6852022,
+            0.2184245
+          ],
+          "xy": [
+            0.7720588,
+            0.0390625
+          ]
+        },
+        {
+          "speaker": "陆逊",
+          "style": "round",
+          "text": "外援尽绝，\n唯死守耳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1953125,
+            0.2711589,
+            0.0372243,
+            0.0419922
+          ],
+          "tail_to": [
+            0.2118566,
+            0.2919922
+          ],
+          "xy": [
+            0.2683824,
+            0.2473958
+          ]
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "欲战不能，\n求援无望，\n诸卿有何\n良策？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.6953125,
+            0.6656901,
+            0.0464154,
+            0.0458984
+          ],
+          "tail_to": [
+            0.722886,
+            0.6884766
+          ],
+          "xy": [
+            0.7996324,
+            0.6770833
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "吴宫 · 降守走三策",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴王府大殿 · 日",
+      "setting_en": "The great council hall of the Wu palace in daylight: officials in two long rows, a weeping young lord on the high seat, an old minister urging surrender, a fierce general roaring for battle, a calm marshal proposing flight by sea, a mood of furious debate.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale floor at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide court assembly shot",
+          "desc": "Top-left panel, wide shot inside the great council hall of the Wu palace in daylight: at the far end on a raised dais, the pale young lord in a dark red robe and small crown sits with his face in his hands while Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, kneels before him; two long rows of civil and military officials in dark robes and armor stretch toward the foreground, seventy men standing in tense silence, some with heads bowed and some glaring; tall red-brown pillars, bronze lamps and a dark map screen line the hall; pale daylight falls from the high windows onto the stone floor; the top-left corner of this panel is an open pale hall wall away from the faces. A court split three ways."
+        },
+        {
+          "pos": "top right, medium surrender advocate shot",
+          "desc": "Top-right panel, medium shot before the dais of the Wu palace council hall in daylight: at the center-top of this panel, Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, bows low with both hands raised in earnest pleading, his wrinkled face anxious; behind him at the left, the pale young lord on the high seat leans forward with reddened eyes, and two civil officials whisper with worried faces; bronze lamps and a carved screen fill the background; the upper-right corner of this panel is an open pale wall away from the faces. The old man counsels surrender."
+        },
+        {
+          "pos": "bottom left, medium war advocate shot",
+          "desc": "Bottom-left panel, medium shot on the hall floor among the officials in daylight: at the center-left of this panel, a burly veteran Wu general in his forties with a fierce scarred face and bristling beard, wearing heavy dark iron armor, steps forward with both fists clenched and his beard and hair bristling, his eyes glaring wide as he roars; behind him a dozen armored Wu officers surge forward with raised fists, their faces flushed with desperate resolve; Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, shrinks back at the left edge, and bronze lamps tremble on their stands; the lower-left corner of this panel is an open pale floor away from the faces. A general chooses death over surrender."
+        },
+        {
+          "pos": "bottom right, medium marshal plan shot",
+          "desc": "Bottom-right panel, medium shot in the council hall in daylight: at the center-right of this panel, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, stands calmly with one hand resting on a spread sea chart on a low table, his narrow face composed and his eyes steady; at the left, the young lord leans from his seat with a desperate, hopeful face, and two ministers exchange uneasy glances behind him; a bronze lamp, a rolled chart and a jade cup lie on the table; the bottom-right corner of this panel is an open pale hall floor away from the faces. One calm voice offers a road to the sea."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "东吴文武七十余人齐集\n议策：张昭劝开城纳\n款，周泰主背城死战，\n陆逊请弃城建业浮海。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张昭",
+          "style": "round",
+          "text": "汉兵压境，\n不如开城\n纳款！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "周泰",
+          "style": "round",
+          "text": "背城借一，\n不胜与国\n偕亡！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.2329963,
+            0.5836589,
+            0.0638787,
+            0.0504557
+          ],
+          "tail_to": [
+            0.2642463,
+            0.6083984
+          ],
+          "xy": [
+            0.0275735,
+            0.5117188
+          ]
+        },
+        {
+          "speaker": "陆逊",
+          "style": "round",
+          "text": "顺天者存，\n不如浮海\n入南粤！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7467831,
+            0.5738932,
+            0.0776654,
+            0.0732422
+          ],
+          "tail_to": [
+            0.785386,
+            0.6103516
+          ],
+          "xy": [
+            0.8272059,
+            0.6770833
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "建业 · 哭庙浮海",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "吴王府祖庙、诸葛瑾宅门与江码头 · 夜",
+      "setting_en": "The ancestral shrine of the Wu rulers, a quiet courtyard gate and a river quay at night: weeping courtiers, a wrapped ancestral box, torchlight on dark water, war-junks waiting, a mood of bitter departure.",
+      "leave": "open pale shrine wall at the top-left and mid-left of panel 1, open pale night sky at the upper-right of panel 2, and open pale river mist at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shrine farewell shot",
+          "desc": "Top-left panel, medium shot inside the ancestral shrine of the Wu rulers at night: at the center-left of this panel, the pale young lord in a dark red robe and small crown kneels before a long offering table, tears streaming down his face as he lifts a small carved wooden ancestral box wrapped in red cloth against his chest; behind him two elderly ministers in dark robes weep with their sleeves raised, and a row of bronze lamps burns along the wall; narrow wooden niches draped in red cloth, a bronze incense burner and hanging curtains fill the shrine, while torchlight flickers from the open door; the top-left corner and the mid-left area of this panel are open pale shrine walls away from the faces. A lord bids farewell to his ancestors."
+        },
+        {
+          "pos": "top right, medium tearful parting shot",
+          "desc": "Top-right panel, medium shot at the gate of a quiet courtyard house at night: at the center-right of this panel, a lean middle-aged Wu official in a dark grey robe and black cap strides away with his back half turned, one hand tearing his robe hem free from the fingers of a weeping young man; at the left, the young man in a pale blue scholar robe kneels with tears on his cheeks, one arm still stretched out; a lamp glows in the doorway behind them, a bamboo fence and bare branches stand in the courtyard, and cold moonlight falls on the stone path; the upper-right corner of this panel is an open pale night sky away from the faces. A father cuts himself free for his lord."
+        },
+        {
+          "pos": "bottom wide, wide departure shot",
+          "desc": "Bottom wide panel, wide shot at the river quay of Jianye at night: at the center-right of this panel, the young lord in a dark red robe stands at the gangplank of a tall war-junk with the wrapped ancestral box held against his chest, looking back toward the torchlit city wall with grief and anger on his face; behind him a line of some thirty ministers and court ladies climb the gangplanks of two other junks; at the left, two armored Wu generals on horseback hold the quay with a body of soldiers, spears upright; torchlight shimmers on the dark river, and the grey walls of Jianye rise behind under a pale moon; the lower-right corner of this panel is an open pale river mist away from the faces. The court abandons its capital by night."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙亮哭别祖庙，携神\n主登舟；陆逊整理舟\n楫，文武去留各半；\n诸葛瑾绝裾赴船。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "诸葛瑾",
+          "style": "round",
+          "text": "受孙氏三世\n厚恩，义同\n生死！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "卿忠恳至此\n孤负卿矣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "子布受先王\n知遇，何图\n一至于此！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5629596,
+            0.6044922,
+            0.0556066,
+            0.0485026
+          ],
+          "tail_to": [
+            0.5932904,
+            0.6285807
+          ],
+          "xy": [
+            0.7261029,
+            0.6705729
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "建业 · 秋毫无犯",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业城门、街市与吴王府大堂 · 日",
+      "setting_en": "The gates and streets of Jianye in clear daylight after surrender: marching columns with drums, orderly camps among the houses, merchants reopening stalls, officials laying down seals, a mood of disciplined triumph.",
+      "leave": "open pale city wall at the top-left and upper-left of panel 1, open pale sky in panel 2, open pale street ground at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium gate entry shot",
+          "desc": "Top-left panel, medium shot at the open north gate of Jianye in clear daylight: at the center-left of this panel, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd rides through the gate on a black horse with his long serpent halberd resting on his shoulder, his round eyes sweeping the street; beside him at the right, Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rides a white horse in silver-white armor and white lion cloak; Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, kneels on the road at the left with a wooden box of seals held above his head, and Shu soldiers line both sides of the gate in orderly ranks; pale daylight falls on grey tiles and a quiet street beyond; the top-left corner and the upper-left area of this panel are open pale city walls away from the faces. A city opens its gates."
+        },
+        {
+          "pos": "top right, medium market-order shot",
+          "desc": "Top-right panel, medium shot in a street of Jianye in daylight: Shu soldiers in dark armor pitch low tents along the side of the street and stack their spears neatly against a wall, while a few soldiers buy vegetables and rice cakes from a nervous old market woman with copper coins; two children peek from behind a stall, and a merchant cautiously lifts the shutter of his shop; a Shu officer in dark red armor walks the lane with his hands behind his back, keeping order; grey tile roofs, paper lanterns and pale sky line the quiet street; the upper-right corner of this panel is an open pale sky away from the faces. An army that pays for what it takes."
+        },
+        {
+          "pos": "bottom left, medium hall order shot",
+          "desc": "Bottom-left panel, medium shot inside the hall of the Wu palace in daylight: at the center-left of this panel, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist sits behind a long table with a brush in hand, writing in an open ledger while two clerks beside him tie up lacquer boxes and a bronze vessel; on the table lie bundles of silk, gold ornaments, a jade cup and several scrolls; at the right, two guards carry out a heavy chest, and a young officer counts coins into a cloth bag; tall pillars and a carved screen line the hall; the lower-left corner of this panel is an open pale street ground away from the faces. The victor seal on every chest."
+        },
+        {
+          "pos": "bottom right, medium late apology shot",
+          "desc": "Bottom-right panel, medium shot in the hall of the Wu palace in daylight: at the center-right of this panel, Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, bows deeply before the table, his face flushed with shame; behind the table at the left, the lean Shu commander in a slate-blue scholar robe watches him with a cool smile, one hand resting on a sealed ledger; a bronze lamp, a jade cup and a roll of silk lie between them, and pale daylight enters through the high windows; the bottom-right corner of this panel is an open pale hall floor away from the faces. A late apology that comes too late."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张昭率众开城迎降，\n张飞马超姜维入城，\n令下秋毫无犯；徐庶\n入府，器物尽送洛阳。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "元直有令，\n秋毫无犯！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "府中器物，\n尽送洛阳！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1383272,
+            0.6474609,
+            0.0592831,
+            0.055013
+          ],
+          "tail_to": [
+            0.167739,
+            0.6748047
+          ],
+          "xy": [
+            0.0919118,
+            0.5143229
+          ]
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "晚节不终，\n何面目\n见桓王！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.5877757,
+            0.5953776,
+            0.0657169,
+            0.0634766
+          ],
+          "tail_to": [
+            0.6199449,
+            0.6266276
+          ],
+          "xy": [
+            0.6939338,
+            0.5794271
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "建业 · 吴得其虎",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "诸葛瑾宅与吴王府偏厅 · 日",
+      "setting_en": "A modest courtyard house of a Wu official and a side hall of the Wu palace in soft daylight: bamboo, a quiet gate, a young scholar receiving guests, a commander warm regard, a mood of loyalty, loss and quiet respect.",
+      "leave": "open pale wall at the top-left and upper-left of panel 1, open pale courtyard ground in panel 2, and open pale wall at the top-right and lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium visitors at the gate",
+          "desc": "Top-left panel, medium shot at the gate of a modest courtyard house in Jianye in soft daylight: at the center-left of this panel, a bright-eyed young scholar in his twenties with a clear open face, wearing a pale blue scholar robe and a black cap, bows with cupped fists before two travel-stained visitors; at the right stand two lean officers in dark red and grey armor with no escort, one holding a sealed bamboo tube; bamboo stalks, a low grey-tiled wall and a wooden gate border the quiet lane; the top-left corner and the upper-left area of this panel are open pale walls away from the faces. Two envoys come looking for a loyal father."
+        },
+        {
+          "pos": "bottom left, medium quiet room shot",
+          "desc": "Bottom-left panel, medium shot inside the modest main room of the house in daylight: at the center, the young scholar in the pale blue robe kneels beside a low wooden table and lifts a bamboo tea tray with both hands, his eyes red; at the left, two officers sit on mats and receive the tea with solemn faces; on the wall behind them hang an undecorated pale cloth hanging and a long sheathed sword on a peg, and a bronze lamp burns on the table; pale daylight enters through a paper window, and a courtyard wall shows over the open door; the lower-left corner of this panel is an open pale courtyard ground away from the faces. A quiet house tells of a father gone to sea."
+        },
+        {
+          "pos": "right tall, tall audience shot",
+          "desc": "Right tall panel, tall medium shot inside a side hall of the Wu palace in daylight: in the upper half of this panel, at the right-center, Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist stands behind a low table with one hand extended in warm sincerity, his face bright with admiration; at the left, a roll of silk and a tea set rest on the table; in the lower half, at the right-center of this panel, the bright-eyed young scholar in the pale blue robe kneels on the floor with tears on his cheeks and his head bowed, both hands pressed together in earnest refusal; pale daylight falls across the timber floor and a tall pillar rises behind them; the top-right corner and the lower-right area of this panel are open pale hall walls away from the faces. Talent that will not be bought."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张翼关索访诸葛瑾，知\n已随孙亮入海；恪入谒，\n元直叹「吴得其虎」，\n恪泣辞，归守故居。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "子瑜忠义，\n贤侄可留\n幕中！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7964154,
+            0.1969401,
+            0.0813419,
+            0.0732422
+          ],
+          "tail_to": [
+            0.8368566,
+            0.2281901
+          ]
+        },
+        {
+          "speaker": "诸葛恪",
+          "style": "round",
+          "text": "严君随故主\n入海，恪愿\n守先人祀！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "诸葛恪",
+          "style": "round",
+          "text": "故主出亡，\n严君未卜，\n愿守故居！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "洛阳 · 病榻托孤",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "洛阳汉中王府偏殿 · 日",
+      "setting_en": "The side hall of the Han king palace in Luoyang in pale daylight: a sick king propped on his couch, his sworn brothers kneeling before him, a young heir, ministers with bowed heads, medicine jars and bronze lamps, a mood of heavy parting.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale floor at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide hall audience shot",
+          "desc": "Top-left panel, wide shot inside a side hall of the Han king palace in Luoyang in pale daylight: at the upper center, the sick king in a dark teal robe sits propped on a low couch with two attendants supporting him, his face gaunt and thin; before him two great generals kneel on the floor with their hands clasped, one in dark green armor with a long black beard, the other in dark iron armor with a bristling beard, while a short stocky strategist in a dark purple-brown robe stands beside a young prince and a boy attendant; bronze lamps, medicine jars and a low table with a sealed edict fill the foreground; the hall is quiet and heavy; the top-left corner of this panel is an open pale hall wall away from the faces. A king bids farewell to his brothers."
+        },
+        {
+          "pos": "top right, medium bedside charge shot",
+          "desc": "Top-right panel, medium shot at the couch in the side hall: at the center-top of this panel, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth leans forward from his couch with one trembling hand laid on the shoulder of a young boy of about ten in a pale princely robe; the boy bows deeply with his hands clasped, his face serious; behind the couch stand two palace attendants and a bronze lamp, and a medicine bowl sits on a low table; pale daylight comes through the lattice behind them; the upper-right corner of this panel is an open pale wall away from their faces. A dying king entrusts his heir."
+        },
+        {
+          "pos": "bottom left, medium charge to brothers shot",
+          "desc": "Bottom-left panel, medium shot on the hall floor before the couch: at the center-left of this panel, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade kneels with his hands clasped high, his ruddy face wet with tears and his long black beard trembling; beside him at the right, a fierce burly warrior in dark iron armor bows his head with his fists pressed to the floor; behind them a short stocky strategist and a young official kneel in a row; bronze lamps cast warm light on the dark timber floor; the lower-left corner of this panel is an open pale floor away from the faces. An oath sworn at a sickbed."
+        },
+        {
+          "pos": "bottom right, medium last order shot",
+          "desc": "Bottom-right panel, medium shot at the couch in the side hall: at the center-right of this panel, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth lies back on his couch with one hand lifted in a last command, his gaunt face earnest; at the left, a short stocky strategist in a dark purple-brown scholar robe and a fierce general in dark iron armor kneel side by side and bow their heads in acceptance; a young prince and an official stand behind them with grave faces; a bronze lamp and a stack of memorials rest on a low table; the bottom-right corner of this panel is an open pale hall floor away from the faces. The last division of a kingdom labor."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "玄德病重，手令云长入\n洛、元直镇许昌、子龙\n守建业；关张至洛，\n玄德托孤，命飞赴幽州。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "此子失父，\n今以累卿！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "关羽",
+          "style": "round",
+          "text": "臣等愿竭\n股肱之力，\n以报知遇！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1089154,
+            0.5758464,
+            0.0500919,
+            0.0361328
+          ],
+          "tail_to": [
+            0.1337316,
+            0.5934245
+          ],
+          "xy": [
+            0.2573529,
+            0.5078125
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "民政付士元\n军事付云长",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.8506434,
+            0.5836589,
+            0.0592831,
+            0.0693359
+          ],
+          "tail_to": [
+            0.8800551,
+            0.6194661
+          ],
+          "xy": [
+            0.8272059,
+            0.6901042
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "舟山 · 黄海风涛",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "舟山海峡海面 · 昼",
+      "setting_en": "The open sea off the Zhoushan strait in sudden storm: a dark cloud swallowing the sun, towering white waves, a small fleet of Wu junks thrown together and breaking apart, spray and wreckage, a mood of terror and doom.",
+      "leave": "open pale storm sky at the top-left and top-right of panel 1, open pale waves at the lower-left of panel 2, and open pale wave foam at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, wide storm rising shot",
+          "desc": "Top strip panel, wide shot on the sea off the Zhoushan strait in sudden storm: at the right-center of this panel, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, stands on the deck of a great junk gripping the rail, his face tight with alarm as he stares at a black cloud swallowing the sun; at the left, the pale young Wu lord clings to the mast with the wrapped ancestral box beside him; the sea heaves into white walls of water, and a line of Wu warships and junks is tossed like driftwood across the grey-green swells; the top-left corner and the top-right area of this panel are open pale storm skies away from the faces. A storm falls on a fleeing court."
+        },
+        {
+          "pos": "middle strip, wide fleet disaster shot",
+          "desc": "Middle strip panel, wide shot on the heaving sea in the storm: at the center-left of this panel, the pale young Wu lord kneels on the deck of his command ship beside a small bronze incense burner, his hands pressed together in desperate prayer, his robe whipping in the wind; behind him sailors cling to ropes and masts; across the water dozens of Wu junks are driven together, their hulls crashing and splintering as the huge waves pour over their decks; a flash of pale light breaks through the black cloud for an instant, touching the white foam; the lower-left corner of this panel is open pale waves away from the faces. A prayer in the teeth of the storm."
+        },
+        {
+          "pos": "bottom strip, medium deck shot",
+          "desc": "Bottom strip panel, medium shot on the tilting deck of the command ship in the storm: at the center-left of this panel, the pale young Wu lord stands at the leaning bow with his robe and hair whipping in the gale, the wrapped ancestral box in one arm and his eyes full of grief and resolve; behind him five officials and generals, including Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, a burly veteran general in dark armor, a middle-aged official in a grey robe and Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, cling to the rail and reach toward him with desperate faces; a towering wall of white water rises ahead, and only a few junks remain on the boiling sea; the bottom-left corner of this panel is open pale wave foam away from the faces. The last hour of a court at sea."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "东吴君臣浮海十余日，\n闻会稽已陷、瓯闽不\n通；将至舟山海峡，\n骤起飓风，白浪滔天。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "陆逊",
+          "style": "round",
+          "text": "风势大作，\n船只难拢，\n如何是好！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.4159007,
+            0.0979818,
+            0.066636,
+            0.070638
+          ],
+          "tail_to": [
+            0.448989,
+            0.133138
+          ],
+          "xy": [
+            0.5147059,
+            0.0390625
+          ]
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "若孙氏不亡\n即时风息！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "风势更甚，\n天亡孙氏！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.3203125,
+            0.7197266,
+            0.0629596,
+            0.0654297
+          ],
+          "tail_to": [
+            0.3497243,
+            0.7522786
+          ],
+          "xy": [
+            0.4227941,
+            0.7291667
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "钱塘 · 君臣共命",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "舟山以外海面与钱塘江岸 · 风住雨歇",
+      "setting_en": "The open sea in the storm and the shore of the Qiantang River after the wind dies: a lone lord leaping into towering waves, courtiers following him into the water, then calm grey sea, drifting wrecked boats, and rows of drowned bodies laid on the bank, a mood of tragic end and quiet pity.",
+      "leave": "open pale waves at the top-left and upper-left of panel 1, open pale sea mist in panel 2, open pale river shore at the lower-left of panel 3, and open pale sand at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium leap shot",
+          "desc": "Top-left panel, medium shot on the plunging deck of the command ship in the storm: at the center-left of this panel, the pale young Wu lord throws himself from the ship rail into a towering wall of white water, the wrapped ancestral box still held against his chest, his face calm with resolve; behind him at the right, Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, and a burly general in dark armor lunge forward with outstretched arms too late; rain and spray fill the air, the deck tilts sharply, and the black hull drops away below; the top-left corner and the upper-left area of this panel are open pale waves away from the faces. A lord chooses the sea."
+        },
+        {
+          "pos": "top right, medium courtiers follow shot",
+          "desc": "Top-right panel, medium-wide shot along the deck of the command ship in the storm: Lu Xun, a calm young Wu marshal in his thirties with a narrow refined face, clear steady eyes, a clean-shaven face and black hair under a small black cap, wearing a dark blue commander's robe over light armor, stands at the broken rail with one hand on his sword and tears on his face, his mouth open in a cry; beside him a burly veteran general in dark armor, a middle-aged official in a grey robe, Zhang Zhao, a grave old Wu elder statesman in his sixties with white hair, white brows and a long white beard, wearing a dark purple official's robe and a tall black cap, and a young officer all step toward the water with their hands pressed to their chests; beyond them the last few junks pitch in the huge white waves, and broken spars and silk drift on the foam; the upper-right corner of this panel is an open pale sea mist away from the faces. Loyal servants follow their lord."
+        },
+        {
+          "pos": "bottom left, medium shore recovery shot",
+          "desc": "Bottom-left panel, medium shot on a low river shore near the Qiantang River after the wind dies: at the center-left of this panel, a veteran Shu general in his fifties with a weathered face and a short grey beard, wearing dark red armor and a steel helmet, stands on the wet sand and lifts one hand toward a cluster of half-drowned Wu survivors kneeling beside two battered boats, his face somber; behind him Shu soldiers hold torches and lay out straw mats along the bank; the sea is calm and pale like a mirror, and the sky is a clear cold grey; the lower-left corner of this panel is an open pale river shore away from the faces. The sea gives back what it took."
+        },
+        {
+          "pos": "bottom right, medium burial shot",
+          "desc": "Bottom-right panel, medium shot on the riverbank near the Qiantang River in pale daylight: at the center-right of this panel, the bright-eyed young scholar in a pale blue scholar robe and black cap stands with bowed head before a row of dark coffins draped in white cloth, one of them set on a low bier with a small crown resting on top; at the left, Shu soldiers and weeping Wu captives kneel beside the coffins, and long rows of covered bodies lie on the sand beyond; grey water, pale reeds and a low hill fill the background; the bottom-right corner of this panel is an open pale sand away from the faces. A funeral with the rites of a king."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "孙亮大恸，跃入海中；\n陆逊周泰凌统诸葛瑾\n顾雍等相率投海，宫\n眷将卒四五万人俱尽。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙亮",
+          "style": "round",
+          "text": "天既亡我，\n何累生民！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1668199,
+            0.1110026,
+            0.0317096,
+            0.0289714
+          ],
+          "tail_to": [
+            0.1824449,
+            0.1253255
+          ],
+          "xy": [
+            0.2573529,
+            0.0325521
+          ]
+        },
+        {
+          "speaker": "廖化",
+          "style": "round",
+          "text": "收拢生还者\n打捞浮尸！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.1732537,
+            0.6038411,
+            0.0298713,
+            0.0263672
+          ],
+          "tail_to": [
+            0.1934743,
+            0.6188151
+          ],
+          "xy": [
+            0.0275735,
+            0.5117188
+          ]
+        },
+        {
+          "speaker": "诸葛恪",
+          "style": "round",
+          "text": "奉元帅令，\n以王礼葬\n故主！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.7403493,
+            0.6253255,
+            0.0409007,
+            0.0263672
+          ],
+          "tail_to": [
+            0.7605699,
+            0.6383464
+          ],
+          "xy": [
+            0.8272059,
+            0.5794271
+          ]
+        }
+      ]
+    }
+  ]
+}

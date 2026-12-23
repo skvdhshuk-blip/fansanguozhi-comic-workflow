@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延姜维入幽州，\n程昱破口大骂；姜维\n劝其全节，昱向东再\n拜，取剑自刎。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "程昱",
+      "text": "以死报主，\n夫复何言！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 836,
+      "y": 38,
+      "face": [
+        716,
+        108,
+        72,
+        92
+      ],
+      "tail": {
+        "to": [
+          752,
+          154
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "士各有志，\n赐剑全节！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 84,
+      "y": 300,
+      "face": [
+        56,
+        444,
+        66,
+        94
+      ],
+      "tail": {
+        "to": [
+          89,
+          491
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "遣使辽东，\n威声示之！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 828,
+      "y": 1288,
+      "face": [
+        638,
+        1192,
+        66,
+        70
+      ],
+      "tail": {
+        "to": [
+          671,
+          1227
+        ]
+      }
+    }
+  ]
+}

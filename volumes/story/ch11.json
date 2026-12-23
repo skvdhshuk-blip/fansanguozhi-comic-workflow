@@ -1,0 +1,821 @@
+{
+  "no": 11,
+  "folder": "第十一回-伏皇后策授传国玺",
+  "title": "伏皇后策授传国玺",
+  "summary": "曹操带剑逼宫，伏皇后定计密授传国玺，遣穆顺间道送荆州；周瑜病逝鄱阳，乔国老抚棺痛哭小东床。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "深宫泣血 · 伏后献策",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌皇宫内殿 · 深夜",
+      "setting_en": "The inner bedchamber of the Han imperial palace in Xuchang at deep night, late Han dynasty: dim bronze lamps and guttering candles, deep cold slate-blue shadows, crimson bed curtains, a low lacquer desk with silk scrolls and a jade inkstone, carved lattice windows, a sorrowful desperate mood turning to fragile resolve.",
+      "leave": "open pale shadowed wall at the top-left of panel 1, open pale wall at the upper-right of panel 1, open pale wall at the lower-left of panel 2, and open dark floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, medium-wide establishing shot inside a candlelit imperial bedchamber at deep night: at the right-center, Empress Fu, a fragile dignified empress in her twenties with a pale oval face, sorrowful eyes and black hair in an elaborate court coiffure with golden pins, wearing a deep crimson imperial robe with phoenix embroidery kneels beside a low couch, her tear-streaked face lifted with sudden resolve as she speaks, one slender hand resting on the emperor's sleeve; at the left-center, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels sits slumped on the couch, his face half hidden in his wide sleeve, shoulders shaking with silent sobs; a bronze crane lamp between them throws warm amber light across their faces while deep slate-blue shadows fill the carved beams; crimson bed curtains hang behind, a low lacquer table holds a jade inkstone and rolled silk scrolls, carved lattice windows show cold night; the upper-left corner of this panel is an open pale shadowed wall away from the faces, and the upper-right area is an open pale wall beside the drapery. Sorrowful, desperate mood, a fragile hope taking shape."
+        },
+        {
+          "pos": "bottom left, emotional medium shot",
+          "desc": "Bottom-left panel, emotional medium shot inside the same bedchamber: at the center-left, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels sits on the couch with both hands gripping the carved armrest, his pale face lifted, tears glistening on his cheeks, his lips trembling as he speaks; at the right edge, the shoulder and gold-pinned coiffure of the empress lean toward him in soft focus, a low lacquer desk with pale silk, a fine brush and a bronze candle holder standing between them; the lower-left area of this panel is an open pale wall away from his face. Frail, helpless mood."
+        },
+        {
+          "pos": "bottom right, intimate candlelight shot",
+          "desc": "Bottom-right panel, intimate medium shot at a low lacquer desk under warm candlelight: at the center-right, Empress Fu, a fragile dignified empress in her twenties with a pale oval face, sorrowful eyes and black hair in an elaborate court coiffure with golden pins, wearing a deep crimson imperial robe with phoenix embroidery sits with her slim back straight, a fine brush poised above a strip of pale silk, a small square lacquer box, a jade inkstone and a bronze candlestick beside her; behind her a carved screen and crimson curtains fade into soft darkness, a thin thread of incense smoke rises, deep warm shadows pool around the desk; the lower-right corner of this panel is open dark floor away from her face. Frail, hushed resolve."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹操带剑逼宫，\n天子夜回后宫，\n与伏后抱头痛哭；\n伏后密陈大计。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "伏后",
+          "style": "round",
+          "text": "玉玺送荆州\n请皇叔正位\n以脱此樊笼",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "汉献帝",
+          "style": "round",
+          "text": "孤方寸已乱\n卿代孤作书",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "伏后",
+          "style": "round",
+          "text": "妾当亲书\n密诏付叔",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "伏后草诏 · 密授传国玺",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌皇宫内殿 · 灯下",
+      "setting_en": "The dim inner chamber of the Han imperial palace in Xuchang late at night: a low lacquer desk with pale silk, a jade inkstone and a bronze seal box, warm candle flames against deep slate shadows, crimson curtains, a perilous solemn mood of secret trust.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open shadowed wall at the lower-left of panel 1, and open dark stone floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left, tall main panel",
+          "desc": "Left tall panel, medium-wide shot inside the candlelit bedchamber: at the center-left, Empress Fu, a fragile dignified empress in her twenties with a pale oval face, sorrowful eyes and black hair in an elaborate court coiffure with golden pins, wearing a deep crimson imperial robe with phoenix embroidery sits at a low lacquer desk, her right hand guiding a fine brush across a strip of pale silk, a jade inkstone, a small square lacquer box and a bronze candlestick before her; beside her at the right, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels stands watching with clasped hands, his pale face worn and hollow-eyed; crimson curtains and a carved screen fade behind them, a bronze lamp casts warm amber light over the desk while cold slate-blue shadows deepen in the carved beams; the top-left corner of this panel is an open pale wall away from the faces, and the lower-left area of this panel is open shadowed wall below the desk away from the faces. Frail, solemn mood."
+        },
+        {
+          "pos": "right top, emotional medium close-up",
+          "desc": "Right-top panel, medium close-up: at the right side, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels holds up a strip of pale silk in both trembling hands, tears streaming down his cheeks, his eyes red-rimmed yet bright with a last hope; warm candlelight from below catches the wet trails on his face, a carved screen and dark crimson curtain behind him dissolve into cool slate shadow; the upper-right area of this panel is an open pale wall away from his face. Grateful, sorrowful mood."
+        },
+        {
+          "pos": "right bottom, solemn close shot",
+          "desc": "Right-bottom panel, solemn medium shot: at the center-right, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, in a plain grey-blue court robe and a small black cap, kneels on the stone floor with both hands raised reverently, tears glistening in his eyes as he receives a heavy square pale-green jade seal with a dragon-shaped knob wrapped in dark silk; at the left side, Empress Fu, a fragile dignified empress in her twenties with a pale oval face, sorrowful eyes and black hair in an elaborate court coiffure with golden pins, wearing a deep crimson imperial robe with phoenix embroidery leans forward from behind the desk, her slender hands passing the seal into his palms; behind her at the upper-left, Emperor Xian of Han, a thin pale young emperor in his twenties with a weak gentle face, anxious eyes and a slim mustache, wearing a dark crimson-and-black imperial dragon robe and a tall flat-topped imperial crown with tassels watches with clasped hands, his face pale in the lamplight; the jade glows softly green against the warm amber flame and long cold shadows; the lower-right corner of this panel is open dark stone floor away from the figures. Solemn, perilous mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "伏后亲笔草诏：\n令皇叔速正大位；\n帝遣内臣穆顺，\n赍玺密赴荆州。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "汉献帝",
+          "style": "round",
+          "text": "汉室再兴，\n卿之功也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "伏后",
+          "style": "round",
+          "text": "密藏诏玺，\n不可泄露。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "穆顺",
+          "style": "round",
+          "text": "顺以死自誓\n必不辱命！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "穆顺出许 · 南阳过关",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌城门 · 南阳关府",
+      "setting_en": "The Xuchang city gate at cold dawn and the Nanyang guard post at midday: a plain wooden coffin cart draped with coarse white mourning cloth on a dusty road, grey brick gate tower and bare willows, then a timber guard hall with a charcoal brazier, a low desk and bronze lamps, quiet stealth and wary suspicion.",
+      "leave": "open pale dawn sky at the top-left of panel 1, open pale sky at the upper-left of panel 1, open grey stone floor at the lower-left of panel 3, and open pale wall at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide establishing shot",
+          "desc": "Top-left panel, medium-wide shot outside the Xuchang city gate at cold dawn: a plain wooden coffin cart draped with coarse white mourning cloth rolls slowly out through the gate along a rutted road; walking beside it at the left, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, disguised as a household servant, in a coarse grey-brown tunic and a low bamboo hat, walks with his head bowed, one hand pressed over his chest where a square object bulges beneath his robe; a few servants in mourning white walk behind the cart; at the right, two Wei gate guards in dark armor lean on their halberds, waving the cart through; the grey brick gate tower with dark tiled eaves looms above, bare willows and cold morning mist blur the road; the top-left corner of this panel is an open pale dawn sky away from the faces, and the upper-left area is an open pale sky above the cart away from the faces. Tense, stealthy mood."
+        },
+        {
+          "pos": "top right, medium shot on the road",
+          "desc": "Top-right panel, medium shot on a dusty country road at noon: at the center, the same man, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, now dressed as a plain merchant in a grey-brown robe with a cloth bundle on his back and dust thick on his shoulders, walks quickly with his eyes fixed on the road ahead; beside him walk two silent servants of a great household carrying bundles; at the right edge, a mounted household steward in a dark brown robe glances back at him; bare winter fields, low hills and a distant village wall lie under a pale cold sky; the upper-right corner of this panel is an open pale sky away from the faces. Hurried, secretive mood."
+        },
+        {
+          "pos": "bottom left, tense two-shot",
+          "desc": "Bottom-left panel, tense medium two-shot inside the Nanyang guard post: at the center-left, a young green-armored gate commander with a fresh beardless face leans forward over a low desk, one hand on the hilt of his sword, his sharp eyes fixed on the stranger before him; at the right, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, in a plain grey merchant's robe bows slightly, one hand half raised as he lowers his voice; a charcoal brazier glows near a half-open door where soldiers wait in the courtyard; a bronze lamp, bamboo slips and a tea bowl sit on the desk, cold light falls through the lattice window; the lower-left corner of this panel is open grey stone floor away from the figures. Wary, quiet tension."
+        },
+        {
+          "pos": "bottom right, cautious welcome shot",
+          "desc": "Bottom-right panel, medium shot in the inner hall of the Nanyang guard post: at the right-lower side, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, freshly washed and changed into a neat pale robe, bows with clasped hands, travel dust still on his face; at the left, the young green-armored gate commander with a fresh beardless face returns a formal salute, his guarded eyes softening a little; behind them a table laid with simple dishes and a wine jug, servants carrying a basin of hot water, an open doorway showing a courtyard and pale winter sky; the bottom-right corner of this panel is open pale wall away from the faces. Cautious trust."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "穆顺藏好诏玺，\n扮作伏府家人\n护灵柩混出许昌，\n又改扮商人南下。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "穆顺",
+          "style": "round",
+          "text": "低头随行，\n休要多言。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "关兴",
+          "style": "round",
+          "text": "足下非商旅\n必有机密。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "穆顺",
+          "style": "round",
+          "text": "奉旨南来\n求见将军。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "襄阳 · 张飞怒起",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "襄阳军府内厅 · 日",
+      "setting_en": "The military hall of Xiangyang at midday, late Han dynasty: a low table with wine cups, a campaign map and bamboo scrolls, a burning bronze brazier, a tall iron armor stand and grey stone walls, warm firelight against cold daylight from a high window, hot temper meeting cool reason.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the mid-left of panel 1, and open dark stone floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, fiery medium shot",
+          "desc": "Top-left panel, fiery medium shot inside the military hall: at the center-left, Zhang Fei, a fierce burly warrior with a dark tanned face, round glaring eyes, a bristling black beard and wild hair bound by a dark iron headband, wearing dark iron armor over black robes, wielding a long serpent halberd slams his huge fist onto the low table so hard that scrolls, a tea bowl and a bronze wine cup leap into the air, his round eyes glaring and his mouth wide in a roar, his serpent halberd leaning against his shoulder; behind him a tall iron armor stand holds a beaten shield, a burning brazier casts warm amber light across grey stone walls, long ink shadows across the floor; the top-left corner of this panel is an open pale wall away from his face, and the lower-left area of this panel is open shaded wall below the brazier away from his face. Fiery, explosive anger."
+        },
+        {
+          "pos": "top right, grave medium shot",
+          "desc": "Top-right panel, tense medium shot: at the right side, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, in a plain grey merchant's robe leans forward with both hands pressed on his knees, his face lined with grief and anger as he recounts his tale; at the left foreground, the broad dark armored back and bristling black beard of a burly warrior sit half turned toward him, one fist already clenching on the table edge; a burning bronze brazier glows between them, warm amber light on the eunuch's face against cold slate shadow; the upper-right corner of this panel is an open pale wall away from his face. Grave, indignant mood."
+        },
+        {
+          "pos": "bottom, wide steadying shot",
+          "desc": "Bottom wide panel, steady medium shot across the hall: at the right-center, Pang Tong, a short stocky strategist in his thirties with a broad homely face, bright shrewd eyes and a sparse beard, wearing a loose dark purple-brown scholar's robe and a black cap raises one open palm in a calm firm gesture, his bright shrewd eyes steady as he speaks, the other hand resting on a bamboo scroll; at the left foreground, the broad armored shoulder, bristling black beard and long serpent halberd of the furious warrior are half turned toward him, still trembling with anger; a bronze brazier glows between them, scrolls, a campaign map and a jade chess set lie on the low table, warm firelight meets cold slate-grey daylight from a high window, long ink shadows on the stone floor; the lower-right corner of this panel is an open dark stone floor away from the faces. Cool reason against hot temper."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "穆顺至襄阳，\n席上诉说曹操\n带剑逼宫、\n凌逼天子之事。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "穆顺",
+          "style": "round",
+          "text": "曹贼带剑\n威逼天子！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "张飞",
+          "style": "round",
+          "text": "俺即刻起兵\n直取许昌\n杀了曹贼！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "庞统",
+          "style": "round",
+          "text": "西川新定，\n不可轻动；\n一泄风声，\n圣上危矣。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "荆州 · 云长遣船",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荆州府内厅与江岸 · 日",
+      "setting_en": "The hall of the Jingzhou governor's residence and the riverbank below it at pale afternoon, late Han dynasty: carved timber pillars, a low table with a seal box and wine cups, and beyond the open doors a wide grey river with war junks and plain solid sails, cold blue-grey water light, a mood of solemn resolve and regret.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 3, open pale wall at the upper-left of panel 1, and open dark timber floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Top-left panel, medium two-shot inside the Jingzhou hall: at the center, Mu Shun, a lean middle-aged Han palace eunuch with a lined earnest face, quick wary eyes and a short mustache, in a neat pale grey robe kneels on the timber floor with both hands raised, presenting a wrapped square bundle, his face lifted and earnest; at the right edge, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade bends slightly to receive it, his phoenix eyes grave; bronze lamps and a low table with a tea set behind them, open doors showing the grey river and war junks with plain solid grey sails (empty cloth, no writing). The top-left corner of this panel is an open pale wall away from the faces, and the upper-left side is open pale wall above the kneeling envoy. Solemn, hopeful mood."
+        },
+        {
+          "pos": "bottom left, wide river shot",
+          "desc": "Bottom-left panel, wide river shot from the bank below Jingzhou: two war junks with plain solid grey sails (empty cloth, no writing) and a larger official vessel cast off from the stone dock, a lone figure in a pale robe standing at the bow; the wide grey river stretches to low misty hills, dry reeds bend along the shore, cold afternoon light glitters on the water, a few gulls wheel under a pale sky; the lower-left corner of this panel is open pale water and mist away from the boat. Departing, purposeful mood."
+        },
+        {
+          "pos": "right, tall main panel",
+          "desc": "Right tall panel, medium-wide shot in the Jingzhou hall: at the upper right, Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands tall beside the open doors, one hand stroking his long beard, his phoenix eyes clouded with regret, the grey river and war junks visible behind him under a pale sky; at the lower right, a young Shu officer in dark red armor and a small silver helmet kneels on one knee with clasped hands, ready to receive orders; at the middle-left stands Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist, listening quietly; a low table with a bronze seal box and a wine jug, carved pillars and hanging maps behind; the top-right corner of this panel is an open pale wall away from the faces, and the lower-right area of this panel is open dark timber floor away from the faces. Resolute, regretful mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "穆顺至荆州，\n云长与徐庶迎入府；\n穆顺备陈密诏，\n云长遣关平送玺入川。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "云长",
+          "style": "round",
+          "text": "皇叔在益州\n所奉何旨？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "穆顺",
+          "style": "round",
+          "text": "伏后定计\n以玺付皇叔",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "关平",
+          "style": "round",
+          "text": "关平愿领\n兵船护送！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "鄱阳 · 公瑾病逝",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "鄱阳水寨营帐 · 夜",
+      "setting_en": "A lamplit naval camp tent by Lake Poyang at night, late Han dynasty: dark canvas walls, a low couch with a thin quilt, an oil lamp on a bronze stand, sea charts and a sword on a low table, warm amber flame against deep slate-blue shadow, the hushed grief of a deathbed.",
+      "leave": "open dark tent wall at the top-left of panel 1, open dark canvas at the top-right of panel 2, open dark tent floor at the lower-left of panel 3, and open dark floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide night shot",
+          "desc": "Top-left panel, medium-wide night shot inside a lamplit naval camp tent: at the center, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword lies propped on a low couch, his handsome face pale and beaded with cold sweat, one thin hand gripping the wrist of the man kneeling beside him; at the left, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap kneels by the couch with tears on his cheeks; in the shadowed background, a few Wu officers in dark armor bow their heads; an oil lamp on a bronze stand casts warm amber light across the pale face, sea charts and a sword lying on a low table; the top-left corner of this panel is an open dark tent wall away from the faces. Grief and urgent loyalty."
+        },
+        {
+          "pos": "top right, intimate close-up",
+          "desc": "Top-right panel, intimate close-up: at the upper-right side, Zhou Yu, a strikingly handsome Wu commander in his late twenties with a fair refined face, fine sharp eyes and long dark hair under a silver headpiece, wearing silver scale armor over a white-and-red robe, a red cloak on his shoulders, wielding a long sword lies back on the pillow, his pale face glistening with sweat, his eyes straining open as he gasps his last orders, one hand weakly raised toward the left; his long dark hair spills loose over the pillow, the collar of his white-and-red robe soaked, warm lamplight trembling on his cheek against deep cold shadow; the dark canvas of the tent and a hanging bronze lamp blur behind; the top-right corner of this panel is an open dark canvas away from his face. Fading, urgent mood."
+        },
+        {
+          "pos": "bottom left, emotional medium shot",
+          "desc": "Bottom-left panel, emotional medium shot: at the left-lower side, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap kneels beside the couch and clasps the dying commander's hand in both of his, tears running down his broad honest face as he bows his head in a solemn vow; the pale hand of the dying commander rests in his palms, the red cloak edge and a silver scale sleeve visible at the right edge; a bronze oil lamp, a bowl of dark medicine and a folded sea chart on a low stand; the lower-left corner of this panel is an open dark tent floor away from his face. Sorrowful, steadfast vow."
+        },
+        {
+          "pos": "bottom right, solemn wide shot",
+          "desc": "Bottom-right panel, solemn wide shot inside the tent: at the center-left, the body of the young Wu commander lies still on the low couch, covered to the chest with a dark red cloak, his pale face peaceful, long dark hair spread on the pillow; at the lower-right side, Lu Su, a steady Wu statesman-general in his thirties with a broad honest face, calm eyes and a short beard, wearing a dark teal robe over light armor and a black cap kneels beside the couch with one hand pressed to his chest, tears falling, his face bowed in grief, while several Wu officers in dark armor kneel behind him with heads lowered; the oil lamp gutters low, casting long wavering shadows across the dark canvas wall; a sword on a low table catches a faint cold gleam; the bottom-right corner of this panel is open dark floor away from the faces. Silent, stunned mourning."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周瑜在鄱阳\n督练水师，\n风寒入里，\n一病不起。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "周瑜",
+          "style": "round",
+          "text": "水军付公！\n荆州之交\n不可绝也！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "鲁肃",
+          "style": "round",
+          "text": "肃虽不才，\n敢不继志！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "鲁肃",
+          "style": "round",
+          "text": "都督薨了\n年二十八",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "建业 · 噩耗传吴",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫正殿 · 阴",
+      "setting_en": "The main hall of the Wu palace in Jianye on a grey winter day: tall dark pillars, white mourning curtains beginning to hang, bronze incense burners, cold slate daylight through lattice windows, a messenger kneeling on the stone floor, sudden shock turning into a city's grief.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the top-right of panel 1, open pale wall at the lower-left of panel 2, and open dark stone floor at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, wide establishing shot",
+          "desc": "Top strip panel, wide establishing shot inside the Wu palace hall at Jianye: at the center-right, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword rises from his seat, one hand gripping the armrest, his face struck with shock; before him at the center-left, a dust-stained Wu messenger in dark riding leathers kneels on the stone floor with his head bowed; behind them rows of Wu officials in dark robes stiffen in silence, white mourning curtains hang from the tall dark pillars, bronze incense burners stand cold, pale winter light slants across the polished floor; the top-left corner of this panel is an open pale wall away from the faces, and the top-right corner is open pale wall above the pillars. Sudden shock."
+        },
+        {
+          "pos": "middle strip, emotional medium shot",
+          "desc": "Middle strip panel, emotional medium shot: at the center-left, a young widow in white mourning robes with a pale lovely face and tear-swollen eyes sits on a low couch, clutching an infant wrapped in a small white quilt to her breast, her shoulders shaking with sobs; at the far left, another young widow in white mourning robes gently holds her arm, her own eyes red; behind them a bronze incense burner sends a thin thread of smoke upward, white mourning curtains and a dark carved screen fill the background, cold grey light falls through the lattice window; the lower-left corner of this panel is an open pale wall away from the faces. Heartbroken, tender grief."
+        },
+        {
+          "pos": "bottom strip, medium shot",
+          "desc": "Bottom strip panel, medium shot: at the lower-left, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword stands before the seated officials with one fist pressed to his chest, tears on his cheeks, his voice hoarse as he gives orders; at the right, rows of civil and military officials in mourning white bow with clasped hands, a general in dark armor stepping forward to receive the naval command; white mourning curtains, tall white candles and a bronze incense burner fill the hall, cold grey light and long shadows on the stone floor; the bottom-left corner of this panel is an open dark stone floor away from the faces. Grief turning to duty."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "噩耗传至建业，\n孙权捶胸痛哭；\n军民上下，\n无不哀悼。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "公瑾一亡，\n孤失股肱！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "小乔",
+          "style": "round",
+          "text": "孤儿在抱，\n妾且忍死\n抚之。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "都督新丧，\n举朝挂孝。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "灵堂 · 国老哭婿",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业周瑜灵堂 · 阴",
+      "setting_en": "The mourning hall for Zhou Yu in Jianye on a cold grey day: a lacquered coffin draped in white silk, tall white candles, bronze incense burners with rising smoke, white mourning curtains, cold winter light through lattice windows, a mood of shattering family grief.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-left of panel 1, open pale wall at the lower-left of panel 3, and open dark floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide mourning shot",
+          "desc": "Top-left panel, medium-wide shot inside the mourning hall: at the left-center, an aged white-bearded nobleman in dark mourning robes with a coarse white sash throws himself over a lacquered coffin draped in white silk, beating the coffin lid with both hands, his lined face lifted in anguish, tears streaming into his white beard; at the right of the coffin, a young widow in white mourning robes with a pale refined face kneels and gently tugs at his sleeve; white mourning curtains, tall white candles and a bronze incense burner with rising smoke stand behind, cold grey light on the stone floor; the top-left corner of this panel is an open pale wall away from the faces, and the upper-left area of this panel is open pale wall above the coffin. Heartbreaking grief."
+        },
+        {
+          "pos": "top right, emotional close-up",
+          "desc": "Top-right panel, emotional close-up: the aged white-bearded nobleman in dark mourning robes buries his face in his sleeve against the coffin lid, then lifts his red-rimmed eyes skyward, his whole frame shaking; behind him at the left, the young widow in white gently supports his shoulder, while a second young widow in mourning white stands farther back with her head bowed; tall white candles and a bronze incense burner glow warm against the cold silhouette of the coffin, white curtains hanging in the dim background; the upper-right corner of this panel is open pale wall and curtain edge away from the faces. Desolate fatherly grief."
+        },
+        {
+          "pos": "bottom left, tender medium shot",
+          "desc": "Bottom-left panel, tender medium shot: at the center-left, the eldest widow in white mourning robes with a calm refined face kneels beside the aged nobleman, one hand on his arm, her own eyes brimming as she speaks gently; the old man bows his head, shoulders still heaving, the edge of the lacquered coffin at the right; white curtains and a long row of tall white candles recede behind, cold grey light and soft warm candle glow on their faces; the lower-left corner of this panel is an open pale wall away from the faces. Gentle consolation."
+        },
+        {
+          "pos": "bottom right, solemn medium shot",
+          "desc": "Bottom-right panel, solemn medium shot: at the right-lower side, the younger widow in white mourning robes kneels before a small side altar, one hand resting on a second memorial tablet beside the coffin, her pale face firm with resolve; a bronze incense burner and two tall white candles stand on the altar, white mourning curtains hang behind, cold grey light and drifting incense smoke; the bottom-right corner of this panel is open dark floor away from her face. Quiet, resolute grief."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周瑜灵柩回到建业，\n乔国老抚棺痛哭：\n大女儿早寡，\n小女儿又赋悼亡。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "乔国老",
+          "style": "round",
+          "text": "大乔早寡，\n小乔又寡！\n留我老眼\n看薄命红颜",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "大乔",
+          "style": "round",
+          "text": "父亲年高，\n且请节哀。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "小乔",
+          "style": "round",
+          "text": "妾当忍泪，\n送君归山。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "吴宫 · 国太成病",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "建业吴宫寝殿与朝堂 · 阴",
+      "setting_en": "The bedchamber and court hall of the Wu palace in Jianye on a grey winter day: a carved couch with heavy curtains, medicine bowls steaming on a small charcoal stove, a bronze censer, pale cold light through the lattice window, an atmosphere of anxious filial worry.",
+      "leave": "open pale wall at the top-left of panel 1, open pale wall at the upper-right of panel 2, open pale wall at the mid-left of panel 1, and open dark floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, frail medium shot",
+          "desc": "Top-left panel, medium shot inside the Wu dowager's bedchamber: at the center-lower side, a frail gaunt old dowager in her seventies with white hair in a simple bun, wearing a dark embroidered robe lies propped on a carved couch, her thin hand clutching the sleeve of her son, her sunken eyes turned toward the window; warm light from a bronze lamp falls across the embroidered quilt, a medicine bowl and a bronze censer stand on a low stand; the top-left corner of this panel is an open pale wall away from her face, and the left side of this panel is open pale wall above the stove. Frail, sorrowful mood."
+        },
+        {
+          "pos": "top right, worried medium shot",
+          "desc": "Top-right panel, worried medium shot: at the right side, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword kneels beside the couch, his brows knit with worry, one hand gently holding the old woman's wrist; a young maid in pale robes waits with a bowl of medicine at the left edge, steam rising; the upper-right corner of this panel is an open pale wall away from his face. Anxious filial worry."
+        },
+        {
+          "pos": "bottom, wide court shot",
+          "desc": "Bottom wide panel, medium-wide shot in the Wu court hall: at the right-center, Sun Quan, a young Wu lord in his late twenties with a square handsome face, a short dark beard and bright ambitious eyes, wearing a dark red Wu lord's robe with a jade belt and a black headdress, carrying a sword stands before his officials giving orders, his face grave, one hand raised; at the left, a steady Wu general in dark armor and a black cap bows with clasped hands to receive the naval command, while rows of officials in dark robes bow their heads; long white mourning banners hang from the pillars (plain solid white cloth, no writing), cold grey daylight slants through the hall, warm lantern flames flicker along the walls. The lower-right corner of this panel is an open dark floor away from the figures. Solemn, resolute mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "周瑜之死，惊动\n吴国太；老人忧思\n成病，奄奄不起，\n孙权昼夜侍奉。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "老母染疾，\n孤心难安。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "吴国太",
+          "style": "round",
+          "text": "公瑾已亡\n爱女又远嫁",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "孙权",
+          "style": "round",
+          "text": "鲁肃统水军\n满朝挂孝。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    }
+  ]
+}

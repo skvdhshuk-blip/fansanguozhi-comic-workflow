@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹操已死，曹丕北走，\n临颖四将失措；赵云召\n黄武崔颀议取临颖，黄武\n献壅水灌城之计，云从之。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "临颖不下，\n此功无分，\n岂不耻笑！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 736,
+      "y": 14,
+      "face": [
+        606,
+        180,
+        97,
+        115
+      ],
+      "tail": {
+        "to": [
+          654,
+          238
+        ]
+      }
+    },
+    {
+      "speaker": "黄武",
+      "text": "北有颖水，\n南有汝水；\n壅水灌城，\n不劳寸兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 104,
+      "y": 1064,
+      "face": [
+        92,
+        885,
+        111,
+        145
+      ],
+      "tail": {
+        "to": [
+          148,
+          959
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "移营高阜，\n某自掩护\n堰工！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 675,
+      "y": 1242,
+      "face": [
+        885,
+        1011,
+        77,
+        104
+      ],
+      "tail": {
+        "to": [
+          923,
+          1064
+        ]
+      }
+    }
+  ]
+}

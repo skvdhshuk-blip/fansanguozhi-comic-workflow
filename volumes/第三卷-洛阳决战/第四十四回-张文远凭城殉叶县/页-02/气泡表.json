@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰弃许昌，书至偃师；\n张辽誓死守城，曹仁文聘\n泣别夜走，禹城会曹洪；\n曹洪叹：黄河可复清乎！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹仁",
+      "text": "孤城援绝，\n死守何益？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 564,
+      "y": 14,
+      "face": [
+        774,
+        185,
+        149,
+        160
+      ],
+      "tail": {
+        "to": [
+          849,
+          265
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "辽誓与此城\n共存亡！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        737,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          266,
+          806
+        ]
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "滔滔黄河，\n可复清乎！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 565,
+      "y": 1032,
+      "face": [
+        830,
+        928,
+        78,
+        110
+      ],
+      "tail": {
+        "to": [
+          869,
+          983
+        ]
+      }
+    }
+  ]
+}

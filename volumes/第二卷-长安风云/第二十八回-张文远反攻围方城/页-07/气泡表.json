@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张辽回营，料难敌夹击，\n乘夜全师而退，沿途设伏；\n天明城下无人，庞统叹其\n进如狂风、退如急电。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张辽",
+      "text": "内外夹攻，\n我军必败，\n乘夜退兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 40,
+      "face": [
+        583,
+        147,
+        62,
+        87
+      ],
+      "tail": {
+        "to": [
+          612,
+          221
+        ]
+      }
+    },
+    {
+      "speaker": "庞统",
+      "text": "进如狂风，\n退如急电，\n真将才也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 862,
+      "face": [
+        134,
+        700,
+        77,
+        97
+      ],
+      "tail": {
+        "to": [
+          175,
+          795
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "且勿追赶，\n只牵制曹军\n于方城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

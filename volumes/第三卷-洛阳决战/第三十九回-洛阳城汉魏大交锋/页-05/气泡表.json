@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "两军恶战至黄昏，\n七日三战势均力敌；\n偃师洛阳百里内十\n室九空，村舍无烟。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "休伤元帅，\n李严在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 430,
+      "face": [
+        118,
+        214,
+        71,
+        97
+      ],
+      "tail": {
+        "to": [
+          152,
+          264
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "邓艾休走，\n魏延在此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 780,
+      "face": [
+        114,
+        938,
+        62,
+        76
+      ],
+      "tail": {
+        "to": [
+          144,
+          976
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "鸣金收兵，\n来日再战！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

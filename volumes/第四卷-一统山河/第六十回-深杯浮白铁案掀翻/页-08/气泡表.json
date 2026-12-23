@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "殿门轰倒，翁仲巨人涌入；\n诸王飞散，巨人碰头啜泣，\n又起旋舞扑窗，书生大叫\n一声，醒来犹在舟中。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "巨人对碰，\n竟像在哭！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 740,
+      "y": 290,
+      "face": [
+        963,
+        462,
+        48,
+        96
+      ],
+      "tail": {
+        "to": [
+          987,
+          510
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "石人活了！\n诸王飞去了",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 180,
+      "y": 400,
+      "face": [
+        44,
+        521,
+        34,
+        59
+      ],
+      "tail": {
+        "to": [
+          61,
+          550
+        ]
+      }
+    },
+    {
+      "speaker": "艄公",
+      "text": "客官梦魇，\n快些醒来！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 820,
+      "y": 900,
+      "face": [
+        630,
+        1002,
+        58,
+        88
+      ],
+      "tail": {
+        "to": [
+          659,
+          1046
+        ]
+      }
+    }
+  ]
+}

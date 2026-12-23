@@ -1,0 +1,863 @@
+{
+  "no": 43,
+  "folder": "第四十三回-败李典赵云入许都",
+  "title": "败李典赵云入许都",
+  "summary": "赵云破李典营，先入许都，计擒华歆；马超炙华歆祭父，尽掘曹操七十二疑冢；玄德进驻许都，赐赵云锦袍。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "襄陵城下 · 陈尸乱军心",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "襄陵城下与城头 · 清晨",
+      "setting_en": "The foot of Xiangling's earthen wall at cold dawn: a dark coffin on a bier beneath a tall white mourning cloth, Shu lines behind it and two Wei commanders on the battlements above, grey mist and sorrowful stillness.",
+      "leave": "open pale grey sky at the top-left and top-right of panel 1, open pale mist at the lower-left of panel 2, and open pale dawn sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top wide, mourning bier before the wall",
+          "desc": "Top wide panel, wide dawn shot on the muddy field below the walls of Xiangling: at the left-center Guan Yu, a towering warrior with a ruddy red face, long flowing black beard reaching his chest, phoenix eyes and thick slanted brows, wearing dark green Han armor and a green headscarf, wielding the great Green Dragon crescent blade stands beside a dark coffin set on a wooden bier, one hand resting on the coffin lid and his ruddy face bowed in grief; beside him at the right-center Xu Shu, a lean scholar-strategist in his thirties with a clear earnest face, lively intelligent eyes and a short neat beard, wearing a plain slate-blue scholar's robe and a black cloth cap, a long sword at his waist points toward the city wall, his clear face calm and calculating; before the coffin stands a tall white mourning cloth on a pole, a plain solid white cloth, with no writing on it, stirred by the cold wind; ranks of silent Shu soldiers with plain red Shu banners (plain solid red cloth, no writing) stand behind them, and the grey wall of Xiangling rises in the background with tiny Wei figures on the battlements; the top-left corner and the upper-right corner of this panel are open pale grey sky away from the faces. Old friendship mourned."
+        },
+        {
+          "pos": "bottom left, oath on the battlements",
+          "desc": "Bottom-left panel, medium shot on the top of Xiangling's city wall: at the left-center Cao Ren, a stout Wei commander in his forties with a broad face, heavy brows and a thick beard, wearing heavy dark armor and a red cloak leans on the parapet and stares down at the coffin below, his broad face flushed with grief and anger, one fist clenched on the brick; behind him at the right-center Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd lays a hand on his shoulder to hold him back; the grey battlements and a strip of cold sky fill the background; the lower-left side of this panel is open pale grey mist away from the faces. Grief and rage."
+        },
+        {
+          "pos": "bottom right, wine poured to the fallen",
+          "desc": "Bottom-right panel, medium shot on the same wall: at the right-center Zhang Liao, a disciplined Wei general in his thirties with a stern square face, cool steady eyes and a short beard, wearing dark lamellar armor and a steel helmet with a red tassel, wielding a halberd raises a bronze wine cup high toward the distant white cloth below, tears running down his stern face, his other arm held out to block his companion at the left; beyond the wall the cold grey plain and the tiny white mourning cloth stretch under a pale dawn sky; the bottom-right corner of this panel is open pale dawn sky away from his face. A silent toast."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "云长痛悼徐晃，欲厚葬之；\n元直献策陈尸城下，只许\n一日，以乱张辽军心；张辽\n识破其计，举酒遥奠。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "徐庶",
+          "style": "round",
+          "text": "陈尸一日，\n足乱其心！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "曹仁",
+          "style": "round",
+          "text": "让我出城，\n夺回尸首！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "张辽",
+          "style": "round",
+          "text": "此乃元直\n乱心之计，\n明日收殓。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "汉营 · 撞车炮石破坚垒",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "赵云军帐、工坊与许昌城外曹营 · 日",
+      "setting_en": "A lamplit Shu command tent and a camp workshop before the earthen ramparts of Li Dian's camp outside Xuchang: a wooden ram model, a forge, an iron-headed ram and bamboo-bow stone throwers, dust and flying stones, tense energy.",
+      "leave": "open pale tent wall at the top-left and upper-left of panel 1, open pale tent wall at the upper-right of panel 2, open pale dust at the lower-left of panel 3, and open pale dust at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, plan of the ram",
+          "desc": "Top-left panel, medium shot inside a lamplit Shu command tent: at the left-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear sits behind a map table studying a small wooden model of a battering ram, his sharp eyes thoughtful and his brow furrowed; at the right-center a lean Shu officer with sharp eyes in a dark padded military robe leans over the table and points at the model's iron-sheathed head, explaining eagerly; a rolled campaign map and a bronze lamp lie between them; the top-left corner and the upper-left side of this panel are open pale tent wall away from the faces. A new engine of war."
+        },
+        {
+          "pos": "top right, building the engines",
+          "desc": "Top-right panel, medium shot in a torchlit camp workshop: carpenters and soldiers fit an iron-clad ram head onto a heavy timber body with iron hooks, while beside them a row of armored wooden oxen with woven shields stand harnessed and a great bamboo-bow stone thrower is winched tight; sparks from a forge, sawdust and coiled ropes cover the ground; the upper-right corner of this panel is open pale tent wall away from the faces. Engines of war."
+        },
+        {
+          "pos": "bottom left, ram strikes the wall",
+          "desc": "Bottom-left panel, dynamic medium-wide shot at the earthen rampart of a Wei camp: the iron-headed ram crashes through the palisade and earthen wall in a burst of dust and splintered timber, while a storm of stone balls arcs down from the bamboo-bow throwers and crashes among Wei soldiers; at the left-center Li Dian, a cautious Wei general in his thirties with a round face and short beard, wearing dark armor and a steel helmet, wielding a spear braces behind his men with his spear, his round face pale with alarm as the rampart crumbles; the lower-left corner of this panel is open pale dust away from the faces. The wall breaks."
+        },
+        {
+          "pos": "bottom right, red signal raised",
+          "desc": "Bottom-right panel, dynamic shot on the camp rampart: at the right-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands high on the smoking earthwork with his long silver-tipped spear in one hand, raising a wide red banner (plain solid red cloth, no writing) with the other toward the breach, his white cloak snapping in the wind; below him Shu soldiers pour through the broken wall, and at the left a young Shu officer in dark armor waves men toward the rear of the camp with a torch; the lower-right corner of this panel is open pale dust away from his face. The red signal flies."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "李典坚垒难拔，黄武献计造\n撞车炮石；铁首木牛拖曳，\n竹弓飞石，六七日制成；\n撞车一举，曹垒崩塌。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "撞车既成，\n可破坚垒！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "李典",
+          "style": "round",
+          "text": "垒破了！\n快护营栅！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.09926,
+            0.74609,
+            0.07537,
+            0.05599
+          ],
+          "tail_to": [
+            0.13695,
+            0.77409
+          ],
+          "xy": [
+            0.02206,
+            0.58594
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "红旗一展，\n破此坚营！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.78585,
+            0.61719,
+            0.05515,
+            0.05339
+          ],
+          "tail_to": [
+            0.81342,
+            0.64388
+          ],
+          "xy": [
+            0.82169,
+            0.71615
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "许昌城下 · 李典营破突围",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌城外曹营与城门 · 日",
+      "setting_en": "The burning wreck of Li Dian's camp outside Xuchang in bright afternoon: flame-lit tents, a broken rampart, a Wei relief column from the city gate, smoke drifting across the field, a mood of collapse and desperate rearguard.",
+      "leave": "open pale smoke at the mid-left of panel 1, open pale smoke at the upper-right of panel 2, and open pale dust at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, last stand in the fire",
+          "desc": "Top-left panel, medium-wide shot inside the burning Wei camp: at the left-center Li Dian, a cautious Wei general in his thirties with a round face and short beard, wearing dark armor and a steel helmet, wielding a spear stands amid firelit smoke with his spear leveled, his round face set in stubborn resolve as he rallies a knot of armored guards around him; behind him at the right a gaping hole has been smashed through the camp palisade and flames climb the storehouses while Wei soldiers stumble back; the mid-left side of this panel is open pale smoke away from his face. No retreat."
+        },
+        {
+          "pos": "top right, prince against spear",
+          "desc": "Top-right panel, dynamic shot at the edge of the burning camp: at the right-center Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, parries with a broad sword on a dark horse, his bold face urgent; at the left-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear drives his white warhorse into the line and thrusts his long silver-tipped spear at him, sparks flying from the blades; behind the prince a column of Wei cavalry from the city gate rushes into the smoke; the upper-right corner of this panel is open pale smoke away from the faces. Relief at a price."
+        },
+        {
+          "pos": "bottom wide, the field is won",
+          "desc": "Bottom wide panel, wide shot of the broken camp and the road to Xuchang: at the left, flames gut the fallen camp and a young Shu officer in dark armor raises a torch beside the breach; at the center, remnants of the Wei garrison stream back toward the city gate in a ragged column; at the right-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear has reined in his white warhorse and lowered his spear, watching them go, with a red banner (plain solid red cloth, no writing) planted beside him; the lower-right corner of this panel is open pale dust away from his face. The field is won."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "李典据营死战，亲刃退卒；\n崔颀绕后纵火，曹营大乱；\n曹彰出城来救，与赵云战四\n五十合，收兵退入许都。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "我来断后！\n速退入城！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.84559,
+            0.14453,
+            0.05699,
+            0.04427
+          ],
+          "tail_to": [
+            0.87408,
+            0.16667
+          ],
+          "xy": [
+            0.82169,
+            0.27995
+          ]
+        },
+        {
+          "speaker": "李典",
+          "style": "round",
+          "text": "随我死守，\n后退者斩！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "重赏二将，\n约会马超！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.59375,
+            0.61979,
+            0.05882,
+            0.04818
+          ],
+          "tail_to": [
+            0.62316,
+            0.64388
+          ],
+          "xy": [
+            0.73529,
+            0.58594
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "许昌宫中 · 曹彰议弃城",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌宫中议事厅与北门 · 黄昏至三更",
+      "setting_en": "A lamplit hall inside Xuchang at dusk and the city's north gate at the third watch: a campaign map on the table, seals and treasure chests, torchlit ranks filing out into the dark, a mood of grim decision.",
+      "leave": "open pale hall wall at the top-left and lower-left of panel 1, open pale hall wall at the upper-right of panel 2, and open pale night sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, council of retreat",
+          "desc": "Left tall panel, medium-wide shot in a lamplit hall inside Xuchang at dusk: at the left-center Li Dian, a cautious Wei general in his thirties with a round face and short beard, wearing dark armor and a steel helmet, wielding a spear stands beside a table strewn with a campaign map and a sealed letter, his round face grave as he listens; facing him at the right-center Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, leans over the map and gestures toward the northern road; candles burn low, and through the tall window the roofs of the city lie under a darkening sky; the top-left corner and the lower-left side of this panel are open pale hall wall away from the faces. A city given up."
+        },
+        {
+          "pos": "top right, the prince decides",
+          "desc": "Top-right panel, medium close shot in the same hall: at the right-center Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, turns from the map with one hand raised, his bold face urgent and decided; behind him the window shows the last grey light over the city roofs; the upper-right corner of this panel is open pale hall wall away from his face. A hard choice."
+        },
+        {
+          "pos": "bottom right, north gate at third watch",
+          "desc": "Bottom-right panel, night shot at the north gate of Xuchang at the third watch: the heavy gate stands open and torchlit ranks of Wei soldiers file out into the dark with carts of treasure chests; at the right-center Li Dian, a cautious Wei general in his thirties with a round face and short beard, wearing dark armor and a steel helmet, wielding a spear rides at the head of the vanguard, and behind him Cao Zhang, a burly yellow-bearded Wei prince-general in his thirties with a square determined face and bold eyes, wearing bright silver-and-gold armor and a white-plumed helmet, wielding a long spear, holds the rear on a dark warhorse, looking back once at the city wall; the bottom-right corner of this panel is open pale night sky away from the faces. Away in the dark."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹彰李典议定弃城，\n尽取库藏，三更开北门，\n由新郑中牟渡河，\n退往濮阳凭河拒守。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "许昌绝地，\n不如全师\n退屯青州！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "李典",
+          "style": "round",
+          "text": "全军以退，\n作书告知\n仲达文远！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "曹彰",
+          "style": "round",
+          "text": "三更开城，\n北走封邱！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.76471,
+            0.69661,
+            0.06066,
+            0.05078
+          ],
+          "tail_to": [
+            0.79504,
+            0.72201
+          ],
+          "xy": [
+            0.82169,
+            0.76823
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "许都南城 · 华歆白服迎降",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都南门、衙署与城外墓地 · 清晨至夜",
+      "setting_en": "The south gate of Xuchang at pale dawn and a candlelit office hall by night: an orderly column of Shu troops, a sleek minister in a white headcloth bowing at a white horse, then a lantern-lit walk to a desolate graveyard, a mood of courteous deceit.",
+      "leave": "open pale dawn sky at the top-left of panel 1, open pale wall at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale night sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, entry at dawn",
+          "desc": "Top-left panel, wide dawn shot at the south gate of Xuchang: at the left-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear rides into the city on his white warhorse at the head of a long orderly column of Shu soldiers with plain red banners (plain solid red cloth, no writing), his silver-white armor bright in the morning light; at the right-center Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap, a white mourning headcloth tied over his cap and a loose white outer robe over his dress, bows low at the horse's head with his hands clasped; townsfolk peer from untouched shopfronts and doorways along the street; the top-left corner of this panel is open pale dawn sky away from the faces. A courteous entry."
+        },
+        {
+          "pos": "top right, courteous trap",
+          "desc": "Top-right panel, medium two-shot at the gate: at the right-center Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap bows again with his hands folded, a faint crafty gleam in his narrow eyes as he glances up; at the left Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear on his white warhorse looks down at him with a mild courteous smile that does not reach his cold sharp eyes; behind the minister, Wei officials in dark robes wait in a silent line; the upper-right corner of this panel is open pale sunlit wall away from the faces. A trap set with courtesy."
+        },
+        {
+          "pos": "bottom left, careful questions",
+          "desc": "Bottom-left panel, medium shot inside a plain office hall by candlelight: at the left-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear sits behind a desk and leans forward with a cup of tea in hand, his sharp eyes steady as he asks a quiet question; at the right-center the sleek minister in his white headcloth sits upright and answers with smooth gestures; a candle and a bare desk lie between them; the lower-left corner of this panel is open pale wall away from the faces. Careful questions."
+        },
+        {
+          "pos": "bottom right, lantern at the graves",
+          "desc": "Bottom-right panel, night shot in a desolate graveyard outside the city walls: at the right-center the white-robed minister walks ahead holding a paper lantern high, his white headcloth pale in the moonlight, pointing toward a low grassy mound among dry weeds; behind him at the left a tall Shu officer in silver armor and two soldiers follow with drawn spears; bare trees and a broken wall loom in the dark; the lower-right corner of this panel is open pale night sky away from the faces. The grave is found."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "赵云入许都，秋毫无犯；\n华歆幅巾白服，迎于马前；\n赵云阳为厚待，暗藏机心，\n问马腾埋骨何处。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "罪臣华歆，\n恭迎将军\n入城！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.79228,
+            0.21484,
+            0.07721,
+            0.04427
+          ],
+          "tail_to": [
+            0.83088,
+            0.23698
+          ],
+          "xy": [
+            0.82169,
+            0.03906
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "马腾将军\n埋骨何处？",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.05055,
+            0.61523,
+            0.08732,
+            0.05534
+          ],
+          "tail_to": [
+            0.09375,
+            0.64323
+          ],
+          "xy": [
+            0.02206,
+            0.71615
+          ]
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "马公埋骨，\n便在此处。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.79963,
+            0.69531,
+            0.06434,
+            0.04818
+          ],
+          "tail_to": [
+            0.8318,
+            0.7194
+          ],
+          "xy": [
+            0.82169,
+            0.80729
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "城外瘗所 · 开棺拿华歆",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许都城外墓地 · 日暮",
+      "setting_en": "A lonely graveyard outside Xuchang at dusk: an opened coffin in a shallow pit, a weeping young woman in white mourning, lantern light, long shadows among bare mounds, a mood of awe and sudden cold justice.",
+      "leave": "open pale grey sky at the top-left and top-right of panel 1, open pale grass at the lower-left of panel 2, and open pale dusk sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top wide, the uncorrupted dead",
+          "desc": "Top wide panel, wide dusk shot at an opened grave outside the walls of Xuchang: in the center, soldiers have lifted the lid from a heavy coffin and look down in awe at an old lord's body lying uncorrupted with a calm lifelike face, dressed in old court robes; at the left-center a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair in a high bun with a silver hairpin, wearing white mourning kneels beside the coffin and weeps aloud, her hands pressed to the rim; at the right-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands beside the grave with his hand on his sword, his sharp eyes wide with wonder as he gazes into the coffin; a white mourning cloth flutters from a pole behind them; the top-left corner and the upper-right corner of this panel are open pale grey sky away from the faces. Years do not touch him."
+        },
+        {
+          "pos": "bottom left, another grave told",
+          "desc": "Bottom-left panel, medium shot at a grassy corner of the graveyard: at the left-center Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap, in his white headcloth and white outer robe, points with a slim hand toward a cluster of low unmarked mounds, his smooth face carefully grave; behind him at the right an armored Shu soldier holds a torch and a farm cart waits by a bare tree; the lower-left corner of this panel is open pale grass away from the faces. A small burial for two young lords."
+        },
+        {
+          "pos": "bottom right, the mask drops",
+          "desc": "Bottom-right panel, dynamic shot at the graveyard: at the right-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands with one hand raised in cold command, his sharp face pitiless as soldiers pull the white outer robe from the minister at the left and snap wooden cangues onto his wrists; the startled minister, his cap knocked askew and his smooth face twisted in protest, cries out with his arms pinned; lantern light and dusk shadows fall across the mounds; the bottom-right corner of this panel is open pale dusk sky away from his face. The courtesy drops."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "开棺见马腾尸身不坏；\n云騄恸哭，移归沐浴更衣；\n赵云翻脸拿下华歆，\n候马超来发落。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "尸身不坏，\n面如生时！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "二公子葬于\n西门丛冢。",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.06618,
+            0.6237,
+            0.06618,
+            0.05469
+          ],
+          "tail_to": [
+            0.09926,
+            0.65104
+          ],
+          "xy": [
+            0.18382,
+            0.58594
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "卖主奸臣，\n弑君逆贼，\n权且收押！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "许昌衙署 · 马超灵前哭父",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌城外新高阜与衙署大堂 · 日",
+      "setting_en": "A fresh grave mound on a rise outside Xuchang at day, then the hall of the office: white mourning clothes, white standards, a bound prisoner dragged before two stern brothers, a mood of grief turning to cold reckoning.",
+      "leave": "open pale sky at the top-left and lower-left of panel 1, open pale sky at the upper-right of panel 2, and open pale hall floor at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, consolation at the grave",
+          "desc": "Left tall panel, wide shot at a fresh grave mound on a rise outside Xuchang: at the left-center Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands with one hand raised in gentle consolation, his silver-white armor dusted with earth and a white mourning sash across his white cloak; beside the mound at the right-center a fierce young woman general in her twenties with a bright bold face, sharp brave eyes and black hair tied in a high ponytail, wearing white mourning and a sturdy young Xiliang officer in a wolf-fur cloak kneel weeping, and behind them a long line of Xiliang soldiers wearing white mourning sashes and carrying white cloth standards (plain solid white cloth, no writing) fill the slope; the top-left corner and the lower-left side of this panel are open pale sky and hill grass away from the faces. A father buried at last."
+        },
+        {
+          "pos": "top right, gratitude beyond words",
+          "desc": "Top-right panel, medium shot at the grave mound: at the right-center Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear bows low with clasped fists, his noble angular face wet with tears and a white mourning sash tied across his armor; at the left, a silver-armored general in a white cloak raises a hand to steady him; behind them the white standards of the Xiliang troops stand against a pale sky; the upper-right corner of this panel is open pale sky away from his face. Gratitude beyond words."
+        },
+        {
+          "pos": "bottom right, the prisoner brought in",
+          "desc": "Bottom-right panel, medium-wide shot inside the office hall: at the right-center Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear sits rigid on a seat with one hand clenched on the armrest, his eyes burning; on a bench beside him sits a young officer in a wolf-fur cloak; before them at the left a bound minister in a disheveled dark purple robe is forced to his knees by two guards, his hands tied behind him; a silver-armored general stands in the shadows at the far left; the bottom-right corner of this panel is open pale hall floor away from the faces. The reckoning begins."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超领兵入许都，见父灵位\n停棺，与云騄马岱恸哭；\n马腾葬于高阜，西凉军缟素\n送葬；马超谢赵云擒华歆。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "非君擒贼，\n父仇难报！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "岳父犹父，\n何必如此！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "华歆逆贼，\n曹操葬在\n何处？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "公堂 · 炙华歆祭父",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌衙署大堂与马腾墓前 · 日暮至夜",
+      "setting_en": "The office hall by day and a grave mound under cold moonlight: a glowing charcoal brazier, iron grill and small dishes on a bench, bright knives, white mourning cloth and dark smoke, a mood of merciless retribution.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale hall wall at the top-right of panel 2, open pale wall at the lower-left of panel 3, and open pale night sky at the lower-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, judgment set",
+          "desc": "Top-left panel, wide shot in the office hall: at the center-right a bound minister kneels on the stone floor between two guards, his dark purple robe wrinkled and his head bowed; at the left-center behind a long bench sit two stern young generals, one in silver-white armor with a white lion cloak and one in dark lamellar armor with a wolf-fur cloak; on the bench before them glow a small charcoal brazier with an iron grill and tiny dishes of oil, salt and vinegar; the top-left corner of this panel is open pale hall wall away from the faces. Judgment is set."
+        },
+        {
+          "pos": "top right, defiance at the last",
+          "desc": "Top-right panel, medium close shot of the kneeling minister: at the right-center Hua Xin, a sleek Wei court minister in his fifties with a smooth pale face, narrow eyes, a thin mustache and a short grey goatee, wearing a dark purple official's robe and a tall black cap, his dark purple robe disheveled and his tall black cap knocked aside on the floor beside him, lifts his head and shouts with sudden defiance, his smooth face flushed and his narrow eyes wild; behind him guards and dark pillars fade into shadow; the upper-right corner of this panel is open pale hall wall away from his face. Defiance at the last."
+        },
+        {
+          "pos": "bottom left, knives lifted",
+          "desc": "Bottom-left panel, dynamic medium shot in the hall: at the left-center Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear rises from the bench with his sleeves rolled up, gripping a bright knife in his right hand, his noble angular face terrible with cold wrath; beside him at the right-center a sturdy young officer in a wolf-fur cloak also rises with a knife; between them the charcoal brazier glows red and the iron grill throws sparks; the lower-left corner of this panel is open pale wall away from the faces. Vengeance takes the fire."
+        },
+        {
+          "pos": "bottom right, blood poured at the grave",
+          "desc": "Bottom-right panel, night shot at the grave mound on the rise: at the right-center Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear kneels and pours a bowl of dark blood over the fresh earth of the grave, his face hard and hollow-eyed in the moonlight; behind him a sturdy officer holds a smoking torch, and torn white mourning cloths (plain solid white cloth, no writing) flutter on their poles; a dark brazier smolders on the turf in the foreground; the lower-right corner of this panel is open pale night sky away from his face. Blood for blood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "华歆破口大骂；\n马超马岱揎袖持刀，\n割肉炙火，剖心沥血，\n以祭马腾与西门诸冢。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "华歆",
+          "style": "round",
+          "text": "汝父违抗\n朝命，本该\n斩首！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.78217,
+            0.08919,
+            0.05699,
+            0.07227
+          ],
+          "tail_to": [
+            0.80882,
+            0.13021
+          ],
+          "xy": [
+            0.82169,
+            0.19531
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "你害我父，\n今日血债\n血偿！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.13971,
+            0.58724,
+            0.06618,
+            0.05729
+          ],
+          "tail_to": [
+            0.17279,
+            0.61589
+          ],
+          "xy": [
+            0.22978,
+            0.5026
+          ]
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "仇人已炙，\n父亲安息！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.73989,
+            0.58919,
+            0.06066,
+            0.05469
+          ],
+          "tail_to": [
+            0.77022,
+            0.61654
+          ],
+          "xy": [
+            0.82169,
+            0.67708
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "漳河疑冢 · 玄德入许都",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "漳河南畔疑冢群与许都建始殿 · 日暮至日",
+      "setting_en": "The bank of the Zhang River at dusk with rows of opened tombs and burning coffins, then the audience hall of Xuchang in bright morning light with a new lord honoring his general, a mood of fury cooling into triumph.",
+      "leave": "open pale firelit sky at the top-left and mid-left of panel 1, open pale dusk sky at the upper-right of panel 2, and open pale hall floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, burning the false tombs",
+          "desc": "Top-left panel, wide dusk shot on the bank of the Zhang River: rows of opened tombs and identical wooden coffins lie across the dark earth while angry soldiers heap coffins into a great bonfire; at the left-center Ma Dai, a sturdy young Xiliang cavalry officer in his twenties with a square sun-browned face, bold eyes and a clean-shaven jaw, wearing a fur-trimmed silver helmet, dark lamellar armor and a wolf-fur cloak, wielding a long sabre stands beside the blaze with a torch in hand, his bold face hard as he points toward the blackened pits; at the right-center soldiers hurl more coffins onto the flames while two frightened villagers bow and point off toward the river; smoke and embers drift across a pale dusk sky; the top-left corner and the mid-left side of this panel are open pale firelit sky away from the faces. Seventy-two empty lies."
+        },
+        {
+          "pos": "top right, nothing but strangers",
+          "desc": "Top-right panel, medium shot among the opened tombs: at the right-center Ma Chao, a proud young warrior in his twenties with a noble angular face, fierce bright eyes and long dark hair under a lion-shaped silver helmet with a white plume, wearing gleaming silver-white armor with a white lion cloak, wielding a long silver spear stands beside an opened coffin and looks down at a stranger's corpse in official robes, his noble angular face tight with anger and disappointment, his long silver spear gripped in one hand; behind him rows of open pits and scattered grave cloths recede toward the river; the upper-right corner of this panel is open pale dusk sky away from his face. Not here either."
+        },
+        {
+          "pos": "bottom wide, the robe of honor",
+          "desc": "Bottom wide panel, wide shot inside the great hall of Xuchang in bright morning light: at the center-right Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth stands and sets a folded brocade robe over the shoulders of Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear, who kneels on one knee before him with his head bowed; around them stand armored generals and robed officials with clasped hands, and two rows of crimson pillars and bronze lamps lead the eye to the high seat; the lower-right corner of this panel is open pale hall floor away from the faces. A reward well earned."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "马超尽掘七十二疑冢，\n无一为真，焚棺访民；\n玄德进驻许都，赐锦袍于\n赵云，令行司隶校尉事。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "马超",
+          "style": "round",
+          "text": "操贼多诈，\n真尸不在！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "马岱",
+          "style": "round",
+          "text": "尽焚诸棺，\n再访乡民！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.14706,
+            0.11719,
+            0.06066,
+            0.0638
+          ],
+          "tail_to": [
+            0.17739,
+            0.14909
+          ],
+          "xy": [
+            0.30331,
+            0.07812
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "市肆不改，\n皆卿之功！",
+          "size": 26,
+          "max_w": 170,
+          "face": [
+            0.54412,
+            0.55208,
+            0.07169,
+            0.0599
+          ],
+          "tail_to": [
+            0.57996,
+            0.58203
+          ],
+          "xy": [
+            0.34467,
+            0.52083
+          ]
+        }
+      ]
+    }
+  ]
+}

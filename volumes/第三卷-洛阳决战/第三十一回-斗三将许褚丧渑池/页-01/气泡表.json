@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明得夏口捷报，令\n马超按兵观衅、游骑\n扰陕东；又飞檄魏延，\n限日攻取渑池。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "渑池一得，\n曹兵腰膂\n已断！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "末将按兵\n观衅，游骑\n扰其陕东！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 346,
+      "y": 794,
+      "face": [
+        179,
+        928,
+        55,
+        76
+      ],
+      "tail": {
+        "to": [
+          208,
+          966
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "相持三月，\n今得将令，\n誓取渑池！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 661,
+      "y": 1146,
+      "face": [
+        782,
+        934,
+        77,
+        107
+      ],
+      "tail": {
+        "to": [
+          821,
+          988
+        ]
+      }
+    }
+  ]
+}

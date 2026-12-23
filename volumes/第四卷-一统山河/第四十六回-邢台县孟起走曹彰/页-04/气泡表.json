@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超兵至邯郸，姜维\n献计：遣文鸯轻骑千\n人，夜袭巨鹿，假巨\n鹿旗号以赚邢台。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "姜维",
+      "text": "轻骑千人，\n夜袭巨鹿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "文鸯",
+      "text": "巨鹿已破，\n赚开邢台！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 16,
+      "y": 996,
+      "face": [
+        194,
+        856,
+        38,
+        38
+      ],
+      "tail": {
+        "to": [
+          213,
+          875
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "文鸯首功，\n邢台已得！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 803,
+      "y": 1152,
+      "face": [
+        612,
+        1024,
+        96,
+        86
+      ],
+      "tail": {
+        "to": [
+          660,
+          1067
+        ]
+      }
+    }
+  ]
+}

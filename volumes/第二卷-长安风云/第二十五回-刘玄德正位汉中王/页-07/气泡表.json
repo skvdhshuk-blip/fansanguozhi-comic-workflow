@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "云长接孔明书信，\n请庞统徐庶会商；\n庞统献策，以偏师\n牵制司马懿。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "虚攻叶县，\n曹兵必顾\n此失彼！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 590,
+      "y": 110,
+      "face": [
+        650,
+        335,
+        131,
+        124
+      ],
+      "tail": {
+        "to": [
+          716,
+          360
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "孔明三路\n出兵，我当\n乘机协应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        111,
+        218,
+        89,
+        82
+      ],
+      "tail": {
+        "to": [
+          281,
+          357
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "就依士元，\n即令诸将\n进兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        859,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          908,
+          1175
+        ]
+      }
+    }
+  ]
+}

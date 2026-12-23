@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诏追封刘表为楚王，刘\n琦承袭，刘琮封襄阳侯；\n刘琦兄弟入洛谢恩。\n南郊祀天，大告武成。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "郊天燔柴，\n大告武成！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 880,
+      "y": 90,
+      "face": [
+        795,
+        232,
+        62,
+        75
+      ],
+      "tail": {
+        "to": [
+          826,
+          269
+        ]
+      }
+    },
+    {
+      "speaker": "刘琦",
+      "text": "先父楚王，\n臣兄弟\n叩谢圣恩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 420,
+      "face": [
+        108,
+        232,
+        88,
+        112
+      ],
+      "tail": {
+        "to": [
+          152,
+          288
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "礼毕还宫，\n颁行恩赏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 600,
+      "y": 800,
+      "face": [
+        548,
+        960,
+        75,
+        105
+      ],
+      "tail": {
+        "to": [
+          585,
+          1012
+        ]
+      }
+    }
+  ]
+}

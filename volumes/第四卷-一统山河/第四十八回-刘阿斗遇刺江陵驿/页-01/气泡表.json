@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "刘备在洛阳连得捷报，\n正喜不自胜；徐盛\n三门客却潜赴江陵，\n欲刺世子刘禅报仇。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "捷报频传，\n中原在望！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "门客",
+      "text": "许昌洛阳\n皆不可近，\n径赴江陵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 161,
+      "y": 829,
+      "face": [
+        96,
+        998,
+        62,
+        74
+      ],
+      "tail": {
+        "to": [
+          127,
+          1035
+        ]
+      }
+    },
+    {
+      "speaker": "门客",
+      "text": "沦为驿卒，\n静候宫眷！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 1051,
+      "face": [
+        997,
+        992,
+        32,
+        54
+      ],
+      "tail": {
+        "to": [
+          1013,
+          1019
+        ]
+      }
+    }
+  ]
+}

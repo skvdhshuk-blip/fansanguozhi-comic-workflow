@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "吕蒙在蕲黄闻三路\n败讯，先率水师猛\n攻一日，三更启碇\n顺流，退还九江。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "马良",
+      "text": "吴兵未败，\n为何夜退？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "水陆皆败，\n不可久留！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 232,
+      "y": 16,
+      "face": [
+        240,
+        230,
+        63,
+        115
+      ],
+      "tail": {
+        "to": [
+          272,
+          288
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "恐是诱敌，\n昼夜严防！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 764,
+      "y": 898,
+      "face": [
+        966,
+        1132,
+        51,
+        67
+      ],
+      "tail": {
+        "to": [
+          991,
+          1165
+        ]
+      }
+    }
+  ]
+}

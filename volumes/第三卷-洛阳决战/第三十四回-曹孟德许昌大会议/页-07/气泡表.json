@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孙权至鄱阳湖阅水师，\n登中军座船，对众\n将士痛陈危亡，三军\n齐声愿效死力。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙权",
+      "text": "刘备枭雄，\n曹氏若败，\n势必及孤！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 20,
+      "y": 341,
+      "face": [
+        170,
+        140,
+        80,
+        119
+      ],
+      "tail": {
+        "to": [
+          209,
+          200
+        ]
+      }
+    },
+    {
+      "speaker": "吕蒙",
+      "text": "末将督水师\n五万，直取\n江夏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 791,
+      "face": [
+        177,
+        960,
+        72,
+        96
+      ],
+      "tail": {
+        "to": [
+          213,
+          1008
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "孤驻九江，\n遥控声援，\n大仇必报！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 567,
+      "y": 1096,
+      "face": [
+        716,
+        903,
+        55,
+        61
+      ],
+      "tail": {
+        "to": [
+          743,
+          934
+        ]
+      }
+    }
+  ]
+}

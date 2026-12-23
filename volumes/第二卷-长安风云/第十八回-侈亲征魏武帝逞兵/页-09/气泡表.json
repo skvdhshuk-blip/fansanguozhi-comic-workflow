@@ -1,0 +1,67 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "马超直取中军，\n许褚曹彰死战\n相拒；川兵夺得\n曹操御用车盖。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "休要放走了\n曹操！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 120
+    },
+    {
+      "speaker": "曹操",
+      "text": "车盖被夺，\n奇耻大辱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 772
+    },
+    {
+      "speaker": "马超",
+      "text": "夺得御盖，\n雪我父仇！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 760,
+      "y": 950,
+      "face": [
+        658,
+        931,
+        46,
+        56
+      ],
+      "tail": {
+        "to": [
+          689,
+          960
+        ]
+      }
+    }
+  ]
+}

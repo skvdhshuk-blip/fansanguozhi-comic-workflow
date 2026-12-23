@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "魏延乘许褚追敌，引兵\n猛攻渑池；矢石如雨，\n魏延拔剑踏梯先登，\n四门俱破，曹真走新安。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "魏延",
+      "text": "先登者生，\n退后者死！\n随我上城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 352,
+      "y": 24,
+      "face": [
+        497,
+        192,
+        58,
+        59
+      ],
+      "tail": {
+        "to": [
+          527,
+          221
+        ]
+      }
+    },
+    {
+      "speaker": "曹真",
+      "text": "城头竖的\n竟是汉旗！\n退走新安！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 262,
+      "y": 1068,
+      "face": [
+        140,
+        950,
+        39,
+        57
+      ],
+      "tail": {
+        "to": [
+          160,
+          979
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "渑池已破，\n四门皆开！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 561,
+      "y": 1204,
+      "face": [
+        711,
+        1075,
+        55,
+        57
+      ],
+      "tail": {
+        "to": [
+          740,
+          1104
+        ]
+      }
+    }
+  ]
+}

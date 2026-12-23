@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德出郭十里迎孔明还都；\n君臣痛饮，孔明督师北伐；\n玄德移跸洛阳，命马超出\n上党，进取安阳。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘备",
+      "text": "左提右挈，\n师克在和！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "移跸洛阳，\n以定中枢！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 190,
+      "y": 811,
+      "face": [
+        95,
+        968,
+        78,
+        90
+      ],
+      "tail": {
+        "to": [
+          134,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "渡孟津，出\n上党，直取\n安阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 900,
+      "y": 915,
+      "face": [
+        790,
+        1022,
+        68,
+        74
+      ],
+      "tail": {
+        "to": [
+          824,
+          1059
+        ]
+      }
+    }
+  ]
+}

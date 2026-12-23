@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "姜维令降兵运许褚尸\n回洛阳，以寒曹兵之心；\n曹真抱尸痛哭，曹操\n在许昌迎丧，抚棺大恸。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "司马懿",
+      "text": "渑池一失，\n函谷归路\n已断！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "曹真",
+      "text": "仲康将军！\n痛煞我也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 322,
+      "y": 52,
+      "face": [
+        266,
+        205,
+        62,
+        84
+      ],
+      "tail": {
+        "to": [
+          297,
+          248
+        ]
+      }
+    },
+    {
+      "speaker": "曹操",
+      "text": "虎侯阵亡，\n折我股肱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        1013,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          750,
+          1090
+        ]
+      }
+    }
+  ]
+}

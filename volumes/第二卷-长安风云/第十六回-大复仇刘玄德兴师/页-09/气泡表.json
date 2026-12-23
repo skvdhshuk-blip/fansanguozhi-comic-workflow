@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄忠定军山\n阵斩夏侯渊，\n汉中大定；孔明\n整军进窥长安。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "黄忠",
+      "text": "夏侯渊，\n纳命来！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 596,
+      "y": 320,
+      "face": [
+        606,
+        193,
+        62,
+        64
+      ],
+      "tail": {
+        "to": [
+          637,
+          226
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "斩了夏侯渊\n此人，操贼\n丧胆矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 190,
+      "y": 850,
+      "face": [
+        109,
+        973,
+        65,
+        72
+      ],
+      "tail": {
+        "to": [
+          142,
+          1009
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "休兵三日，\n分兵进取\n长安！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 700,
+      "y": 985,
+      "face": [
+        913,
+        1074,
+        50,
+        57
+      ],
+      "tail": {
+        "to": [
+          938,
+          1103
+        ]
+      }
+    }
+  ]
+}

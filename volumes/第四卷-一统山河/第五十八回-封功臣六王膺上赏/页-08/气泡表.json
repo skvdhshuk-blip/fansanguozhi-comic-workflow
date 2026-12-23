@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "诏恤从征将士，蠲涿郡租赋\n复明堂辟雍；徐母封长安\n郡君；又录吴魏忠臣后裔，\n官为祭扫孙坚孙策之墓。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "少帝",
+      "text": "将士血战，\n朕不敢忘，\n各加恤赏！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "徐庶",
+      "text": "老母受封\n长安郡君，\n徐庶叩谢！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1035,
+      "face": [
+        173,
+        911,
+        60,
+        62
+      ],
+      "tail": {
+        "to": [
+          203,
+          942
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "破虏讨逆\n二墓，官为\n祭扫！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

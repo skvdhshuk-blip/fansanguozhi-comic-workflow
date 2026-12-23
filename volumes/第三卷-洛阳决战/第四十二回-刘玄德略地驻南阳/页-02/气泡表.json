@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "玄德授蒋琬监留府事、\n领江陵太守，辅刘琦守\n荆州；令关平为先锋，\n马谡参议，自领兵北行。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "琬敢不竭\n力，以安\n江汉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "荆州留府，\n非君莫属！\n公琰勿辞。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "刘备",
+      "text": "三军起行，\n进驻南阳！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 706,
+      "y": 945,
+      "face": [
+        560,
+        900,
+        85,
+        130
+      ],
+      "tail": {
+        "to": [
+          603,
+          965
+        ]
+      }
+    }
+  ]
+}

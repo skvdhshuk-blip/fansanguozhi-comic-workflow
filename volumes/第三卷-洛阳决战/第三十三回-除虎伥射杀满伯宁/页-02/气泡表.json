@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "文鸯掼首级于徐晃，\n徐晃抛马超来战，反被\n马超文鸯夹攻；孔明赞\n其除徐晃羽翼。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "文鸯",
+      "text": "满宠牵招，\n已为我杀！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 620,
+      "y": 41,
+      "face": [
+        724,
+        256,
+        45,
+        52
+      ],
+      "tail": {
+        "to": [
+          747,
+          282
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "夹攻徐晃，\n休教走脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 196,
+      "y": 303,
+      "face": [
+        144,
+        546,
+        35,
+        48
+      ],
+      "tail": {
+        "to": [
+          162,
+          570
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "二人既诛，\n徐晃无所\n凭借矣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 830,
+      "face": [
+        797,
+        980,
+        89,
+        86
+      ],
+      "tail": {
+        "to": [
+          841,
+          1023
+        ]
+      }
+    }
+  ]
+}

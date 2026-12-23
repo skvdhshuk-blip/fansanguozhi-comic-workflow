@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "赵云当众授向宠\n十日节制之权，\n自率轻骑赴\n羊楼峒。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵云",
+      "text": "十日之内，\n荆州诸军，\n皆听向宠\n号令！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 45,
+      "face": [
+        902,
+        364,
+        84,
+        105
+      ],
+      "tail": {
+        "to": [
+          945,
+          416
+        ]
+      }
+    },
+    {
+      "speaker": "向宠",
+      "text": "既蒙见委，\n宠不敢辞；\n只恐事权\n不专。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        128,
+        168,
+        82,
+        107
+      ],
+      "tail": {
+        "to": [
+          168,
+          221
+        ]
+      }
+    },
+    {
+      "speaker": "伊籍",
+      "text": "飞檄长沙，\n调兵一万\n东下接应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 668,
+      "y": 890,
+      "face": [
+        699,
+        1134,
+        64,
+        79
+      ],
+      "tail": {
+        "to": [
+          731,
+          1174
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "避难长沙，舟阻土星港，\n书生吟诗遣闷；诗罢风起，\n浪如山涌，小舟骤起骤落，\n几覆波底。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "书生",
+      "text": "未肯怨石尤\n神州有陆沉",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 18,
+      "face": [
+        728,
+        107,
+        46,
+        70
+      ],
+      "tail": {
+        "to": [
+          751,
+          142
+        ]
+      }
+    },
+    {
+      "speaker": "书生",
+      "text": "临湘怕听\n云和瑟，\n惊起潜龙！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 560,
+      "y": 545,
+      "face": [
+        380,
+        640,
+        80,
+        110
+      ],
+      "tail": {
+        "to": [
+          420,
+          695
+        ]
+      }
+    },
+    {
+      "speaker": "艄公",
+      "text": "风浪太大，\n快伏舱底！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 24,
+      "y": 1373,
+      "face": [
+        228,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          278,
+          1267
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平射书谕降渔阳，\n曹熊不忍累民，拔剑\n自刎；降兵旋有悔心，\n王平立斩骁桀八人。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王平",
+      "text": "射书入城，\n谕令归降！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 342,
+      "y": 104,
+      "face": [
+        166,
+        256,
+        64,
+        82
+      ],
+      "tail": {
+        "to": [
+          198,
+          297
+        ]
+      }
+    },
+    {
+      "speaker": "曹将",
+      "text": "愿献城池，\n乞保民命！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 348,
+      "y": 954,
+      "face": [
+        451,
+        1254,
+        30,
+        32
+      ],
+      "tail": {
+        "to": [
+          466,
+          1270
+        ],
+        "max_length": 200
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "八人谋变，\n立斩示众！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 708,
+      "y": 1054,
+      "face": [
+        784,
+        960,
+        42,
+        46
+      ],
+      "tail": {
+        "to": [
+          805,
+          983
+        ]
+      }
+    }
+  ]
+}

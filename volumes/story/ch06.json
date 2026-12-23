@@ -1,0 +1,821 @@
+{
+  "no": 6,
+  "folder": "第六回-巡江上赵子龙得图",
+  "title": "巡江上赵子龙得图",
+  "summary": "张松携图出使，途中遭张鲁遣人刺杀；赵云巡江截贼得西川地图，孔明大喜；曹操闻讯，遣夏侯渊取汉中。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "南郑 · 毒计追杀",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "南郑张鲁府殿与夔门江面 · 日",
+      "setting_en": "The Taoist lord's hall in Nanzheng in daylight and the river landing at Kuimen, late Han dynasty: a hall hung with plain yellow cloth streamers and incense smoke, a low table with gold ingots, then towering river cliffs and a laden official barge with gift chests, a sinister conspiratorial mood.",
+      "leave": "open pale hall wall at the top-left of panel 1, open dark hall wall at the upper-right of panel 1, open dark hall shadow at the lower-left of panel 2, and open pale river sky at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot inside the Taoist hall",
+          "desc": "Top wide panel, medium-wide establishing shot inside the hall of the Taoist lord of Hanzhong in daylight: at the center-left, a plump Taoist warlord in his forties with a round soft face, narrow eyes and a short beard, wearing a yellow-trimmed dark robe and a tall yellow cloth cap sits on a raised seat, leaning forward with an eager grin; at the right-center, a thin Taoist advisor in a dark grey robe and a black cap leans toward him, one finger raised as he outlines a plan; yellow cloth streamers with no writing and no characters hang on the pillars, incense smoke curls from a bronze burner, a low table holds gold ingots and a silk-wrapped gift; two hooded henchmen kneel at the lower-left; the upper-left corner of this panel is open pale hall wall away from the figures, and the area above the advisor at the upper-right is open dark hall wall. Sinister, conspiratorial mood."
+        },
+        {
+          "pos": "bottom left, medium two-shot",
+          "desc": "Bottom-left panel, medium two-shot: two swarthy Taoist henchmen in dark hooded robes and yellow headbands kneel side by side on the stone floor, their hands clasped in salute; the one in front has a scarred cheek and a greedy grin as he receives a sealed purse and a short dagger from an attendant's hands; the second man watches with narrowed eyes; dim hall pillars and hanging cloth streamers recede behind them; the lower-left corner of this panel is open dark hall shadow away from their faces. Greedy, ruthless mood."
+        },
+        {
+          "pos": "bottom right, medium shot on the deck of a barge",
+          "desc": "Bottom-right panel, medium shot on the deck of a laden official barge entering a river gorge in daylight: Zhang Song, a short homely official in his forties with a broad flat face, bright shrewd eyes and a sparse mustache, wearing a plain brown official's robe and a black cap stands at the bow with his hands clasped behind his back, his broad face lifted in a smug daydream; behind him porters stack lacquered gift chests and bolts of brocade under a mat canopy; towering cliffs of Kuimen rise on both sides of the green river, gulls wheel in the pale sky; the lower-right corner of this panel is open pale river sky away from his face. Smug, self-satisfied mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张松携金帛出使中原，\n暗藏西川地图；\n张鲁闻报，遣张威\n杨木乘舟追杀。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阎圃",
+          "style": "round",
+          "text": "可令勇士\n扮作商舟，\n尾随刺杀。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.7,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.385
+          ]
+        },
+        {
+          "speaker": "张威",
+          "style": "round",
+          "text": "赴汤蹈火，\n在所不辞！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.7,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.745
+          ]
+        },
+        {
+          "speaker": "张松",
+          "style": "round",
+          "text": "此行若成，\n富贵无穷！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "鸬兹滩 · 醉夜杀机",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "鸬兹滩江面船舱 · 夜",
+      "setting_en": "A lonely river mooring at Luzi Shoal at night, late Han dynasty: reeds and dark water under a clouded moon, a wide official barge with a lantern-lit cabin, three small boats closing silently through the reeds, torchlight and shadows, a tense murderous mood.",
+      "leave": "open pale cabin wall at the top-left of panel 1, open dark night sky at the upper-right of panel 2, open pale cabin wall at the mid-left of panel 1, and open dark reeds at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium shot inside the cabin",
+          "desc": "Top-left panel, medium shot inside a lantern-lit cabin of a river barge at night: Zhang Song, a short homely official in his forties with a broad flat face, bright shrewd eyes and a sparse mustache, wearing a plain brown official's robe and a black cap slumps drunkenly against a lacquered chest at the center-lower, his face flushed, his cap askew, one hand still clutching a wine cup while several empty jars roll on the floor; a low table holds half-eaten dishes, scattered silver and an open gift box of brocade; a warm lantern sways with the boat, a round window shows dark river water; the upper-left corner of this panel is open pale cabin wall away from his face, and the area above the table is open dim cabin air. Drunken, careless mood."
+        },
+        {
+          "pos": "top right, medium shot on the deck",
+          "desc": "Top-right panel, medium shot on the crowded deck of the barge at night: at the center, a scarred Taoist henchman in a dark hooded robe and a yellow headband crouches at the cabin door with a short curved blade in his hand, grinning over his shoulder; behind him a dozen men in dark clothes climb over the rail from three small boats drawn alongside, daggers and ropes in their hands, torches muffled in cloth; the barge's lantern throws long shadows across the deck and calm black water; the upper-right corner of this panel is open dark night sky away from his face. Stealthy, murderous tension."
+        },
+        {
+          "pos": "bottom, medium-wide shot on the bloody deck",
+          "desc": "Bottom wide panel, medium-wide shot on the deck of the barge at night: at the right-center, the scarred Taoist henchman in a dark hooded robe and yellow headband stands holding up a severed head by the hair, its face still wearing a black cap, while his companions move among overturned chests and fallen boatmen; gold ingots and bolts of silk are passed hand to hand; bright torches flare against dark reeds and black water, a heavy stone tied to a cloth bundle is pushed over the rail; the lower-right corner of this panel is open dark reeds away from the figures. Brutal, greedy aftermath."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张松船泊鸬兹滩，\n醉倒船舱；\n张威杨木率众夜袭，\n杀尽船中人。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张威",
+          "style": "round",
+          "text": "那厮醉倒，\n正是时候！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "张松",
+          "style": "round",
+          "text": "到了许昌，\n定能拜相\n封侯！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "张威",
+          "style": "round",
+          "text": "首级在此，\n一个不留！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "芦苇 · 张逵逃生",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 + 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "鸬兹滩芦苇丛与江边酒店 · 夜",
+      "setting_en": "The reed beds along Luzi Shoal and a small riverside tavern at night, late Han dynasty: moonlit reeds, a muddy bank, a dim tavern with a paper lantern and wooden benches, an atmosphere of shock, fear and simmering revenge.",
+      "leave": "open pale reeds at the top-left of panel 1, open dark tavern wall at the upper-right of panel 2, open dark reed shadow at the lower-left of panel 1, and open dark tavern wall at the bottom-right of panel 3",
+      "panels": [
+        {
+          "pos": "left tall, medium shot from inside the reeds",
+          "desc": "Left tall panel, medium shot from inside a dark reed bed at night: Zhang Kui, a wiry servant in his twenties with a sharp foxy face and a soaked brown tunic, crouches low among tall reeds at the center-left, his face pale with terror, one hand clapped over his mouth; through the gaps in the reeds behind him, the wide barge glows with torches and dark figures move across its deck; a cold moon glints on the black water, mosquitoes hover in the pale light, duckweed clings to his sleeve; the upper-left corner of this panel is open pale reeds away from his face, and the area below his face is open dark reed shadow. Shocked, breathless fear."
+        },
+        {
+          "pos": "top right, medium two-shot inside the tavern",
+          "desc": "Top-right panel, medium two-shot inside a dim riverside tavern at deep night: at the left-center, the wiry servant in a soaked brown tunic leans over a wooden counter, gesturing wildly with wet hair plastered to his forehead as he tells his story; behind the counter at the center-upper, a weathered tavern keeper in a grey hemp tunic with a kind lined face listens with a paper lantern raised, his brows knit in disbelief; clay wine jars, wooden bowls and a hanging dried fish fill the background; the upper-right corner of this panel is open dark tavern wall away from their faces. Anxious, confiding mood."
+        },
+        {
+          "pos": "bottom right, medium close shot at the tavern table",
+          "desc": "Bottom-right panel, medium close shot at a wooden tavern table at night: at the center-lower, the wiry servant in the soaked brown tunic sits on a bench and slams one fist on the table, his foxy face hardening with grief and resolve, a rough road map and a few bronze coins scattered on the wood before him; the tavern keeper in a grey hemp tunic watches from the background with a worried look; a paper lantern on the wall casts a warm small pool of light over the table; the lower-right corner of this panel is open dark tavern wall away from his face. Hard, vengeful resolve."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张逵醉卧芦苇，\n目睹主人被杀；\n店主言江面素由\n赵将军巡防。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "店主人",
+          "style": "round",
+          "text": "刘皇叔治下\n江面素来\n太平无事。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.145
+          ]
+        },
+        {
+          "speaker": "张逵",
+          "style": "round",
+          "text": "贼人杀尽\n我主人了！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.48,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.245,
+            0.525
+          ]
+        },
+        {
+          "speaker": "张逵",
+          "style": "round",
+          "text": "我上许昌，\n求曹丞相\n为主报仇！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P04",
+      "title_cn": "大江 · 子龙得图",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "荆州上游江面 · 黎明",
+      "setting_en": "The broad upper Yangtze near Jingzhou at dawn, late Han dynasty: pale mist on the water, a line of Han war junks, three small boats being roped alongside, soldiers searching chests on the deck, a tense and righteous mood.",
+      "leave": "open pale dawn sky at the top-left of panel 1, open pale dawn sky at the upper-left of panel 1, open pale misty sky at the top-right of panel 2, open dark hull shadow at the lower-left of panel 3, and open pale river sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot on the misty river",
+          "desc": "Top-left panel, wide shot on the misty river at dawn: Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands at the prow of a Han war junk at the center-lower, one hand raised and his spear planted beside him; twenty war junks spread across the pale water behind him, crews in light lamellar armor, plain solid pale blue banners (plain cloth, no writing) fluttering; ahead, three small boats trying to creep upstream are being rowed alongside; the upper-left corner of this panel is open pale dawn sky away from his face, and the area above the boats is open pale misty water. Watchful, commanding mood."
+        },
+        {
+          "pos": "top right, medium shot on the flagship deck",
+          "desc": "Top-right panel, medium shot on the deck of the command junk: at the left-center, a sharp-eyed boatswain in light Han naval leather armor and a red-trimmed cap points toward the three roped boats and reports to the general; beside him at the center, the silver-armored young general turns his sharp bright eyes on the three boats with sudden suspicion, his white cloak lifting in the river wind; the captured boatmen in dark clothes stand in a huddled group at the right edge, their faces uneasy; the upper-right corner of this panel is open pale misty sky away from the faces. Sharp suspicion."
+        },
+        {
+          "pos": "bottom left, medium shot on the small boat deck",
+          "desc": "Bottom-left panel, medium shot on the deck of the small boat: soldiers pull back an oilcloth cover from a chest to reveal new gold ingots and bolts of silk, and one soldier lifts a long silk map scroll; at the center-right, the silver-armored young general takes the scroll and unrolls it, his sharp eyes widening as a detailed map of mountain passes, rivers and walled cities of Shu appears between his hands; far mountains and pale dawn mist lie behind the boat; the lower-left corner of this panel is open dark hull shadow away from his face. Startled discovery."
+        },
+        {
+          "pos": "bottom right, medium-wide shot on the deck",
+          "desc": "Bottom-right panel, medium-wide shot on the deck of the war junk: three captured boatmen kneel bound with their hands behind their backs in a row at the left, their dark clothes soaked and their faces sullen; at the center-lower, the silver-armored young general stands over them with the unrolled map in one hand and his spear in the other, questioning them sternly; the lead captive in a dark hooded robe with a yellow headband lifts his chin and answers with defiant honesty; soldiers with drawn blades watch around them, pale river water and mist beyond; the lower-right corner of this panel is open pale river sky away from the faces. Stern interrogation."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三贼舟夜走上河，\n遇赵云巡江；\n水兵认出，搜船\n得西川详图。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "夜走上河，\n甚是可疑，\n与我唤住！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.215,
+            0.255,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.305
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "西川详图！\n此中必有\n缘故。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.31,
+            0.68
+          ]
+        },
+        {
+          "speaker": "贼首",
+          "style": "round",
+          "text": "张鲁所遣，\n专杀张松！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.745,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.795,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P05",
+      "title_cn": "荆州 · 孔明看图",
+      "layout_id": "SB-035",
+      "layout_name": "右大竖格 + 左两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with two panels stacked on the left and one tall panel on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "江岸刑场与荆州府堂 · 日",
+      "setting_en": "A stony riverbank execution ground in daylight and the hall of Liu Bei's headquarters in Jingzhou, late Han dynasty: a shallow grave by the water, then a bright council hall with a large table, a silk map spread open, banners and officers, an air of triumph.",
+      "leave": "open pale river sky at the top-left of panel 1, open pale hall wall at the top-right of panel 3, open pale river sky at the upper-left of panel 1, and open pale hall floor at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot on a stony riverbank",
+          "desc": "Top-left panel, medium-wide shot on a stony riverbank at noon: Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands at the center-lower with his spear planted and one hand raised in a stern command, his white cloak stirring; before him three bound captives kneel beside a freshly dug pit among the reeds, guarded by Han soldiers with drawn blades; a moored war junk and pale river water stretch behind, plain solid pale blue banners (plain cloth, no writing) hanging from its mast; the upper-left corner of this panel is open pale river sky away from his face. Stern justice."
+        },
+        {
+          "pos": "bottom left, wide shot on the river",
+          "desc": "Bottom-left panel, wide shot on the river: a squadron of Han war junks sails downstream in formation under full oars, white wakes trailing across green water; on the lead junk's prow, the white-cloaked young general holds a wrapped silk map case against his chest, gazing toward the distant walls and towers of Jingzhou on the horizon; herons rise from the reeds, a light wind fills the plain solid pale blue banners (plain cloth, no writing) streaming from the mastheads, late morning sun glitters on the river. Swift, hopeful journey."
+        },
+        {
+          "pos": "right tall, medium-wide shot inside the bright hall",
+          "desc": "Right tall panel, medium-wide shot inside Liu Bei's bright hall in Jingzhou: at the upper-right, Zhuge Liang, a slender strategist in his late twenties with a refined pale face, calm deep eyes, a thin mustache and a short chin beard, wearing a white crane-feather robe with a dark border and a tall black scholar's cap with two trailing ribbons, holding a white feather fan stands beside a long table, his free hand resting on a large unrolled silk map of Shu, his calm eyes bright with delight; at the lower-right, Liu Bei, a benevolent Han warlord in his forties with a long refined face, gentle yet resolute eyes, a thin mustache and short beard, wearing a dark teal Han lord's robe with subtle cloud patterns and a tall black headcloth leans over the map with a puzzled smile, his hands on the table edge; at the left side, Zhao Yun, a handsome young general in his twenties with a clean noble face, sharp bright eyes, sword-like eyebrows and black hair in a high topknot with a silver headpiece, wearing bright silver-white Han lamellar armor and a white cloak, wielding a long silver-tipped spear stands with his hands clasped beside a small chest of captured gold and brocade; a plain solid dark teal banner (plain cloth, no writing) hangs on the wall; the top-right corner of this panel is open pale hall wall away from the strategist's face, and the lower-right side is open pale hall floor away from the lord's face. Triumphant, eager mood."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "赵云处决贼众，\n携图直赴荆州；\n孔明看图大喜，\n暗令赵云整军。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孔明",
+          "style": "round",
+          "text": "益州居长江\n上游，有图\n便知地势。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.79,
+            0.14,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.185
+          ]
+        },
+        {
+          "speaker": "赵云",
+          "style": "round",
+          "text": "劫杀贡使，\n罪无可赦，\n就地正法！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.21,
+            0.32,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.365
+          ]
+        },
+        {
+          "speaker": "刘备",
+          "style": "round",
+          "text": "军师何出\n此言？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.79,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.835,
+            0.765
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P06",
+      "title_cn": "许昌 · 曹操兴师",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "许昌丞相府 · 日",
+      "setting_en": "Cao Cao's grand audience hall in Xuchang in daylight, late Han dynasty: black lacquered pillars, a raised seat with a long map table, bronze lamps, armored guards at the doors, a cold and commanding atmosphere.",
+      "leave": "open pale hall wall at the top-left of panel 1, open pale wall at the top-right of panel 2, open dark pillar shadow at the lower-left of panel 3, and open pale hall floor at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot inside the audience hall",
+          "desc": "Top-left panel, medium-wide shot inside Cao Cao's audience hall in daylight: in the foreground at the left-center, Zhang Kui, a wiry servant in his twenties with a sharp foxy face and a dusty brown tunic, kneels on the stone floor bowing low with tears on his cheeks and both hands pressed to the ground; beyond him at the far end of the hall, Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword sits listening on a raised dais; armored guards line the pillars, bronze lamps burn; the upper-left corner of this panel is open pale hall wall away from the figures. Grave, indignant mood."
+        },
+        {
+          "pos": "top right, medium shot beside the map table",
+          "desc": "Top-right panel, medium shot: Cao Cao, a commanding warlord in his late forties with a sharp dark face, narrow piercing eyes, thick brows and a full black beard streaked with grey, wearing an ornate black-and-gold lord's robe over armor and a tall dark crown, carrying a straight sword rises beside his map table at the center-upper and places one hand on the hilt of his sword, his narrow piercing eyes cold and calculating as he studies a spread map of Hanzhong; behind him an advisor in a dark grey robe waits with a bamboo tablet; a bronze lamp and rolled scrolls lie on the table; the upper-right corner of this panel is open pale wall away from his face. Cold, calculating resolve."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot inside the hall: at the center, a calm Wei advisor in his forties with a long refined face, a thin beard and a dark grey official's robe stands holding a bamboo tablet and speaking with steady confidence, one hand indicating the map on the wall; behind him a hanging map of the western provinces and a tall bronze lamp throw warm light across dark pillars; the lower-left corner of this panel is open dark pillar shadow away from his face. Measured, persuasive mood."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot inside the hall: at the center-lower, Xiahou Yuan, an aggressive Wei general in his forties with a square bearded face, bold eyes and a steel helmet, wearing dark heavy armor and a dark red cloak, wielding a long spear and bow kneels on one knee and receives a bronze tiger tally and a plain rolled bamboo-slip bundle tied with a red cord, its slips smooth and undecorated, with both hands from an attendant; behind him armored officers with spears file toward the door, bronze lamps glowing; the lower-right corner of this panel is open pale hall floor away from his face. Eager, martial momentum."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张逵逃至许昌，\n哭诉主人遇害；\n曹操决意兴师，\n命夏侯渊西取汉中。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹操",
+          "style": "round",
+          "text": "张鲁擅杀\n贡使，理当\n问罪。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "荀彧",
+          "style": "round",
+          "text": "汉中乃关中\n右臂，可进\n窥西川。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "夏侯渊",
+          "style": "round",
+          "text": "末将领命，\n即日西出\n秦川！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P07",
+      "title_cn": "扶风 · 马腾抗命",
+      "layout_id": "SB-011",
+      "layout_name": "三横条",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three horizontal panels stacked vertically (top, middle, bottom), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "汉中边界魏营与右扶风马腾府 · 日",
+      "setting_en": "A Wei commander's tent at the Hanzhong border and the hall of Ma Teng's residence in Youfufeng in daylight, late Han dynasty: a war table with an order scroll, an old Xiliang general standing tall among spear racks and fur hangings, a clash of pride and authority.",
+      "leave": "open pale tent wall at the top-left of panel 1, open pale tent wall at the top-right of panel 1, open dark hall wall at the lower-left of panel 2, and open pale tent wall at the bottom-left of panel 3",
+      "panels": [
+        {
+          "pos": "top strip, wide shot inside a Wei commander's tent",
+          "desc": "Top strip panel, wide shot inside a Wei commander's tent at the Hanzhong border: at the right-center, Xiahou Yuan, an aggressive Wei general in his forties with a square bearded face, bold eyes and a steel helmet, wearing dark heavy armor and a dark red cloak, wielding a long spear and bow stands behind a campaign table, one hand slapping a sealed order scroll, his bold eyes impatient; a messenger in a dark cloak kneels before him to receive the order, and two armored officers stand at attention behind; a map of the Guanzhong roads, a bronze lamp and a spear rack fill the tent, plain solid black banners (plain cloth, no writing) drooping by the flap; the top-left corner of this panel is open pale tent wall away from the figures, and the top-right corner above the general is open pale tent wall. Imperious, impatient mood."
+        },
+        {
+          "pos": "middle strip, medium shot inside Ma Teng's hall",
+          "desc": "Middle strip panel, medium shot inside Ma Teng's hall in Youfufeng: at the left-center, Ma Teng, a veteran Xiliang general in his fifties with a weathered hawk-like face, a grey beard and a fur-trimmed helmet, wearing dark silver armor and a fur-edged cloak stands with his arms folded, his hawk-like face cold and disdainful as he faces a Wei envoy; the envoy in a dark official's robe bows stiffly with an unopened order scroll held out in both hands; behind Ma Teng, spear racks, fur hangings and a bronze brazier with glowing embers fill the hall; the lower-left corner of this panel is open dark hall wall away from the general's face. Proud, defiant mood."
+        },
+        {
+          "pos": "bottom strip, medium two-shot inside the Wei tent",
+          "desc": "Bottom strip panel, medium two-shot inside the Wei tent: at the right-center, Xiahou Yuan, an aggressive Wei general in his forties with a square bearded face, bold eyes and a steel helmet, wearing dark heavy armor and a dark red cloak, wielding a long spear and bow sits at the campaign table writing a furious letter by lamplight, his square bearded face tight with anger; beside him at the left-center, Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear steps forward and clasps his hands, volunteering; scrolls, bamboo slips and a bronze wine cup scatter across the table; the bottom-left corner of this panel is open pale tent wall away from the young general's face. Angry, eager for battle."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夏侯渊调马腾\n为先锋；马腾不受命，\n渊怒而修书许都，\n遣张郃叩阳平关。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "夏侯渊",
+          "style": "round",
+          "text": "调马腾为\n先锋，军前\n听用！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.7,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.205
+          ]
+        },
+        {
+          "speaker": "马腾",
+          "style": "round",
+          "text": "本将只奉\n朝廷旨意，\n镇守扶风！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.5,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.545
+          ]
+        },
+        {
+          "speaker": "张郃",
+          "style": "round",
+          "text": "末将愿为\n先锋，直扣\n阳平关！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.21,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.256,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P08",
+      "title_cn": "阳平关 · 张郃夺关",
+      "layout_id": "SB-040",
+      "layout_name": "2×2 四格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "阳平关关前与关楼 · 日",
+      "setting_en": "The steep stone pass of Yangping Pass in bright daylight, late Han dynasty: a high fortified gate with wooden towers, rolling logs and boulders piled on the battlements, Wei soldiers shouting below the walls, dust and banners, a fierce assault.",
+      "leave": "open pale mountain sky at the top-left of panel 1, open pale mountain sky at the top-right of panel 2, open dusty slope at the lower-left of panel 3, and open pale sky at the bottom-right of panel 4",
+      "panels": [
+        {
+          "pos": "top left, wide shot below the pass",
+          "desc": "Top-left panel, wide shot below the walls of Yangping Pass: Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear rides back and forth on a dark horse before the pass at the center, spear raised as he shouts challenges at the gate with a company of Wei soldiers behind him; on the high battlements above, Taoist defenders in yellow headbands and dark armor push rolling logs and boulders down the slope, refusing to come out; the mountain pass rises steeply behind, clouds drifting around the wooden tower, plain solid black banners (plain cloth, no writing) snapping in the wind; the upper-left corner of this panel is open pale mountain sky away from the riders. Frustrated, defiant standoff."
+        },
+        {
+          "pos": "top right, medium shot in the Wei camp",
+          "desc": "Top-right panel, medium shot in the Wei camp before the pass: at the center-upper, Zhang Kui, a wiry servant in his twenties with a sharp foxy face and a brown tunic, leans toward an armored officer and speaks with a sly grin, one finger raised; behind him soldiers grin and clear their throats; a tent pole and a tripod brazier with smoke fill the background, a plain solid black banner (plain cloth, no writing) hanging above; the upper-right corner of this panel is open pale mountain sky away from his face. Sly, mischievous mood."
+        },
+        {
+          "pos": "bottom left, medium shot at the gate tower",
+          "desc": "Bottom-left panel, medium shot at the gate tower of Yangping Pass: at the center, a burly Taoist commander in his thirties with a swarthy face, glaring eyes and a yellow headband, wearing dark armor over a yellow-trimmed robe, grips a heavy sabre and strides down from the gate, his face crimson with rage; behind him defenders rush to swing the gate open and lower the drawbridge, dust swirling on the stone steps; the lower-left corner of this panel is open dusty slope away from his face. Explosive, wounded pride."
+        },
+        {
+          "pos": "bottom right, dynamic medium shot on the road below the pass",
+          "desc": "Bottom-right panel, dynamic medium shot on the dusty road below the pass: Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear drives his spear forward from the saddle at the center-lower as the burly Taoist commander tumbles backward from his horse, his heavy sabre flying from his hand; Wei soldiers surge past them onto the drawbridge, while defenders on the wall throw down their yellow banners and scatter; plain solid black banners (plain cloth, no writing) advance toward the gate; the lower-right corner of this panel is open pale sky away from the fighters' faces. Decisive, victorious thrust."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "张卫闭关不出，\n张逵献计辱骂\n张道陵；张卫怒而\n开关，被张郃刺死。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张逵",
+          "style": "round",
+          "text": "妖贼最敬\n祖师，辱骂\n必然出战。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-right",
+          "face": [
+            0.68,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.145
+          ]
+        },
+        {
+          "speaker": "张卫",
+          "style": "round",
+          "text": "辱我祖师，\n誓杀此贼！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.68,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.255,
+            0.725
+          ]
+        },
+        {
+          "speaker": "张郃",
+          "style": "round",
+          "text": "十合之内，\n取汝性命！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.81,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.855
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P09",
+      "title_cn": "南郑 · 汉中平定",
+      "layout_id": "SB-027",
+      "layout_name": "上方两格 + 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_cn": "南郑城前与城门内院 · 日",
+      "setting_en": "The plain before the walled city of Nanzheng and the courtyard inside its gate in daylight, late Han dynasty: ranks of Wei soldiers, dust, fallen yellow banners, a captured city tower under a pale sky, a grim victorious mood.",
+      "leave": "open pale sky at the top-left of panel 1, open pale sky at the upper-right of panel 2, open pale sky at the mid-left of panel 1, and open pale sky at the lower-right of panel 3",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot before the walls of Nanzheng",
+          "desc": "Top-left panel, medium-wide shot before the walls of Nanzheng in daylight: at the center-lower, a plump Taoist warlord in his forties with a round soft face, narrow eyes and a short beard, wearing a yellow-trimmed dark robe and a tall yellow cloth cap, rides out through the city gate holding up a sword and a bundle of incense sticks, his face desperate; behind him a ragged crowd of yellow-headband followers carry plain solid yellow banners (plain cloth, no writing) and motley weapons; a small incense burner smokes on a cart before the gate tower, pale sky and high walls behind; the upper-left corner of this panel is open pale sky away from the figures. Desperate, last-ditch sortie."
+        },
+        {
+          "pos": "top right, dynamic medium shot on the field before the gate",
+          "desc": "Top-right panel, dynamic medium shot on the field before the gate: Cao Hong, a hot-tempered Wei general in his forties with a broad dark face and bristling beard, wearing dark red armor and a steel helmet, wielding a sabre leans from his saddle at the center and cuts down the plump Taoist warlord, whose yellow-trimmed robe whirls as he falls from his horse; Wei cavalry burst past them toward the open gate, the fallen incense burner spilling ashes across the dust; the upper-right corner of this panel is open pale sky away from the fighters' faces. Fierce, decisive blow."
+        },
+        {
+          "pos": "bottom, wide shot inside the captured gate courtyard",
+          "desc": "Bottom wide panel, wide shot inside the captured city gate and courtyard of Nanzheng: at the right-center, Xiahou Yuan, an aggressive Wei general in his forties with a square bearded face, bold eyes and a steel helmet, wearing dark heavy armor and a dark red cloak, wielding a long spear and bow stands with one hand raised in command, his dark red cloak billowing as Wei officers and soldiers with plain solid black banners (plain cloth, no writing) fill the courtyard; at the left-center, Zhang He, a proud Wei general in his thirties with a handsome sharp face and a neat mustache, wearing ornate silver-and-black armor and a white-plumed helmet, wielding a long spear and two other Wei officers cut down the last Taoist leaders in yellow-trimmed robes while the remaining followers throw down their weapons and kneel; chests of gold and bolts of silk are stacked beside the gate, the captured tower rising behind; the lower-right corner of this panel is open pale sky away from the general's face. Grim, total victory."
+        }
+      ],
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "曹军两路破南郑，\n张鲁、杨柏、杨松、\n阎圃皆死；夏侯渊\n遣人赴许昌报捷。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "曹洪",
+          "style": "round",
+          "text": "妖道，\n受死！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.72,
+            0.23,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.27
+          ]
+        },
+        {
+          "speaker": "张鲁",
+          "style": "round",
+          "text": "祖师在上，\n保佑弟子\n退敌！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.22,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.445
+          ]
+        },
+        {
+          "speaker": "夏侯渊",
+          "style": "round",
+          "text": "汉中既定，\n报捷许昌！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.66,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.69,
+            0.71
+          ]
+        }
+      ]
+    }
+  ]
+}

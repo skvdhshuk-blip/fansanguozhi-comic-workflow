@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李典据营死战，亲刃退卒；\n崔颀绕后纵火，曹营大乱；\n曹彰出城来救，与赵云战四\n五十合，收兵退入许都。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "我来断后！\n速退入城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 430,
+      "face": [
+        920,
+        221,
+        62,
+        67
+      ],
+      "tail": {
+        "to": [
+          950,
+          256
+        ]
+      }
+    },
+    {
+      "speaker": "李典",
+      "text": "随我死守，\n后退者斩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        239,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "赵云",
+      "text": "重赏二将，\n约会马超！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 900,
+      "face": [
+        646,
+        951,
+        63,
+        74
+      ],
+      "tail": {
+        "to": [
+          677,
+          988
+        ]
+      }
+    }
+  ]
+}

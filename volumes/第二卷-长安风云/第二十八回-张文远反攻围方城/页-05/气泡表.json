@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张辽围城三日不下，\n令曹仁督兵攻城，\n自领二万挡住南阳\n来路，迎击救兵。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹仁",
+      "text": "三日不下，\n今日并力\n破城！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "分兵二万，\n南阳路上\n候云长！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 340,
+      "y": 210,
+      "face": [
+        167,
+        150,
+        45,
+        64
+      ],
+      "tail": {
+        "to": [
+          189,
+          182
+        ]
+      }
+    },
+    {
+      "speaker": "关羽",
+      "text": "方城告急，\n关某提兵\n一万来救！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 762,
+      "y": 899,
+      "face": [
+        555,
+        930,
+        72,
+        62
+      ],
+      "tail": {
+        "to": [
+          591,
+          961
+        ]
+      }
+    }
+  ]
+}

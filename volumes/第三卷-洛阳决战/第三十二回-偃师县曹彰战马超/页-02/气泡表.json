@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "曹彰领铁骑出城，与\n马超双枪并举，大战\n八十余合；曹彰诈败，\n铁骑冲阵，弓弩退之。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "铁骑卷杀，\n休教马超\n得脱！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 570,
+      "y": 12,
+      "face": [
+        823,
+        221,
+        53,
+        72
+      ],
+      "tail": {
+        "to": [
+          851,
+          258
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "枪法无破绽\n休要追赶！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 288,
+      "y": 24,
+      "face": [
+        150,
+        236,
+        72,
+        72
+      ],
+      "tail": {
+        "to": [
+          186,
+          271
+        ]
+      }
+    },
+    {
+      "speaker": "马岱",
+      "text": "弓弩齐发，\n曹兵落马！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 474,
+      "y": 881,
+      "face": [
+        320,
+        1037,
+        34,
+        36
+      ],
+      "tail": {
+        "to": [
+          336,
+          1056
+        ]
+      }
+    }
+  ]
+}

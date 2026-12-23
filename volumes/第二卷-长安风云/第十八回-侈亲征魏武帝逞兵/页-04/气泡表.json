@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明布防黄河，\n遣魏延守上流；\n马超请缨，领\n万人赴潼关。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "孟起，为父\n报仇，正在\n今日！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "魏延",
+      "text": "钟邓若来\n偷渡，教他\n有来无回！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 250,
+      "y": 850,
+      "face": [
+        145,
+        910,
+        46,
+        69
+      ],
+      "tail": {
+        "to": [
+          185,
+          944
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "此去潼关，\n誓取曹操\n首级！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

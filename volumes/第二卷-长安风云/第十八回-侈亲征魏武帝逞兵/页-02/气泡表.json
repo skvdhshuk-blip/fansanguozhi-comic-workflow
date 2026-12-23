@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "庞统定议：关兴\n趋舞阳，张苞出\n伊阳，张飞驻\n南召接应。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "庞统",
+      "text": "关兴趋舞阳\n张苞出伊阳\n三路并进",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 18,
+      "face": [
+        739,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "俺自驻南召\n接应两路！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 300,
+      "y": 930,
+      "face": [
+        304,
+        1079,
+        46,
+        54
+      ],
+      "tail": {
+        "to": [
+          327,
+          1092
+        ]
+      }
+    },
+    {
+      "speaker": "曹洪",
+      "text": "荆州出兵，\n不过是虚张\n声势！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 895,
+      "y": 1040,
+      "face": [
+        734,
+        989,
+        51,
+        57
+      ],
+      "tail": {
+        "to": [
+          779,
+          1035
+        ]
+      }
+    }
+  ]
+}

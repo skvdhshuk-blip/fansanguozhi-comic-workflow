@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "公孙渊迎曹丕入辽东，\n谋士劝其勿举兵犯汉；\n汉使持魏延手书至，\n令速擒曹丕以献。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "公孙渊",
+      "text": "辽东僻远，\n愿奉大驾！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 170,
+      "face": [
+        714,
+        298,
+        68,
+        78
+      ],
+      "tail": {
+        "to": [
+          748,
+          337
+        ]
+      }
+    },
+    {
+      "speaker": "谋士",
+      "text": "曹操且败，\n岂可犯顺！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 210,
+      "y": 816,
+      "face": [
+        314,
+        964,
+        76,
+        100
+      ],
+      "tail": {
+        "to": [
+          352,
+          1014
+        ]
+      }
+    },
+    {
+      "speaker": "汉使",
+      "text": "速擒曹丕，\n献于幽州！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 811,
+      "y": 1098,
+      "face": [
+        638,
+        982,
+        70,
+        86
+      ],
+      "tail": {
+        "to": [
+          673,
+          1025
+        ]
+      }
+    }
+  ]
+}

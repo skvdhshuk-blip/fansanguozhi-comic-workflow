@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张辽散军，愿去者听之，\n去者过半；惟合肥旧部万人\n愿同死，饱餐酒肉，披甲\n执刀，誓与城共存亡。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "张辽",
+      "text": "愿去者听，\n留者同死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 294,
+      "y": 206,
+      "face": [
+        114,
+        220,
+        50,
+        43
+      ],
+      "tail": {
+        "to": [
+          139,
+          242
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "万人同死，\n自足千秋！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 319,
+      "y": 782,
+      "face": [
+        215,
+        918,
+        90,
+        105
+      ],
+      "tail": {
+        "to": [
+          260,
+          970
+        ]
+      }
+    },
+    {
+      "speaker": "张辽",
+      "text": "随我出城，\n直取张飞！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 813,
+      "y": 1111,
+      "face": [
+        774,
+        976,
+        62,
+        60
+      ],
+      "tail": {
+        "to": [
+          805,
+          1006
+        ]
+      }
+    }
+  ]
+}

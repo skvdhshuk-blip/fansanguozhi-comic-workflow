@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "甘宁溺死射阳河，\n丁奉乱箭阵亡；孙权\n闻败气阻而卒，陆逊\n扶孙亮严守长江。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李严",
+      "text": "丁奉突围，\n乱箭射死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 679,
+      "y": 28,
+      "face": [
+        652,
+        166,
+        66,
+        78
+      ],
+      "tail": {
+        "to": [
+          685,
+          205
+        ]
+      }
+    },
+    {
+      "speaker": "孙权",
+      "text": "兴霸一亡，\n江南无人\n可守矣！\n后事累卿！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 346,
+      "y": 962,
+      "face": [
+        152,
+        900,
+        74,
+        102
+      ],
+      "tail": {
+        "to": [
+          189,
+          951
+        ]
+      }
+    },
+    {
+      "speaker": "陆逊",
+      "text": "秘不发丧，\n扶立幼主，\n严守长江！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 621,
+      "y": 1132,
+      "face": [
+        772,
+        884,
+        62,
+        94
+      ],
+      "tail": {
+        "to": [
+          803,
+          931
+        ]
+      }
+    }
+  ]
+}

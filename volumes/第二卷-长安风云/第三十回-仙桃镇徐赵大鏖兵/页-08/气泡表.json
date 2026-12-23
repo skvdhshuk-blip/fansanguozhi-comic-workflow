@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "次日严寿出阵，韩当周泰\n追入垓心，云騄红旗一展，\n西凉弓弩齐发，箭如飞蝗，\n二将各中十余箭败回。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "韩当",
+      "text": "败将休走！\n追！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 220,
+      "y": 159,
+      "face": [
+        116,
+        231,
+        62,
+        66
+      ],
+      "tail": {
+        "to": [
+          146,
+          265
+        ]
+      }
+    },
+    {
+      "speaker": "马云騄",
+      "text": "红旗一展，\n弓弩齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 240,
+      "y": 790,
+      "face": [
+        89,
+        943,
+        38,
+        48
+      ],
+      "tail": {
+        "to": [
+          109,
+          968
+        ]
+      }
+    },
+    {
+      "speaker": "韩当",
+      "text": "箭如飞蝗，\n速退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 570,
+      "y": 1100,
+      "face": [
+        833,
+        976,
+        60,
+        76
+      ],
+      "tail": {
+        "to": [
+          864,
+          1014
+        ]
+      }
+    }
+  ]
+}

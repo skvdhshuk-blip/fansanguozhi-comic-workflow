@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王平夜献火攻计：次\n日曹彰追至城侧，姜\n维马岱万弩火箭齐\n发，王平开城杀出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "马超遁走，\n全军追击！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 803,
+      "y": 168,
+      "face": [
+        674,
+        166,
+        42,
+        72
+      ],
+      "tail": {
+        "to": [
+          695,
+          202
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "万弩火箭，\n尽射后军！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 236,
+      "y": 774,
+      "face": [
+        80,
+        953,
+        88,
+        76
+      ],
+      "tail": {
+        "to": [
+          124,
+          991
+        ]
+      }
+    },
+    {
+      "speaker": "王平",
+      "text": "开城杀出，\n前后夹击！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 563,
+      "y": 1146,
+      "face": [
+        652,
+        1018,
+        54,
+        54
+      ],
+      "tail": {
+        "to": [
+          679,
+          1045
+        ]
+      }
+    }
+  ]
+}

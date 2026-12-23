@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "司马懿弃洛阳退守偃师，\n收拢残军，上书自请\n削职让权；曹彰慷慨\n推戴，诸将齐心效命。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "曹彰",
+      "text": "都督若辞，\n军心立散！\n彰愿听令！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 638,
+      "y": 10,
+      "face": [
+        621,
+        233,
+        72,
+        84
+      ],
+      "tail": {
+        "to": [
+          658,
+          276
+        ]
+      }
+    },
+    {
+      "speaker": "司马懿",
+      "text": "诸公既一心\n报国，懿敢\n不效死！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 308,
+      "y": 801,
+      "face": [
+        119,
+        991,
+        73,
+        92
+      ],
+      "tail": {
+        "to": [
+          156,
+          1037
+        ]
+      }
+    },
+    {
+      "speaker": "曹彰",
+      "text": "彰与徐将军\n星夜袭取\n登封！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

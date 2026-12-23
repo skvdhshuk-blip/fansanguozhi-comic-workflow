@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "蒋琬亲巡桥北，料吴兵\n当夜劫营；密令周翼\n黄英分袭两翼，营中\n先掘长坑，移兵入山。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "蒋琬",
+      "text": "吴兵远来，\n利在速战，\n今夜必来\n劫我空营！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "周翼",
+      "text": "末将领命，\n三更潜出\n敌后！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 114,
+      "y": 772,
+      "face": [
+        116,
+        1019,
+        70,
+        86
+      ],
+      "tail": {
+        "to": [
+          151,
+          1063
+        ]
+      }
+    },
+    {
+      "speaker": "曹容",
+      "text": "营中无灯，\n莫非中计？\n快退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1290
+        ]
+      }
+    }
+  ]
+}

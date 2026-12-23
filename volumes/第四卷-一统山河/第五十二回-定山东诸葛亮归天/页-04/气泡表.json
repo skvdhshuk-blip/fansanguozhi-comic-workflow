@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "六七日间，汉中王令旨至，\n次子刘理赍旨祭奠；\n追赠大司马，晋封琅琊\n王，谥忠武，黄忠治丧。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘理",
+      "text": "赠大司马，\n封琅琊王，\n谥号忠武！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 706,
+      "y": 80,
+      "face": [
+        900,
+        184,
+        86,
+        102
+      ],
+      "tail": {
+        "to": [
+          943,
+          235
+        ]
+      }
+    },
+    {
+      "speaker": "诸葛瞻",
+      "text": "臣代亡父，\n叩谢王恩！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 152,
+      "y": 168,
+      "face": [
+        136,
+        352,
+        80,
+        94
+      ],
+      "tail": {
+        "to": [
+          176,
+          399
+        ]
+      }
+    },
+    {
+      "speaker": "马超",
+      "text": "末将即日\n进兵，以成\n元帅之志！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 618,
+      "y": 824,
+      "face": [
+        816,
+        836,
+        80,
+        86
+      ],
+      "tail": {
+        "to": [
+          856,
+          879
+        ]
+      }
+    }
+  ]
+}

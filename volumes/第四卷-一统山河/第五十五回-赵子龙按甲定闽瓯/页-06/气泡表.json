@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "番禺太守虞翻病危，\n遗命七子：汉室当兴，\n江东气尽，不可逆天；\n七子含泪顿首受命。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙英",
+      "text": "虞公遗命，\n竟至于此！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 584,
+      "y": 330,
+      "face": [
+        643,
+        199,
+        62,
+        94
+      ],
+      "tail": {
+        "to": [
+          675,
+          270
+        ]
+      }
+    },
+    {
+      "speaker": "虞翻",
+      "text": "汉室当兴，\n江东气尽，\n不可逆天！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 250,
+      "y": 780,
+      "face": [
+        217,
+        553,
+        61,
+        132
+      ],
+      "tail": {
+        "to": [
+          276,
+          665
+        ]
+      }
+    },
+    {
+      "speaker": "周循",
+      "text": "事已至此，\n不如浮海\n以存国脉！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 730,
+      "y": 920,
+      "face": [
+        620,
+        880,
+        66,
+        96
+      ],
+      "tail": {
+        "to": [
+          655,
+          965
+        ]
+      }
+    }
+  ]
+}

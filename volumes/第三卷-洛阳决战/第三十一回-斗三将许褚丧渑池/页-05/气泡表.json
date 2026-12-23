@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "许褚追入谷口，见姜维\n立于坡上；令旗一挥，\n伏兵四起，万箭齐发，\n许褚连人带马殁于谷中。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "姜维",
+      "text": "许褚！来得\n好，放箭！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        84,
+        150,
+        29,
+        31
+      ],
+      "tail": {
+        "to": [
+          99,
+          165
+        ]
+      }
+    },
+    {
+      "speaker": "姜维",
+      "text": "伏兵四起，\n乱箭齐发！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        82,
+        1064,
+        43,
+        54
+      ],
+      "tail": {
+        "to": [
+          104,
+          1091
+        ]
+      }
+    },
+    {
+      "speaker": "李严",
+      "text": "许褚已死，\n曹真休走！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 671,
+      "y": 1002,
+      "face": [
+        599,
+        1074,
+        43,
+        46
+      ],
+      "tail": {
+        "to": [
+          621,
+          1096
+        ]
+      }
+    }
+  ]
+}

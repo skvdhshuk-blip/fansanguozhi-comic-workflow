@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "张飞刺伤韩当，甘宁\n飞马接住；徐庶挥兵\n大进，吴兵大败；\n韩当未到合肥身死。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孔明",
+      "text": "右翼鼓急，\n翼德速去\n接应！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        233,
+        391,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          468
+        ]
+      }
+    },
+    {
+      "speaker": "张飞",
+      "text": "韩当看矛！",
+      "style": "shout",
+      "size": 28,
+      "max_w": 195,
+      "x": 24,
+      "y": 772,
+      "face": [
+        40,
+        974,
+        128,
+        100
+      ],
+      "tail": {
+        "to": [
+          104,
+          1024
+        ]
+      }
+    },
+    {
+      "speaker": "甘宁",
+      "text": "张飞休狂，\n甘宁来也！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        810,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          864,
+          1290
+        ]
+      }
+    }
+  ]
+}

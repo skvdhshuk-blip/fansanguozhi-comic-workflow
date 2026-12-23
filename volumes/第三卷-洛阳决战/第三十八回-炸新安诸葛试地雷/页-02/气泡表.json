@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "孔明唤廖立查点矿工，\n得七百余人；召头目\n问话，愿赴汤蹈火。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "矿工头目",
+      "text": "愿效死力，\n赴汤蹈火！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        783,
+        353,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          414
+        ]
+      }
+    },
+    {
+      "speaker": "孔明",
+      "text": "整顿器具，\n听我差遣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 280,
+      "y": 20,
+      "face": [
+        155,
+        180,
+        53,
+        69
+      ],
+      "tail": {
+        "to": [
+          186,
+          214
+        ]
+      }
+    },
+    {
+      "speaker": "廖立",
+      "text": "七百矿工，\n齐集听令！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 800,
+      "y": 900,
+      "face": [
+        674,
+        976,
+        48,
+        66
+      ],
+      "tail": {
+        "to": [
+          697,
+          1008
+        ]
+      }
+    }
+  ]
+}
